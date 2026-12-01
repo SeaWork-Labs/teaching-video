@@ -1,0 +1,33 @@
+{
+  "course_id": "math-solid-intro",
+  "subject": "math",
+  "title": "认识立体图形",
+  "grade": "小学一年级",
+  "requested_types": [
+    "math_intro"
+  ],
+  "teaching_goals": [
+    "从房间中的物品观察四类立体的外形，提出分类问题"
+  ],
+  "constraints": {
+    "duration_seconds": [
+      60,
+      120
+    ],
+    "viewpoint": "孩子第一视角",
+    "setting": "卧室或教室，Agent选择其一",
+    "each_shape_minimum_objects": 2
+  },
+  "locked_fields": {
+    "title": "认识立体图形",
+    "grade": "小学一年级"
+  },
+  "duration_spec": {
+    "raw_request": "1—2分钟",
+    "min_seconds": 60,
+    "max_seconds": 120,
+    "planning_target_seconds": 90,
+    "mode": "range",
+    "origin": "user"
+  }
+}

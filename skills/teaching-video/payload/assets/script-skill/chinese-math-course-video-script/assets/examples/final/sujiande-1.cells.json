@@ -1,0 +1,2364 @@
+{
+  "source_id": "sujiande-1",
+  "title": "《宿建德江》视频脚本",
+  "sheet_name": "诗歌背景-孟浩然与《宿建德江》",
+  "revision": 947,
+  "retrieved_on": "2026-11-03",
+  "status": "user_confirmed_final",
+  "status_basis": "用户于2026-11-03确认定稿",
+  "verification": "text_snapshot_not_fact_checked",
+  "ranges": [
+    "A1:AP226"
+  ],
+  "merged_cells": [
+    {
+      "range": "A1:A3"
+    },
+    {
+      "range": "A4:A40"
+    },
+    {
+      "range": "B1:B3"
+    },
+    {
+      "range": "B4:B6"
+    },
+    {
+      "range": "B7:B11"
+    },
+    {
+      "range": "B12:B27"
+    },
+    {
+      "range": "B28:B40"
+    },
+    {
+      "range": "C1:C3"
+    },
+    {
+      "range": "C4:C6"
+    },
+    {
+      "range": "C7:C11"
+    },
+    {
+      "range": "C12:C27"
+    },
+    {
+      "range": "C28:C40"
+    },
+    {
+      "range": "D1:D3"
+    },
+    {
+      "range": "D4:D6"
+    },
+    {
+      "range": "D7:D11"
+    },
+    {
+      "range": "D12:D27"
+    },
+    {
+      "range": "D28:D40"
+    },
+    {
+      "range": "E1:E3"
+    },
+    {
+      "range": "F1:F3"
+    },
+    {
+      "range": "G1:K1"
+    },
+    {
+      "range": "G2:G3"
+    },
+    {
+      "range": "H2:H3"
+    },
+    {
+      "range": "I2:I3"
+    },
+    {
+      "range": "J2:J3"
+    },
+    {
+      "range": "K2:K3"
+    },
+    {
+      "range": "L1:S1"
+    },
+    {
+      "range": "L2:L3"
+    },
+    {
+      "range": "M2:M3"
+    },
+    {
+      "range": "N2:N3"
+    },
+    {
+      "range": "O2:O3"
+    },
+    {
+      "range": "P2:Q2"
+    },
+    {
+      "range": "R2:R3"
+    },
+    {
+      "range": "S2:S3"
+    },
+    {
+      "range": "T1:AD1"
+    },
+    {
+      "range": "T2:T3"
+    },
+    {
+      "range": "U2:U3"
+    },
+    {
+      "range": "V2:V3"
+    },
+    {
+      "range": "W2:W3"
+    },
+    {
+      "range": "X2:X3"
+    },
+    {
+      "range": "Y2:Z2"
+    },
+    {
+      "range": "AA2:AB2"
+    },
+    {
+      "range": "AC2:AD2"
+    },
+    {
+      "range": "AE1:AP1"
+    },
+    {
+      "range": "AE2:AF2"
+    },
+    {
+      "range": "AG2:AH2"
+    },
+    {
+      "range": "AI2:AJ2"
+    },
+    {
+      "range": "AK2:AL2"
+    },
+    {
+      "range": "AM2:AN2"
+    },
+    {
+      "range": "AO2:AP2"
+    }
+  ],
+  "hidden_rows": [],
+  "hidden_columns": [],
+  "scope": "全部非空单元格显示值；保留原字与空白，不填充合并格。排除图片、附件、样式、评论及访问标识。",
+  "nonempty_cell_count": 366,
+  "cells": [
+    {
+      "cell": "A1",
+      "row": 1,
+      "column": "A",
+      "value": "视频名称"
+    },
+    {
+      "cell": "B1",
+      "row": 1,
+      "column": "B",
+      "value": "视频片段序号"
+    },
+    {
+      "cell": "C1",
+      "row": 1,
+      "column": "C",
+      "value": "该片段内容描述"
+    },
+    {
+      "cell": "D1",
+      "row": 1,
+      "column": "D",
+      "value": "该片段教学重点\n（作为教学设计者，要求视频的画面和台词中一定要呈现出来的内容。后续制作的时候会第一优先级遵循）"
+    },
+    {
+      "cell": "E1",
+      "row": 1,
+      "column": "E",
+      "value": "分镜序号"
+    },
+    {
+      "cell": "F1",
+      "row": 1,
+      "column": "F",
+      "value": "分镜图\n（脚本作者、文博专家都不用管，视频编导会根据后面的内容来出图供审核）"
+    },
+    {
+      "cell": "G1",
+      "row": 1,
+      "column": "G",
+      "value": "分镜音画对应\n（注意不要太长的台词内容对应太短促的画面，否则视频没法做。\n一般台词五个字对应视频时长一秒钟，宁可画面丰富些，也别台词太多。）"
+    },
+    {
+      "cell": "L1",
+      "row": 1,
+      "column": "L",
+      "value": "人物需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）\n（若有多人，每个人的信息在表格内单起一行。）"
+    },
+    {
+      "cell": "T1",
+      "row": 1,
+      "column": "T",
+      "value": "场景需求\n（如果跟上个分镜相同，可以直接写“同上”）"
+    },
+    {
+      "cell": "AE1",
+      "row": 1,
+      "column": "AE",
+      "value": "道具需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）"
+    },
+    {
+      "cell": "G2",
+      "row": 2,
+      "column": "G",
+      "value": "分镜画面内容"
+    },
+    {
+      "cell": "H2",
+      "row": 2,
+      "column": "H",
+      "value": "分镜匹配旁白"
+    },
+    {
+      "cell": "I2",
+      "row": 2,
+      "column": "I",
+      "value": "分镜匹配独白"
+    },
+    {
+      "cell": "J2",
+      "row": 2,
+      "column": "J",
+      "value": "分镜匹配对话"
+    },
+    {
+      "cell": "K2",
+      "row": 2,
+      "column": "K",
+      "value": "分镜匹配贴片文案\n（人物字号、地名、诗句上屏等）"
+    },
+    {
+      "cell": "L2",
+      "row": 2,
+      "column": "L",
+      "value": "姓名、字号"
+    },
+    {
+      "cell": "M2",
+      "row": 2,
+      "column": "M",
+      "value": "所处朝代"
+    },
+    {
+      "cell": "N2",
+      "row": 2,
+      "column": "N",
+      "value": "身份"
+    },
+    {
+      "cell": "O2",
+      "row": 2,
+      "column": "O",
+      "value": "年龄"
+    },
+    {
+      "cell": "P2",
+      "row": 2,
+      "column": "P",
+      "value": "衣着\n（服饰制式、色彩、配饰细节）"
+    },
+    {
+      "cell": "R2",
+      "row": 2,
+      "column": "R",
+      "value": "神态"
+    },
+    {
+      "cell": "S2",
+      "row": 2,
+      "column": "S",
+      "value": "体态"
+    },
+    {
+      "cell": "T2",
+      "row": 2,
+      "column": "T",
+      "value": "景别"
+    },
+    {
+      "cell": "U2",
+      "row": 2,
+      "column": "U",
+      "value": "光线"
+    },
+    {
+      "cell": "V2",
+      "row": 2,
+      "column": "V",
+      "value": "室内室外"
+    },
+    {
+      "cell": "W2",
+      "row": 2,
+      "column": "W",
+      "value": "季节"
+    },
+    {
+      "cell": "X2",
+      "row": 2,
+      "column": "X",
+      "value": "氛围"
+    },
+    {
+      "cell": "Y2",
+      "row": 2,
+      "column": "Y",
+      "value": "建筑\n（若有，室内描述内景需求，室外描述外景需求，最好标明制式）"
+    },
+    {
+      "cell": "AA2",
+      "row": 2,
+      "column": "AA",
+      "value": "山水\n（若有，最好标明参考地）"
+    },
+    {
+      "cell": "AC2",
+      "row": 2,
+      "column": "AC",
+      "value": "动植物\n（若有，最好声明物种）"
+    },
+    {
+      "cell": "AE2",
+      "row": 2,
+      "column": "AE",
+      "value": "交通工具"
+    },
+    {
+      "cell": "AG2",
+      "row": 2,
+      "column": "AG",
+      "value": "生活用品"
+    },
+    {
+      "cell": "AI2",
+      "row": 2,
+      "column": "AI",
+      "value": "文具"
+    },
+    {
+      "cell": "AK2",
+      "row": 2,
+      "column": "AK",
+      "value": "工农商生产工具"
+    },
+    {
+      "cell": "AM2",
+      "row": 2,
+      "column": "AM",
+      "value": "文玩摆件"
+    },
+    {
+      "cell": "AO2",
+      "row": 2,
+      "column": "AO",
+      "value": "其他"
+    },
+    {
+      "cell": "P3",
+      "row": 3,
+      "column": "P",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Q3",
+      "row": 3,
+      "column": "Q",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "Y3",
+      "row": 3,
+      "column": "Y",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Z3",
+      "row": 3,
+      "column": "Z",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AA3",
+      "row": 3,
+      "column": "AA",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AB3",
+      "row": 3,
+      "column": "AB",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AC3",
+      "row": 3,
+      "column": "AC",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AD3",
+      "row": 3,
+      "column": "AD",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AE3",
+      "row": 3,
+      "column": "AE",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AF3",
+      "row": 3,
+      "column": "AF",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AG3",
+      "row": 3,
+      "column": "AG",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AH3",
+      "row": 3,
+      "column": "AH",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AI3",
+      "row": 3,
+      "column": "AI",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AJ3",
+      "row": 3,
+      "column": "AJ",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AK3",
+      "row": 3,
+      "column": "AK",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AL3",
+      "row": 3,
+      "column": "AL",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AM3",
+      "row": 3,
+      "column": "AM",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AN3",
+      "row": 3,
+      "column": "AN",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AO3",
+      "row": 3,
+      "column": "AO",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AP3",
+      "row": 3,
+      "column": "AP",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "A4",
+      "row": 4,
+      "column": "A",
+      "value": "孟浩然与《宿建德江》"
+    },
+    {
+      "cell": "B4",
+      "row": 4,
+      "column": "B",
+      "value": "一"
+    },
+    {
+      "cell": "C4",
+      "row": 4,
+      "column": "C",
+      "value": "出身背景与早年隐居"
+    },
+    {
+      "cell": "D4",
+      "row": 4,
+      "column": "D",
+      "value": "介绍孟浩然出生、家境，“隐逸”思想来源，及隐隐显露出的“隐居”“出仕”矛盾心理；两大重点：\n1.家世\n2.鹿门山隐居"
+    },
+    {
+      "cell": "E4",
+      "row": 4,
+      "column": "E",
+      "value": "一-1"
+    },
+    {
+      "cell": "G4",
+      "row": 4,
+      "column": "G",
+      "value": "唐代襄阳城-襄阳城南岘山脚下“涧南园”孟浩然家-9岁左右孟浩然读书、与7岁左右的弟弟一起舞剑"
+    },
+    {
+      "cell": "H4",
+      "row": 4,
+      "column": "H",
+      "value": "孟浩然出生在唐永昌元年（公元689年）襄阳的书香之家，家中薄有恒产，家境安稳，不必为生计奔波。从小，他就和弟弟一起读书学剑。"
+    },
+    {
+      "cell": "K4",
+      "row": 4,
+      "column": "K",
+      "value": "唐永昌元年（公元689年）\n襄州襄阳\n孟氏祖宅-涧南园"
+    },
+    {
+      "cell": "L4",
+      "row": 4,
+      "column": "L",
+      "value": "孟浩然"
+    },
+    {
+      "cell": "M4",
+      "row": 4,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N4",
+      "row": 4,
+      "column": "N",
+      "value": "小书生"
+    },
+    {
+      "cell": "O4",
+      "row": 4,
+      "column": "O",
+      "value": "9岁"
+    },
+    {
+      "cell": "R4",
+      "row": 4,
+      "column": "R",
+      "value": "朝气蓬勃"
+    },
+    {
+      "cell": "S4",
+      "row": 4,
+      "column": "S",
+      "value": "轻盈"
+    },
+    {
+      "cell": "T4",
+      "row": 4,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U4",
+      "row": 4,
+      "column": "U",
+      "value": "清晨"
+    },
+    {
+      "cell": "V4",
+      "row": 4,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W4",
+      "row": 4,
+      "column": "W",
+      "value": "早春"
+    },
+    {
+      "cell": "X4",
+      "row": 4,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "Y4",
+      "row": 4,
+      "column": "Y",
+      "value": "唐代民居外景、院子里内景。\n（唐代襄阳城-襄阳城南岘山脚下“涧南园”孟浩然家）"
+    },
+    {
+      "cell": "E5",
+      "row": 5,
+      "column": "E",
+      "value": "一-2"
+    },
+    {
+      "cell": "G5",
+      "row": 5,
+      "column": "G",
+      "value": "鹿门山远景，字幕“东汉庞德公隐居处”-23岁左右孟浩然起床推窗吟诗"
+    },
+    {
+      "cell": "H5",
+      "row": 5,
+      "column": "H",
+      "value": "在他家附近，有一座山叫鹿门山，东汉著名隐士庞德公曾在此隐居。孟浩然仰慕他的风骨，便也住了进来。一个春天的清晨，他被窗外鸟鸣唤醒——"
+    },
+    {
+      "cell": "K5",
+      "row": 5,
+      "column": "K",
+      "value": "鹿门山\n东汉庞德公隐居处\n孟浩然，二十三岁"
+    },
+    {
+      "cell": "L5",
+      "row": 5,
+      "column": "L",
+      "value": "孟浩然"
+    },
+    {
+      "cell": "M5",
+      "row": 5,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N5",
+      "row": 5,
+      "column": "N",
+      "value": "青年读书人"
+    },
+    {
+      "cell": "O5",
+      "row": 5,
+      "column": "O",
+      "value": "23岁"
+    },
+    {
+      "cell": "P5",
+      "row": 5,
+      "column": "P",
+      "value": "唐代书生服饰"
+    },
+    {
+      "cell": "R5",
+      "row": 5,
+      "column": "R",
+      "value": "若有所思"
+    },
+    {
+      "cell": "S5",
+      "row": 5,
+      "column": "S",
+      "value": "慵懒"
+    },
+    {
+      "cell": "T5",
+      "row": 5,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U5",
+      "row": 5,
+      "column": "U",
+      "value": "清晨"
+    },
+    {
+      "cell": "V5",
+      "row": 5,
+      "column": "V",
+      "value": "室内看室外"
+    },
+    {
+      "cell": "W5",
+      "row": 5,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "X5",
+      "row": 5,
+      "column": "X",
+      "value": "欢快"
+    },
+    {
+      "cell": "Y5",
+      "row": 5,
+      "column": "Y",
+      "value": "山里隐居的房子。"
+    },
+    {
+      "cell": "AA5",
+      "row": 5,
+      "column": "AA",
+      "value": "唐代鹿门山"
+    },
+    {
+      "cell": "E6",
+      "row": 6,
+      "column": "E",
+      "value": "一-3"
+    },
+    {
+      "cell": "G6",
+      "row": 6,
+      "column": "G",
+      "value": "23岁左右孟浩然起床推窗吟诗，吟诗之后，孟浩然望向远方，若有所思"
+    },
+    {
+      "cell": "J6",
+      "row": 6,
+      "column": "J",
+      "value": "孟浩然：春眠不觉晓，处处闻啼鸟……"
+    },
+    {
+      "cell": "B7",
+      "row": 7,
+      "column": "B",
+      "value": "二"
+    },
+    {
+      "cell": "C7",
+      "row": 7,
+      "column": "C",
+      "value": "漫游求仕"
+    },
+    {
+      "cell": "D7",
+      "row": 7,
+      "column": "D",
+      "value": "1.展示漫游大致路线\n2.显示“求仕”的心理"
+    },
+    {
+      "cell": "E7",
+      "row": 7,
+      "column": "E",
+      "value": "二-1"
+    },
+    {
+      "cell": "G7",
+      "row": 7,
+      "column": "G",
+      "value": "孟浩然在渡口辞别家人；\n孟浩然在小船上沿长江而下，随着江边景色变化，画面贴出襄阳、洞庭湖、长江、洛阳的文字地名提示。"
+    },
+    {
+      "cell": "H7",
+      "row": 7,
+      "column": "H",
+      "value": "山中岁月静好，但孟浩然心里清楚——他并不打算一辈子待在这里。二十五岁时，他辞别亲人，开始漫游长江流域，一路结交朋友，向官场中人献诗。"
+    },
+    {
+      "cell": "L7",
+      "row": 7,
+      "column": "L",
+      "value": "孟浩然"
+    },
+    {
+      "cell": "M7",
+      "row": 7,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N7",
+      "row": 7,
+      "column": "N",
+      "value": "青年读书人"
+    },
+    {
+      "cell": "O7",
+      "row": 7,
+      "column": "O",
+      "value": "25"
+    },
+    {
+      "cell": "P7",
+      "row": 7,
+      "column": "P",
+      "value": "唐代旅人服饰"
+    },
+    {
+      "cell": "R7",
+      "row": 7,
+      "column": "R",
+      "value": "告别时略有不舍"
+    },
+    {
+      "cell": "T7",
+      "row": 7,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U7",
+      "row": 7,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V7",
+      "row": 7,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W7",
+      "row": 7,
+      "column": "W",
+      "value": "初夏"
+    },
+    {
+      "cell": "X7",
+      "row": 7,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "Y7",
+      "row": 7,
+      "column": "Y",
+      "value": "渡口"
+    },
+    {
+      "cell": "AE7",
+      "row": 7,
+      "column": "AE",
+      "value": "唐代常见的客船"
+    },
+    {
+      "cell": "AO7",
+      "row": 7,
+      "column": "AO",
+      "value": "唐代地图"
+    },
+    {
+      "cell": "E8",
+      "row": 8,
+      "column": "E",
+      "value": "二-2"
+    },
+    {
+      "cell": "G8",
+      "row": 8,
+      "column": "G",
+      "value": "洞庭湖上，孟浩然站在岸边，看这烟波浩渺的湖面，吟诗"
+    },
+    {
+      "cell": "J8",
+      "row": 8,
+      "column": "J",
+      "value": "孟浩然：气蒸云梦泽，波撼岳阳城。"
+    },
+    {
+      "cell": "K8",
+      "row": 8,
+      "column": "K",
+      "value": "洞庭湖"
+    },
+    {
+      "cell": "AA8",
+      "row": 8,
+      "column": "AA",
+      "value": "洞庭湖水面"
+    },
+    {
+      "cell": "E9",
+      "row": 9,
+      "column": "E",
+      "value": "二-3"
+    },
+    {
+      "cell": "G9",
+      "row": 9,
+      "column": "G",
+      "value": "吟诗后，孟浩然望着洞庭湖面沉思，内心独白"
+    },
+    {
+      "cell": "I9",
+      "row": 9,
+      "column": "I",
+      "value": "孟浩然：……我想渡过这湖去，却没有好的船只啊……"
+    },
+    {
+      "cell": "E10",
+      "row": 10,
+      "column": "E",
+      "value": "二-4"
+    },
+    {
+      "cell": "G10",
+      "row": 10,
+      "column": "G",
+      "value": "“张丞相”展开书卷，上书《望洞庭湖上张丞相》全文（隶书）：八月湖水平，涵虚混太清。气蒸云梦泽，波撼岳阳城。欲济无舟楫，端居耻圣明。坐观垂钓者，徒有羡鱼情。"
+    },
+    {
+      "cell": "H10",
+      "row": 10,
+      "column": "H",
+      "value": "这首诗名叫《望洞庭湖上张丞相》，诗中的张丞相究竟是哪一位，学界至今还有争议，但诗里那份渴望被赏识引荐的急切是确定无疑的。"
+    },
+    {
+      "cell": "K10",
+      "row": 10,
+      "column": "K",
+      "value": "张丞相（一说张九龄，一说张说）"
+    },
+    {
+      "cell": "L10",
+      "row": 10,
+      "column": "L",
+      "value": "孟浩然"
+    },
+    {
+      "cell": "M10",
+      "row": 10,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N10",
+      "row": 10,
+      "column": "N",
+      "value": "青年读书人"
+    },
+    {
+      "cell": "O10",
+      "row": 10,
+      "column": "O",
+      "value": "26-27岁"
+    },
+    {
+      "cell": "P10",
+      "row": 10,
+      "column": "P",
+      "value": "唐代书生服饰"
+    },
+    {
+      "cell": "R10",
+      "row": 10,
+      "column": "R",
+      "value": "感慨"
+    },
+    {
+      "cell": "T10",
+      "row": 10,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U10",
+      "row": 10,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V10",
+      "row": 10,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W10",
+      "row": 10,
+      "column": "W",
+      "value": "初秋"
+    },
+    {
+      "cell": "X10",
+      "row": 10,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "AI10",
+      "row": 10,
+      "column": "AI",
+      "value": "书卷（写了干谒的诗）"
+    },
+    {
+      "cell": "E11",
+      "row": 11,
+      "column": "E",
+      "value": "二-5"
+    },
+    {
+      "cell": "G11",
+      "row": 11,
+      "column": "G",
+      "value": "唐代地图标出襄阳、洞庭湖、洛阳，孟浩然背着包袱北上洛阳；在洛阳城，孟浩然远望东都城墙，神情落寞"
+    },
+    {
+      "cell": "H11",
+      "row": 11,
+      "column": "H",
+      "value": "三十六岁那年，他北上洛阳求仕，一待三年，却一无所获。"
+    },
+    {
+      "cell": "K11",
+      "row": 11,
+      "column": "K",
+      "value": "襄阳\n洞庭湖\n洛阳\n洛阳城"
+    },
+    {
+      "cell": "L11",
+      "row": 11,
+      "column": "L",
+      "value": "孟浩然"
+    },
+    {
+      "cell": "M11",
+      "row": 11,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N11",
+      "row": 11,
+      "column": "N",
+      "value": "中年读书人"
+    },
+    {
+      "cell": "O11",
+      "row": 11,
+      "column": "O",
+      "value": "36岁"
+    },
+    {
+      "cell": "P11",
+      "row": 11,
+      "column": "P",
+      "value": "唐代旅人服饰"
+    },
+    {
+      "cell": "R11",
+      "row": 11,
+      "column": "R",
+      "value": "落寞"
+    },
+    {
+      "cell": "T11",
+      "row": 11,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U11",
+      "row": 11,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V11",
+      "row": 11,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "B12",
+      "row": 12,
+      "column": "B",
+      "value": "三"
+    },
+    {
+      "cell": "C12",
+      "row": 12,
+      "column": "C",
+      "value": "长安不第仕途终结"
+    },
+    {
+      "cell": "D12",
+      "row": 12,
+      "column": "D",
+      "value": "介绍其“科考落地”到“无官受黜”的大致过程，说明其仕途终结的原因，三大重点：\n1.科考落第\n2.太学赋诗\n3.无官受黜"
+    },
+    {
+      "cell": "E12",
+      "row": 12,
+      "column": "E",
+      "value": "三-1"
+    },
+    {
+      "cell": "G12",
+      "row": 12,
+      "column": "G",
+      "value": "在科举考场上，孟浩然是考生一员，奋笔疾书；发榜日，孟浩然看榜上无名，落寞而归"
+    },
+    {
+      "cell": "H12",
+      "row": 12,
+      "column": "H",
+      "value": "四十岁的孟浩然，决心前往长安参加科举考试，寻求仕途机遇。可惜科考落第。\n"
+    },
+    {
+      "cell": "K12",
+      "row": 12,
+      "column": "K",
+      "value": "长安，进士科"
+    },
+    {
+      "cell": "L12",
+      "row": 12,
+      "column": "L",
+      "value": "孟浩然"
+    },
+    {
+      "cell": "M12",
+      "row": 12,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N12",
+      "row": 12,
+      "column": "N",
+      "value": "中年读书人"
+    },
+    {
+      "cell": "O12",
+      "row": 12,
+      "column": "O",
+      "value": "40岁"
+    },
+    {
+      "cell": "P12",
+      "row": 12,
+      "column": "P",
+      "value": "唐代考生服饰"
+    },
+    {
+      "cell": "R12",
+      "row": 12,
+      "column": "R",
+      "value": "先满怀希望\n后落寞、遗憾"
+    },
+    {
+      "cell": "T12",
+      "row": 12,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "Y12",
+      "row": 12,
+      "column": "Y",
+      "value": "长安科举考场（注：图右边建筑为唐代监狱，墙上种满荆棘，跟考场做法一样，故可作为考场参考图）"
+    },
+    {
+      "cell": "E13",
+      "row": 13,
+      "column": "E",
+      "value": "三-2"
+    },
+    {
+      "cell": "G13",
+      "row": 13,
+      "column": "G",
+      "value": "长安文人雅集（可采用太学厅堂），一众文人联诗"
+    },
+    {
+      "cell": "H13",
+      "row": 13,
+      "column": "H",
+      "value": "他没有马上回家，而是留在长安，试图用诗文叩开仕途的大门，曾经在太学赋诗，技惊四座。"
+    },
+    {
+      "cell": "L13",
+      "row": 13,
+      "column": "L",
+      "value": "一众文人"
+    },
+    {
+      "cell": "M13",
+      "row": 13,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N13",
+      "row": 13,
+      "column": "N",
+      "value": "读书人"
+    },
+    {
+      "cell": "O13",
+      "row": 13,
+      "column": "O",
+      "value": "年龄20-40不等"
+    },
+    {
+      "cell": "P13",
+      "row": 13,
+      "column": "P",
+      "value": "唐代文人服饰"
+    },
+    {
+      "cell": "R13",
+      "row": 13,
+      "column": "R",
+      "value": "自信"
+    },
+    {
+      "cell": "T13",
+      "row": 13,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U13",
+      "row": 13,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V13",
+      "row": 13,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W13",
+      "row": 13,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "X13",
+      "row": 13,
+      "column": "X",
+      "value": "欢快"
+    },
+    {
+      "cell": "Y13",
+      "row": 13,
+      "column": "Y",
+      "value": "唐玄宗时期，长安文人雅集真实布置"
+    },
+    {
+      "cell": "E14",
+      "row": 14,
+      "column": "E",
+      "value": "三-3"
+    },
+    {
+      "cell": "G14",
+      "row": 14,
+      "column": "G",
+      "value": "孟浩然起身吟诗，众人为之惊叹，镜头扫过在场文人，有人低头赞叹、有人面露赞许，有人喝彩鼓掌"
+    },
+    {
+      "cell": "J14",
+      "row": 14,
+      "column": "J",
+      "value": "文人甲（拱手）：孟先生，轮到您续句了。\n孟浩然（从容吟诵）：微云淡河汉，疏雨滴梧桐。\n文人乙（惊叹搁笔）：好句，清绝之至！\n王维（赞叹）：寥寥十字，意境无人能及。"
+    },
+    {
+      "cell": "L14",
+      "row": 14,
+      "column": "L",
+      "value": "王维\n孟浩然"
+    },
+    {
+      "cell": "M14",
+      "row": 14,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N14",
+      "row": 14,
+      "column": "N",
+      "value": "官员\n平民诗人"
+    },
+    {
+      "cell": "O14",
+      "row": 14,
+      "column": "O",
+      "value": "约27\n约40岁"
+    },
+    {
+      "cell": "P14",
+      "row": 14,
+      "column": "P",
+      "value": "唐代文人服饰"
+    },
+    {
+      "cell": "R14",
+      "row": 14,
+      "column": "R",
+      "value": "自信"
+    },
+    {
+      "cell": "T14",
+      "row": 14,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U14",
+      "row": 14,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V14",
+      "row": 14,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W14",
+      "row": 14,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "X14",
+      "row": 14,
+      "column": "X",
+      "value": "欢快"
+    },
+    {
+      "cell": "E16",
+      "row": 16,
+      "column": "E",
+      "value": "三-4"
+    },
+    {
+      "cell": "G16",
+      "row": 16,
+      "column": "G",
+      "value": "《新唐书》史书特写，翻开，出现文字（隶书）：\n《新唐书·孟浩然传》孟浩然，......年四十，乃游京师。......张九龄、 王维雅称道之。维私邀入内署，俄而玄宗至，浩然匿床下，维以实对，帝喜曰：“朕闻其人而未见也， 何惧而匿？”诏浩然出。帝问其诗，浩然再拜，自诵所为，至“不才明主弃”之句，帝曰：“卿不求仕， 而朕未尝弃卿，奈何诬我？”因放还。"
+    },
+    {
+      "cell": "H16",
+      "row": 16,
+      "column": "H",
+      "value": "虽然诗名远扬，但是孟浩然终究没能获得官职。据《新唐书》记载，王维曾私下邀孟浩然到官署，恰逢唐玄宗到访，孟浩然慌忙藏匿床下……"
+    },
+    {
+      "cell": "L16",
+      "row": 16,
+      "column": "L",
+      "value": "王维\n孟浩然"
+    },
+    {
+      "cell": "M16",
+      "row": 16,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N16",
+      "row": 16,
+      "column": "N",
+      "value": "官员\n平民诗人"
+    },
+    {
+      "cell": "O16",
+      "row": 16,
+      "column": "O",
+      "value": "约27\n约40岁"
+    },
+    {
+      "cell": "P16",
+      "row": 16,
+      "column": "P",
+      "value": "礼部中低级官员服饰\n文人服饰"
+    },
+    {
+      "cell": "T16",
+      "row": 16,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "V16",
+      "row": 16,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "AI16",
+      "row": 16,
+      "column": "AI",
+      "value": "\n宋本古籍（《新唐书》史书）"
+    },
+    {
+      "cell": "E18",
+      "row": 18,
+      "column": "E",
+      "value": "三-5"
+    },
+    {
+      "cell": "G18",
+      "row": 18,
+      "column": "G",
+      "value": "内署场景，王维听到侍从通报皇帝驾到，慌张低声让孟浩然暂避。孟浩然仓促之间无处避让，慌忙藏于床榻之下。"
+    },
+    {
+      "cell": "J18",
+      "row": 18,
+      "column": "J",
+      "value": "王维（慌张低声）：陛下突临，先生是布衣，不便觐见，快快暂避！"
+    },
+    {
+      "cell": "L18",
+      "row": 18,
+      "column": "L",
+      "value": "王维\n唐玄宗\n孟浩然"
+    },
+    {
+      "cell": "M18",
+      "row": 18,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N18",
+      "row": 18,
+      "column": "N",
+      "value": "官员\n皇帝\n平民诗人"
+    },
+    {
+      "cell": "O18",
+      "row": 18,
+      "column": "O",
+      "value": "约27\n43岁\n约40岁"
+    },
+    {
+      "cell": "P18",
+      "row": 18,
+      "column": "P",
+      "value": "礼部中低级官员服饰"
+    },
+    {
+      "cell": "R18",
+      "row": 18,
+      "column": "R",
+      "value": "孟浩然慌乱"
+    },
+    {
+      "cell": "S18",
+      "row": 18,
+      "column": "S",
+      "value": "瑟缩"
+    },
+    {
+      "cell": "T18",
+      "row": 18,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "V18",
+      "row": 18,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "X18",
+      "row": 18,
+      "column": "X",
+      "value": "压抑"
+    },
+    {
+      "cell": "Y18",
+      "row": 18,
+      "column": "Y",
+      "value": "唐代官署内景"
+    },
+    {
+      "cell": "AG18",
+      "row": 18,
+      "column": "AG",
+      "value": "床榻（能接待、见客的场景下）"
+    },
+    {
+      "cell": "P19",
+      "row": 19,
+      "column": "P",
+      "value": "帝王常服"
+    },
+    {
+      "cell": "P20",
+      "row": 20,
+      "column": "P",
+      "value": "文人服饰"
+    },
+    {
+      "cell": "E21",
+      "row": 21,
+      "column": "E",
+      "value": "三-6"
+    },
+    {
+      "cell": "G21",
+      "row": 21,
+      "column": "G",
+      "value": "唐玄宗询问王维是否内署有其他人，王维伏地叩拜，说了实情。唐玄宗面露欣喜，唤孟浩然出来见面。"
+    },
+    {
+      "cell": "J21",
+      "row": 21,
+      "column": "J",
+      "value": "唐玄宗（温和开口）：维卿可是有客？\n王维（伏地叩拜，据实回奏）：回陛下，臣今日私会布衣文士孟浩然。此人久负诗名，臣素来钦佩，私自邀来闲谈。\n唐玄宗（面露欣喜）：竟是孟浩然！朕久闻其名，却未曾见过。既然在此，为何躲藏畏惧？速速唤他出来。\n"
+    },
+    {
+      "cell": "L21",
+      "row": 21,
+      "column": "L",
+      "value": "王维\n唐玄宗\n孟浩然"
+    },
+    {
+      "cell": "M21",
+      "row": 21,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N21",
+      "row": 21,
+      "column": "N",
+      "value": "官员\n皇帝\n平民诗人"
+    },
+    {
+      "cell": "O21",
+      "row": 21,
+      "column": "O",
+      "value": "约27\n43岁\n约40岁"
+    },
+    {
+      "cell": "P21",
+      "row": 21,
+      "column": "P",
+      "value": "礼部中低级官员服饰"
+    },
+    {
+      "cell": "T21",
+      "row": 21,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "V21",
+      "row": 21,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "X21",
+      "row": 21,
+      "column": "X",
+      "value": "欢快"
+    },
+    {
+      "cell": "P22",
+      "row": 22,
+      "column": "P",
+      "value": "帝王常服"
+    },
+    {
+      "cell": "P23",
+      "row": 23,
+      "column": "P",
+      "value": "文人服饰"
+    },
+    {
+      "cell": "E24",
+      "row": 24,
+      "column": "E",
+      "value": "三-7"
+    },
+    {
+      "cell": "G24",
+      "row": 24,
+      "column": "G",
+      "value": "孟浩然自床下出，整衣跪拜，惶恐行礼。唐玄宗命他吟诗。孟浩然再拜行礼，心绪翻涌，当场吟诵《岁暮归南山》。诗句一出，室内气氛骤然沉静，玄宗面色转沉，当场怒斥孟浩然作诗污蔑自己，孟浩然窘迫无言，王维也不知说什么好。最后唐玄宗让孟浩然归乡。"
+    },
+    {
+      "cell": "J24",
+      "row": 24,
+      "column": "J",
+      "value": "唐玄宗（神色平和）：朕素爱风雅，听闻你的诗作冠绝江南。今日得见，不妨诵诗一观。\n孟浩然（心绪翻涌，低声诵诗，神色落寞）：不才明主弃，多病故人疏……\n唐玄宗（面色转沉，声音中带着不悦）：你自不曾主动入仕，朕从未弃你不用！怎能作诗污蔑于朕？\n孟浩然（面露难色，窘迫无言）\n唐玄宗（面露失望，摆手示意对方退去）：既有此怨怼之心，你便归乡隐居去吧。"
+    },
+    {
+      "cell": "L24",
+      "row": 24,
+      "column": "L",
+      "value": "王维\n唐玄宗\n孟浩然"
+    },
+    {
+      "cell": "M24",
+      "row": 24,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N24",
+      "row": 24,
+      "column": "N",
+      "value": "官员\n皇帝\n平民诗人"
+    },
+    {
+      "cell": "O24",
+      "row": 24,
+      "column": "O",
+      "value": "约27\n43岁\n约40岁"
+    },
+    {
+      "cell": "P24",
+      "row": 24,
+      "column": "P",
+      "value": "同上\n帝王常服\n文人服饰"
+    },
+    {
+      "cell": "R24",
+      "row": 24,
+      "column": "R",
+      "value": "孟浩然紧张"
+    },
+    {
+      "cell": "S24",
+      "row": 24,
+      "column": "S",
+      "value": "瑟缩"
+    },
+    {
+      "cell": "T24",
+      "row": 24,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "V24",
+      "row": 24,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "X24",
+      "row": 24,
+      "column": "X",
+      "value": "压抑"
+    },
+    {
+      "cell": "E27",
+      "row": 27,
+      "column": "E",
+      "value": "三-8"
+    },
+    {
+      "cell": "G27",
+      "row": 27,
+      "column": "G",
+      "value": "回到《新唐书》特写，周围出现各种学者头像，气泡框文字“查无实据”“不尽不实”“与史料不符”等或盖章证伪。"
+    },
+    {
+      "cell": "H27",
+      "row": 27,
+      "column": "H",
+      "value": "此段故事虽被诸多学者认为有杜撰之嫌，但孟浩然怀才难遇、终身未仕却是不争的事实。"
+    },
+    {
+      "cell": "B28",
+      "row": 28,
+      "column": "B",
+      "value": "四"
+    },
+    {
+      "cell": "C28",
+      "row": 28,
+      "column": "C",
+      "value": "漫游吴越夜宿建德"
+    },
+    {
+      "cell": "D28",
+      "row": 28,
+      "column": "D",
+      "value": "说明漫游吴越的原因（作《宿建德江》的大背景），展示建德江傍晚环境（作《宿建德江》的小背景）；两大重点：\n1.漫游路线\n2.江景"
+    },
+    {
+      "cell": "E28",
+      "row": 28,
+      "column": "E",
+      "value": "四-1"
+    },
+    {
+      "cell": "G28",
+      "row": 28,
+      "column": "G",
+      "value": "孟浩然衣着朴素，走在乡野山间的路上，神态放松，左顾右盼欣赏风景。"
+    },
+    {
+      "cell": "H28",
+      "row": 28,
+      "column": "H",
+      "value": "仕途路断，孟浩然决定去吴越走走——与其说是游历，不如说是散心。"
+    },
+    {
+      "cell": "L28",
+      "row": 28,
+      "column": "L",
+      "value": "孟浩然"
+    },
+    {
+      "cell": "M28",
+      "row": 28,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N28",
+      "row": 28,
+      "column": "N",
+      "value": "中年读书人"
+    },
+    {
+      "cell": "O28",
+      "row": 28,
+      "column": "O",
+      "value": "40"
+    },
+    {
+      "cell": "P28",
+      "row": 28,
+      "column": "P",
+      "value": "唐代旅人服饰"
+    },
+    {
+      "cell": "E29",
+      "row": 29,
+      "column": "E",
+      "value": "四-2"
+    },
+    {
+      "cell": "G29",
+      "row": 29,
+      "column": "G",
+      "value": "农历三月，孟浩然在江夏某客栈住下。"
+    },
+    {
+      "cell": "H29",
+      "row": 29,
+      "column": "H",
+      "value": "一年农历三月，孟浩然经过江夏，一位年轻后生慕名来访，他就是被后人誉为“诗仙”的李白。"
+    },
+    {
+      "cell": "Y29",
+      "row": 29,
+      "column": "Y",
+      "value": "江夏地区的客栈"
+    },
+    {
+      "cell": "E30",
+      "row": 30,
+      "column": "E",
+      "value": "四-3"
+    },
+    {
+      "cell": "G30",
+      "row": 30,
+      "column": "G",
+      "value": "28岁的李白登门拜访孟浩然。\n"
+    },
+    {
+      "cell": "J30",
+      "row": 30,
+      "column": "J",
+      "value": "李白：敢问孟夫子可在屋中？\n……\n"
+    },
+    {
+      "cell": "L30",
+      "row": 30,
+      "column": "L",
+      "value": "李白，字太白\n孟浩然"
+    },
+    {
+      "cell": "M30",
+      "row": 30,
+      "column": "M",
+      "value": "唐\n唐"
+    },
+    {
+      "cell": "N30",
+      "row": 30,
+      "column": "N",
+      "value": "诗人\n诗人"
+    },
+    {
+      "cell": "O30",
+      "row": 30,
+      "column": "O",
+      "value": "28\n42"
+    },
+    {
+      "cell": "P30",
+      "row": 30,
+      "column": "P",
+      "value": "唐代文人服饰"
+    },
+    {
+      "cell": "R30",
+      "row": 30,
+      "column": "R",
+      "value": "初见时欢快"
+    },
+    {
+      "cell": "T30",
+      "row": 30,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U30",
+      "row": 30,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V30",
+      "row": 30,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W30",
+      "row": 30,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "X30",
+      "row": 30,
+      "column": "X",
+      "value": "欢快"
+    },
+    {
+      "cell": "E32",
+      "row": 32,
+      "column": "E",
+      "value": "四-4"
+    },
+    {
+      "cell": "G32",
+      "row": 32,
+      "column": "G",
+      "value": "李白与孟浩然对应畅谈场景。"
+    },
+    {
+      "cell": "H32",
+      "row": 32,
+      "column": "H",
+      "value": "李白对孟浩然的诗倾慕已久，两人一见如故，相谈甚欢。"
+    },
+    {
+      "cell": "L32",
+      "row": 32,
+      "column": "L",
+      "value": "李白，字太白\n孟浩然"
+    },
+    {
+      "cell": "M32",
+      "row": 32,
+      "column": "M",
+      "value": "唐\n唐"
+    },
+    {
+      "cell": "N32",
+      "row": 32,
+      "column": "N",
+      "value": "诗人\n诗人"
+    },
+    {
+      "cell": "O32",
+      "row": 32,
+      "column": "O",
+      "value": "28\n42"
+    },
+    {
+      "cell": "P32",
+      "row": 32,
+      "column": "P",
+      "value": "唐代文人服饰"
+    },
+    {
+      "cell": "R32",
+      "row": 32,
+      "column": "R",
+      "value": "欢快"
+    },
+    {
+      "cell": "T32",
+      "row": 32,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U32",
+      "row": 32,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V32",
+      "row": 32,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W32",
+      "row": 32,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "X32",
+      "row": 32,
+      "column": "X",
+      "value": "喜庆"
+    },
+    {
+      "cell": "E34",
+      "row": 34,
+      "column": "E",
+      "value": "四-5"
+    },
+    {
+      "cell": "G34",
+      "row": 34,
+      "column": "G",
+      "value": "黄鹤楼上饯别。"
+    },
+    {
+      "cell": "H34",
+      "row": 34,
+      "column": "H",
+      "value": "孟浩然要再访吴越，李白特地在黄鹤楼为其送别。"
+    },
+    {
+      "cell": "L34",
+      "row": 34,
+      "column": "L",
+      "value": "李白，字太白\n孟浩然"
+    },
+    {
+      "cell": "M34",
+      "row": 34,
+      "column": "M",
+      "value": "唐\n唐"
+    },
+    {
+      "cell": "N34",
+      "row": 34,
+      "column": "N",
+      "value": "诗人\n诗人"
+    },
+    {
+      "cell": "O34",
+      "row": 34,
+      "column": "O",
+      "value": "28\n42"
+    },
+    {
+      "cell": "P34",
+      "row": 34,
+      "column": "P",
+      "value": "唐代文人服饰"
+    },
+    {
+      "cell": "R34",
+      "row": 34,
+      "column": "R",
+      "value": "不舍"
+    },
+    {
+      "cell": "T34",
+      "row": 34,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U34",
+      "row": 34,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V34",
+      "row": 34,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W34",
+      "row": 34,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "X34",
+      "row": 34,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "Y34",
+      "row": 34,
+      "column": "Y",
+      "value": "黄鹤楼，楼上内景"
+    },
+    {
+      "cell": "E36",
+      "row": 36,
+      "column": "E",
+      "value": "四-6"
+    },
+    {
+      "cell": "G36",
+      "row": 36,
+      "column": "G",
+      "value": "黄鹤楼上，李白举杯相送孟浩然"
+    },
+    {
+      "cell": "J36",
+      "row": 36,
+      "column": "J",
+      "value": "李白：孟兄此去扬州，一路珍重。\n孟浩然：太白，珍重。"
+    },
+    {
+      "cell": "L36",
+      "row": 36,
+      "column": "L",
+      "value": "李白，字太白\n孟浩然"
+    },
+    {
+      "cell": "M36",
+      "row": 36,
+      "column": "M",
+      "value": "唐\n唐"
+    },
+    {
+      "cell": "N36",
+      "row": 36,
+      "column": "N",
+      "value": "诗人\n诗人"
+    },
+    {
+      "cell": "O36",
+      "row": 36,
+      "column": "O",
+      "value": "28\n42"
+    },
+    {
+      "cell": "P36",
+      "row": 36,
+      "column": "P",
+      "value": "唐代文人服饰"
+    },
+    {
+      "cell": "R36",
+      "row": 36,
+      "column": "R",
+      "value": "不舍"
+    },
+    {
+      "cell": "T36",
+      "row": 36,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U36",
+      "row": 36,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V36",
+      "row": 36,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W36",
+      "row": 36,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "X36",
+      "row": 36,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "E38",
+      "row": 38,
+      "column": "E",
+      "value": "四-7"
+    },
+    {
+      "cell": "G38",
+      "row": 38,
+      "column": "G",
+      "value": "孟浩然坐船离去，船远了，李白还站在楼上望着。"
+    },
+    {
+      "cell": "J38",
+      "row": 38,
+      "column": "J",
+      "value": "李白：故人西辞黄鹤楼，烟花三月下扬州。\n……（声音渐弱）"
+    },
+    {
+      "cell": "K38",
+      "row": 38,
+      "column": "K",
+      "value": "故人西辞黄鹤楼，烟花三月下扬州。——李白《黄鹤楼送孟浩然之广陵》"
+    },
+    {
+      "cell": "L38",
+      "row": 38,
+      "column": "L",
+      "value": "李白，字太白"
+    },
+    {
+      "cell": "M38",
+      "row": 38,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N38",
+      "row": 38,
+      "column": "N",
+      "value": "诗人"
+    },
+    {
+      "cell": "O38",
+      "row": 38,
+      "column": "O",
+      "value": "28"
+    },
+    {
+      "cell": "P38",
+      "row": 38,
+      "column": "P",
+      "value": "唐代文人服饰"
+    },
+    {
+      "cell": "R38",
+      "row": 38,
+      "column": "R",
+      "value": "不舍"
+    },
+    {
+      "cell": "T38",
+      "row": 38,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U38",
+      "row": 38,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V38",
+      "row": 38,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W38",
+      "row": 38,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "X38",
+      "row": 38,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "AE38",
+      "row": 38,
+      "column": "AE",
+      "value": "唐代的船，要有“帆”，但是形制不能太大"
+    },
+    {
+      "cell": "E39",
+      "row": 39,
+      "column": "E",
+      "value": "四-8"
+    },
+    {
+      "cell": "G39",
+      "row": 39,
+      "column": "G",
+      "value": "江面上只剩一点帆影，渐渐化入天际。"
+    },
+    {
+      "cell": "H39",
+      "row": 39,
+      "column": "H",
+      "value": "这是盛唐最风流的一场送别，可孟浩然的心里，刚经历长安的失意，这烟花春色里，其实藏着说不尽的滋味。"
+    },
+    {
+      "cell": "T39",
+      "row": 39,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U39",
+      "row": 39,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V39",
+      "row": 39,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W39",
+      "row": 39,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "X39",
+      "row": 39,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "E40",
+      "row": 40,
+      "column": "E",
+      "value": "四-9"
+    },
+    {
+      "cell": "G40",
+      "row": 40,
+      "column": "G",
+      "value": "暮色江景，烟雾笼罩的小洲，小船缓缓靠岸；孟浩然独坐船头，仰望暮色，低头看水中月影。"
+    },
+    {
+      "cell": "H40",
+      "row": 40,
+      "column": "H",
+      "value": "漫游吴越期间，孟浩然行至建德江。天色向晚，他让船夫把船靠向一片烟雾笼罩的小洲，面对暮色和旷野，写下了这首《宿建德江》。"
+    },
+    {
+      "cell": "L40",
+      "row": 40,
+      "column": "L",
+      "value": "孟浩然"
+    },
+    {
+      "cell": "M40",
+      "row": 40,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N40",
+      "row": 40,
+      "column": "N",
+      "value": "诗人"
+    },
+    {
+      "cell": "O40",
+      "row": 40,
+      "column": "O",
+      "value": "42"
+    },
+    {
+      "cell": "P40",
+      "row": 40,
+      "column": "P",
+      "value": "唐代旅人服饰"
+    },
+    {
+      "cell": "R40",
+      "row": 40,
+      "column": "R",
+      "value": "落寞"
+    },
+    {
+      "cell": "T40",
+      "row": 40,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U40",
+      "row": 40,
+      "column": "U",
+      "value": "傍晚"
+    },
+    {
+      "cell": "V40",
+      "row": 40,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W40",
+      "row": 40,
+      "column": "W",
+      "value": "初秋"
+    },
+    {
+      "cell": "X40",
+      "row": 40,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "AE40",
+      "row": 40,
+      "column": "AE",
+      "value": "唐代小舟，可溯江而行的真实情况下，越小越简陋越好"
+    }
+  ]
+}

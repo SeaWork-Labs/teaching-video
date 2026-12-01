@@ -1,0 +1,31 @@
+{
+  "course_id": "001",
+  "title": "登鹳雀楼",
+  "author": "王之涣",
+  "text": "白日依山尽，黄河入海流。欲穷千里目，更上一层楼。",
+  "grade": "小学",
+  "edition": "用户未指定",
+  "teaching_goals": [
+    "跟随诗句感受视野的展开"
+  ],
+  "requested_types": [
+    "content"
+  ],
+  "constraints": {
+    "target_seconds": 45
+  },
+  "supplied_sources": [],
+  "downstream_profile": {},
+  "locked_fields": {
+    "text": "白日依山尽，黄河入海流。欲穷千里目，更上一层楼。"
+  },
+  "subject": "chinese",
+  "duration_spec": {
+    "raw_request": "45秒",
+    "min_seconds": 45,
+    "max_seconds": 45,
+    "planning_target_seconds": 45,
+    "mode": "exact",
+    "origin": "user"
+  }
+}

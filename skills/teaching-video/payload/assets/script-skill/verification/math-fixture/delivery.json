@@ -1,0 +1,501 @@
+{
+  "schema_version": "1.2",
+  "status": "ready",
+  "course": {
+    "course_id": "math-count-fixture",
+    "title": "封闭路径等距植树",
+    "text": "周长十二米的闭合路径，每隔两米种一棵树。起点种树，闭合时不重复种。",
+    "teaching_goals": [
+      "通过闭合操作理解树与间隔一一对应"
+    ],
+    "locked_fields": {}
+  },
+  "decisions": {
+    "input_resolutions": [
+      {
+        "field": "text",
+        "value": "周长十二米的闭合路径，每隔两米种一棵树。起点种树，闭合时不重复种。",
+        "origin": "user",
+        "reason": "合成测试输入"
+      }
+    ],
+    "type_reason": "合成任务要求完整讲解",
+    "exceptions": [],
+    "research_scope": "合成契约夹具；没有真实多课LLM生产与独立质量评测",
+    "downstream_compatibility": "neutral_contract",
+    "clarifications": []
+  },
+  "sources": [
+    {
+      "id": "source-text",
+      "kind": "user_text",
+      "title": "合成数学测试题面",
+      "locator": "测试构造",
+      "excerpt": "合成测试题面：周长十二米，间距两米，闭合时不重复计起点。只验证合同，不代表实际教材来源。",
+      "snapshot_path": "evidence/text.txt",
+      "source_url": "",
+      "retrieved_on": "2026-11-03",
+      "verification": "user_supplied"
+    }
+  ],
+  "claims": [
+    {
+      "id": "math-count",
+      "kind": "mathematical_derivation",
+      "statement": "闭合路径上六个两米间隔对应六棵树",
+      "scope": "十二米闭合路径的等距模型",
+      "source_ids": [
+        "source-text"
+      ],
+      "support": "12/2=6个间隔；每段起点各对应一棵，终点回到起点，不再加一棵。",
+      "uncertainty": "仅用于合成合同测试；不声称已验证教材或画面"
+    },
+    {
+      "id": "math-staging",
+      "kind": "visual_convention",
+      "statement": "俯视模型演示",
+      "scope": "虚构演示场景",
+      "source_ids": [],
+      "support": "为显示路径与计数作构图设计",
+      "uncertainty": ""
+    }
+  ],
+  "assets": {
+    "characters": [],
+    "props": [],
+    "scenes": [
+      {
+        "id": "scene-model",
+        "description": "中性背景上的闭合路径模型",
+        "claim_ids": [
+          "math-staging"
+        ],
+        "rule_ids": [],
+        "reference_files": [],
+        "dynasty": "现代示意，无历史复原",
+        "period": "不适用",
+        "region": "非实景模型",
+        "interior_exterior": "interior",
+        "season": "不适用",
+        "time_of_day": "不适用",
+        "lighting": "均匀无投影干扰",
+        "architecture": "无",
+        "landscape": "无",
+        "flora_fauna": "六个树形标记作为数学符号，不呈现植物细节",
+        "spatial_layout": "俯视路径，起点在正上方"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "id": "video-1",
+      "title": "回到起点",
+      "type": "math_explanation",
+      "placement": "concept_instruction",
+      "content_scope": "knowledge_scenario",
+      "text_selection": "",
+      "purpose": "讲清闭合计数关系",
+      "cognitive_anchor": "末段终点回到已种起点",
+      "production_boundaries": [
+        "模型不表现真实种植工艺"
+      ],
+      "target_duration_seconds": 24,
+      "segments": [
+        {
+          "id": "segment-1",
+          "description": "六段依次闭合",
+          "teaching_focus": [
+            "通过闭合操作理解树与间隔一一对应"
+          ],
+          "coverage": [
+            {
+              "focus": "通过闭合操作理解树与间隔一一对应",
+              "shot_id": "shot-2",
+              "element_ids": [
+                "action-2",
+                "overlay-2"
+              ],
+              "observable_evidence": "回到起点不添加第七棵，显示六段对应六棵"
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-1",
+          "segment_id": "segment-1",
+          "duration_seconds": 12,
+          "timing_status": "estimated",
+          "visual": "俯视十二米闭合路径，六个等距标记依次出现；末段终点回到起点，不加新标记。",
+          "character_ids": [],
+          "scene_id": "scene-model",
+          "prop_ids": [],
+          "claim_ids": [
+            "math-count",
+            "math-staging"
+          ],
+          "reference_files": [],
+          "audio": [
+            {
+              "id": "audio-1",
+              "channel": "narration",
+              "speaker_id": "narrator",
+              "addressee_ids": [],
+              "text": "每隔两米种一棵树，沿着花坛继续。",
+              "performance": "清晰解释，末尾留观察时间",
+              "start": 0,
+              "end": 8,
+              "claim_ids": [
+                "math-count"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "id": "action-1",
+              "description": "按路径高亮对应间隔和起点，闭合处不增加标记",
+              "start": 0,
+              "end": 10,
+              "mode": "parallel",
+              "anchor": {
+                "audio_id": "audio-1",
+                "quote": "两米",
+                "edge": "start",
+                "occurrence": 1
+              }
+            }
+          ],
+          "overlays": [
+            {
+              "id": "overlay-1",
+              "text": "每段2米",
+              "purpose": "显示条件",
+              "start": 2,
+              "end": 12,
+              "anchor": {
+                "audio_id": "audio-1",
+                "quote": "两米",
+                "edge": "start",
+                "occurrence": 1
+              },
+              "claim_ids": [
+                "math-count"
+              ]
+            }
+          ],
+          "transition": {
+            "from_shot_id": "",
+            "time_change": "连续",
+            "spatial_continuity": "同一路径同一起点",
+            "character_state": "无人",
+            "prop_state": "计数进度承接"
+          },
+          "acceptance": {
+            "must_achieve": [
+              "模型数量和算式一致"
+            ],
+            "unacceptable": [
+              "重复计算闭合起点"
+            ],
+            "flexible": [
+              "背景颜色"
+            ]
+          },
+          "camera": {
+            "framing": "全景",
+            "angle": "正俯视",
+            "movement": "固定"
+          },
+          "atmosphere": "清晰、从容，以高亮提示操作进度",
+          "sound_cues": []
+        },
+        {
+          "id": "shot-2",
+          "segment_id": "segment-1",
+          "duration_seconds": 12,
+          "timing_status": "estimated",
+          "visual": "俯视十二米闭合路径，六个等距标记依次出现；末段终点回到起点，不加新标记。",
+          "character_ids": [],
+          "scene_id": "scene-model",
+          "prop_ids": [],
+          "claim_ids": [
+            "math-count",
+            "math-staging"
+          ],
+          "reference_files": [],
+          "audio": [
+            {
+              "id": "audio-2",
+              "channel": "narration",
+              "speaker_id": "narrator",
+              "addressee_ids": [],
+              "text": "回到起点，这里已经有树了。六个间隔对应六棵树。",
+              "performance": "清晰解释，末尾留观察时间",
+              "start": 0,
+              "end": 8,
+              "claim_ids": [
+                "math-count"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "id": "action-2",
+              "description": "按路径高亮对应间隔和起点，闭合处不增加标记",
+              "start": 0,
+              "end": 10,
+              "mode": "parallel",
+              "anchor": {
+                "audio_id": "audio-2",
+                "quote": "起点",
+                "edge": "start",
+                "occurrence": 1
+              }
+            }
+          ],
+          "overlays": [
+            {
+              "id": "overlay-2",
+              "text": "12 ÷ 2 = 6（棵）",
+              "purpose": "对应计数结果",
+              "start": 2,
+              "end": 12,
+              "anchor": {
+                "audio_id": "audio-2",
+                "quote": "起点",
+                "edge": "start",
+                "occurrence": 1
+              },
+              "claim_ids": [
+                "math-count"
+              ]
+            }
+          ],
+          "transition": {
+            "from_shot_id": "shot-1",
+            "time_change": "连续",
+            "spatial_continuity": "同一路径同一起点",
+            "character_state": "无人",
+            "prop_state": "计数进度承接"
+          },
+          "acceptance": {
+            "must_achieve": [
+              "模型数量和算式一致"
+            ],
+            "unacceptable": [
+              "重复计算闭合起点"
+            ],
+            "flexible": [
+              "背景颜色"
+            ]
+          },
+          "camera": {
+            "framing": "全景",
+            "angle": "正俯视",
+            "movement": "固定"
+          },
+          "atmosphere": "清晰、从容，以高亮提示操作进度",
+          "sound_cues": []
+        }
+      ],
+      "acceptance": {
+        "must_achieve": [
+          "模型数量和算式一致"
+        ],
+        "unacceptable": [
+          "重复计算闭合起点"
+        ],
+        "flexible": [
+          "背景颜色"
+        ]
+      },
+      "duration_spec": {
+        "raw_request": "24秒",
+        "min_seconds": 24,
+        "max_seconds": 24,
+        "planning_target_seconds": 24,
+        "mode": "exact",
+        "origin": "user"
+      },
+      "capacity_plan": {
+        "learning_load": "理解闭合路径终点回到起点，因此六个间隔对应六棵树。",
+        "must_cover": [
+          {
+            "point": "通过闭合操作理解树与间隔一一对应",
+            "depth": "demonstrate",
+            "segment_id": "segment-1"
+          }
+        ],
+        "deferred_or_omitted": [
+          "不影响闭合计数判断的背景补充"
+        ],
+        "pace_strategy": "先正常解释条件，再留出闭合观察和操作停顿。",
+        "time_budget": [
+          {
+            "segment_id": "segment-1",
+            "seconds": 24,
+            "speech_seconds": 16,
+            "observation_seconds": 4,
+            "action_pause_seconds": 4,
+            "reason": "需要完整呈现路径闭合、回到起点和计数结论。"
+          }
+        ],
+        "fit_status": "fit"
+      },
+      "math_design": {
+        "learning_stage": "explanation",
+        "curriculum_basis": {
+          "positioning": "已理解等距与除法的学习者；不指定教材版本",
+          "prerequisites": [
+            "等距",
+            "除法"
+          ],
+          "source_ids": [
+            "source-text"
+          ],
+          "basis_note": "本题条件与前置操作的分析；合成测试不推定真实年级"
+        },
+        "core_question": "闭合时是否还要增加一棵树？",
+        "learning_outcome": "通过闭合操作理解树与间隔一一对应",
+        "entry_route": "manipulation",
+        "route_reason": "用闭合操作解释终点与起点重合",
+        "disclosure": {
+          "show": [
+            "十二米、两米间隔、六棵和闭合计数理由"
+          ],
+          "withhold": [],
+          "next_class_step": "比较不闭合路径的端点条件"
+        },
+        "math_claim_ids": [
+          "math-count"
+        ],
+        "representations": [
+          {
+            "id": "rep-1",
+            "shot_id": "shot-1",
+            "element_ids": [
+              "action-1",
+              "overlay-1"
+            ],
+            "kind": "model",
+            "specification": "六个等距位置，路径坐标按弧长0、2、4、6、8、10米标记；12米回0米。",
+            "invariants": [
+              "总周长十二米",
+              "相邻沿路径距离两米",
+              "终点与起点同一位置"
+            ],
+            "rendering": "controlled_animation",
+            "verification": "逐个检查六个位置，确认闭合后仍为六个标记"
+          },
+          {
+            "id": "rep-2",
+            "shot_id": "shot-2",
+            "element_ids": [
+              "action-2",
+              "overlay-2"
+            ],
+            "kind": "model",
+            "specification": "六个等距位置，路径坐标按弧长0、2、4、6、8、10米标记；12米回0米。",
+            "invariants": [
+              "总周长十二米",
+              "相邻沿路径距离两米",
+              "终点与起点同一位置"
+            ],
+            "rendering": "controlled_animation",
+            "verification": "逐个检查六个位置，确认闭合后仍为六个标记"
+          }
+        ],
+        "observation_windows": [
+          {
+            "shot_id": "shot-2",
+            "start": 8,
+            "end": 12,
+            "purpose": "观察闭合起点与六棵对应",
+            "mode": "silent"
+          }
+        ]
+      }
+    }
+  ],
+  "audit": {
+    "method": "staged_self_review",
+    "rounds": 1,
+    "contract_checked": true,
+    "ai_content_reviewed": true,
+    "downstream_tested": false,
+    "render_reviewed": false,
+    "checks": [
+      {
+        "id": "video-1_math_curriculum",
+        "location": "videos[0]",
+        "result": "pass",
+        "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+      },
+      {
+        "id": "video-1_math_mathematics",
+        "location": "videos[0]",
+        "result": "pass",
+        "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+      },
+      {
+        "id": "video-1_math_disclosure",
+        "location": "videos[0]",
+        "result": "pass",
+        "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+      },
+      {
+        "id": "video-1_math_representation",
+        "location": "videos[0]",
+        "result": "pass",
+        "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+      },
+      {
+        "id": "video-1_math_timing",
+        "location": "videos[0]",
+        "result": "pass",
+        "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+      },
+      {
+        "id": "video-1_math_continuity",
+        "location": "videos[0]",
+        "result": "pass",
+        "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+      },
+      {
+        "id": "video-1_capacity_pacing",
+        "location": "videos[0]",
+        "result": "pass",
+        "evidence": "模拟容量与节奏审稿记录，仅测合同字段；不代表实际内容评估"
+      }
+    ],
+    "issues": []
+  },
+  "failures": [],
+  "files": [
+    {
+      "path": "evidence/text.txt",
+      "kind": "evidence",
+      "bytes": 132,
+      "sha256": "7933cfc04767c324c90372199c8f7329c74e6f72a2d0aba25742593b0023fbf5"
+    },
+    {
+      "path": "脚本.md",
+      "kind": "script",
+      "bytes": 8887,
+      "sha256": "ea45888d89bdd69428123864518a613d6d475bc87c2614f39ce41996661d0c99"
+    },
+    {
+      "path": "镜头表.csv",
+      "kind": "shot_table",
+      "bytes": 6492,
+      "sha256": "97f4b26018c697107895c24035e307a8970c93537c7a57755f7182a967244a95"
+    },
+    {
+      "path": "audit.json",
+      "kind": "audit",
+      "bytes": 1598,
+      "sha256": "c90cdcaad35a8c32b4a9fb499626c6fba4ad9b38a933b36fdf29f5afc410b3f7"
+    }
+  ],
+  "subject": "math"
+}

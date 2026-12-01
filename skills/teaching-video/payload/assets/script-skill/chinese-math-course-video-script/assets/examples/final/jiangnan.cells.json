@@ -1,0 +1,1974 @@
+{
+  "source_id": "jiangnan",
+  "title": "古诗江南视频脚本",
+  "sheet_name": "示例",
+  "revision": 831,
+  "retrieved_on": "2026-11-03",
+  "status": "user_confirmed_final",
+  "status_basis": "用户于2026-11-03确认定稿",
+  "verification": "text_snapshot_not_fact_checked",
+  "ranges": [
+    "A1:AP209"
+  ],
+  "merged_cells": [
+    {
+      "range": "A1:A3"
+    },
+    {
+      "range": "A4:A16"
+    },
+    {
+      "range": "A17:A26"
+    },
+    {
+      "range": "B1:B3"
+    },
+    {
+      "range": "B4:B9"
+    },
+    {
+      "range": "B11:B13"
+    },
+    {
+      "range": "B19:B25"
+    },
+    {
+      "range": "B17:B18"
+    },
+    {
+      "range": "B14:B16"
+    },
+    {
+      "range": "C1:C3"
+    },
+    {
+      "range": "C4:C9"
+    },
+    {
+      "range": "C11:C13"
+    },
+    {
+      "range": "C17:C18"
+    },
+    {
+      "range": "C14:C16"
+    },
+    {
+      "range": "D1:D3"
+    },
+    {
+      "range": "D4:D8"
+    },
+    {
+      "range": "D11:D13"
+    },
+    {
+      "range": "D17:D18"
+    },
+    {
+      "range": "D22:D25"
+    },
+    {
+      "range": "D14:D16"
+    },
+    {
+      "range": "E1:E3"
+    },
+    {
+      "range": "E4:E6"
+    },
+    {
+      "range": "F1:F3"
+    },
+    {
+      "range": "F4:F6"
+    },
+    {
+      "range": "G2:G3"
+    },
+    {
+      "range": "G1:K1"
+    },
+    {
+      "range": "G4:G6"
+    },
+    {
+      "range": "H2:H3"
+    },
+    {
+      "range": "H4:H6"
+    },
+    {
+      "range": "H17:H18"
+    },
+    {
+      "range": "I2:I3"
+    },
+    {
+      "range": "I4:I6"
+    },
+    {
+      "range": "J2:J3"
+    },
+    {
+      "range": "J4:J6"
+    },
+    {
+      "range": "K2:K3"
+    },
+    {
+      "range": "K4:K6"
+    },
+    {
+      "range": "L1:S1"
+    },
+    {
+      "range": "L2:L3"
+    },
+    {
+      "range": "L4:L6"
+    },
+    {
+      "range": "M2:M3"
+    },
+    {
+      "range": "M4:M6"
+    },
+    {
+      "range": "M7:M8"
+    },
+    {
+      "range": "N2:N3"
+    },
+    {
+      "range": "N4:N6"
+    },
+    {
+      "range": "N7:N8"
+    },
+    {
+      "range": "O2:O3"
+    },
+    {
+      "range": "O4:O6"
+    },
+    {
+      "range": "O7:O8"
+    },
+    {
+      "range": "P2:Q2"
+    },
+    {
+      "range": "P4:P6"
+    },
+    {
+      "range": "P7:P8"
+    },
+    {
+      "range": "Q4:Q6"
+    },
+    {
+      "range": "R2:R3"
+    },
+    {
+      "range": "R4:R6"
+    },
+    {
+      "range": "S2:S3"
+    },
+    {
+      "range": "S4:S6"
+    },
+    {
+      "range": "T1:AD1"
+    },
+    {
+      "range": "T2:T3"
+    },
+    {
+      "range": "T4:T6"
+    },
+    {
+      "range": "U2:U3"
+    },
+    {
+      "range": "U4:U6"
+    },
+    {
+      "range": "V2:V3"
+    },
+    {
+      "range": "V4:V6"
+    },
+    {
+      "range": "W2:W3"
+    },
+    {
+      "range": "W4:W6"
+    },
+    {
+      "range": "X2:X3"
+    },
+    {
+      "range": "X4:X6"
+    },
+    {
+      "range": "Y2:Z2"
+    },
+    {
+      "range": "AA2:AB2"
+    },
+    {
+      "range": "AC2:AD2"
+    },
+    {
+      "range": "AE1:AP1"
+    },
+    {
+      "range": "AE2:AF2"
+    },
+    {
+      "range": "AG2:AH2"
+    },
+    {
+      "range": "AI2:AJ2"
+    },
+    {
+      "range": "AK2:AL2"
+    },
+    {
+      "range": "AM2:AN2"
+    },
+    {
+      "range": "AO2:AP2"
+    }
+  ],
+  "hidden_rows": [],
+  "hidden_columns": [],
+  "scope": "全部非空单元格显示值；保留原字与空白，不填充合并格。排除图片、附件、样式、评论及访问标识。",
+  "nonempty_cell_count": 287,
+  "cells": [
+    {
+      "cell": "A1",
+      "row": 1,
+      "column": "A",
+      "value": "视频名称"
+    },
+    {
+      "cell": "B1",
+      "row": 1,
+      "column": "B",
+      "value": "视频片段序号"
+    },
+    {
+      "cell": "C1",
+      "row": 1,
+      "column": "C",
+      "value": "该片段内容描述"
+    },
+    {
+      "cell": "D1",
+      "row": 1,
+      "column": "D",
+      "value": "该片段教学重点\n（作为教学设计者，要求视频的画面和台词中一定要呈现出来的内容。后续制作的时候会第一优先级遵循）"
+    },
+    {
+      "cell": "E1",
+      "row": 1,
+      "column": "E",
+      "value": "分镜序号"
+    },
+    {
+      "cell": "F1",
+      "row": 1,
+      "column": "F",
+      "value": "分镜图\n（脚本作者、文博专家都不用管，视频编导会根据后面的内容来出图供审核）"
+    },
+    {
+      "cell": "G1",
+      "row": 1,
+      "column": "G",
+      "value": "分镜音画对应\n（注意不要太长的台词内容对应太短促的画面，否则视频没法做。\n一般台词五个字对应视频时长一秒钟，宁可画面丰富些，也别台词太多。）"
+    },
+    {
+      "cell": "L1",
+      "row": 1,
+      "column": "L",
+      "value": "人物需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）\n（若有多人，每个人的信息在表格内单起一行。）"
+    },
+    {
+      "cell": "T1",
+      "row": 1,
+      "column": "T",
+      "value": "场景需求\n（如果跟上个分镜相同，可以直接写“同上”）"
+    },
+    {
+      "cell": "AE1",
+      "row": 1,
+      "column": "AE",
+      "value": "道具需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）"
+    },
+    {
+      "cell": "G2",
+      "row": 2,
+      "column": "G",
+      "value": "分镜画面内容"
+    },
+    {
+      "cell": "H2",
+      "row": 2,
+      "column": "H",
+      "value": "分镜匹配旁白"
+    },
+    {
+      "cell": "I2",
+      "row": 2,
+      "column": "I",
+      "value": "分镜匹配独白"
+    },
+    {
+      "cell": "J2",
+      "row": 2,
+      "column": "J",
+      "value": "分镜匹配对话"
+    },
+    {
+      "cell": "K2",
+      "row": 2,
+      "column": "K",
+      "value": "分镜匹配贴片文案\n（人物字号、地名、诗句上屏等）"
+    },
+    {
+      "cell": "L2",
+      "row": 2,
+      "column": "L",
+      "value": "姓名、字号"
+    },
+    {
+      "cell": "M2",
+      "row": 2,
+      "column": "M",
+      "value": "所处朝代"
+    },
+    {
+      "cell": "N2",
+      "row": 2,
+      "column": "N",
+      "value": "身份"
+    },
+    {
+      "cell": "O2",
+      "row": 2,
+      "column": "O",
+      "value": "年龄"
+    },
+    {
+      "cell": "P2",
+      "row": 2,
+      "column": "P",
+      "value": "衣着\n（服饰制式、色彩、配饰细节）"
+    },
+    {
+      "cell": "R2",
+      "row": 2,
+      "column": "R",
+      "value": "神态"
+    },
+    {
+      "cell": "S2",
+      "row": 2,
+      "column": "S",
+      "value": "体态"
+    },
+    {
+      "cell": "T2",
+      "row": 2,
+      "column": "T",
+      "value": "景别"
+    },
+    {
+      "cell": "U2",
+      "row": 2,
+      "column": "U",
+      "value": "光线"
+    },
+    {
+      "cell": "V2",
+      "row": 2,
+      "column": "V",
+      "value": "室内室外"
+    },
+    {
+      "cell": "W2",
+      "row": 2,
+      "column": "W",
+      "value": "季节"
+    },
+    {
+      "cell": "X2",
+      "row": 2,
+      "column": "X",
+      "value": "氛围"
+    },
+    {
+      "cell": "Y2",
+      "row": 2,
+      "column": "Y",
+      "value": "建筑\n（若有，室内描述内景需求，室外描述外景需求，最好标明制式）"
+    },
+    {
+      "cell": "AA2",
+      "row": 2,
+      "column": "AA",
+      "value": "山水\n（若有，最好标明参考地）"
+    },
+    {
+      "cell": "AC2",
+      "row": 2,
+      "column": "AC",
+      "value": "动植物\n（若有，最好声明物种）"
+    },
+    {
+      "cell": "AE2",
+      "row": 2,
+      "column": "AE",
+      "value": "交通工具"
+    },
+    {
+      "cell": "AG2",
+      "row": 2,
+      "column": "AG",
+      "value": "生活用品"
+    },
+    {
+      "cell": "AI2",
+      "row": 2,
+      "column": "AI",
+      "value": "文具"
+    },
+    {
+      "cell": "AK2",
+      "row": 2,
+      "column": "AK",
+      "value": "工农商生产工具"
+    },
+    {
+      "cell": "AM2",
+      "row": 2,
+      "column": "AM",
+      "value": "文玩摆件"
+    },
+    {
+      "cell": "AO2",
+      "row": 2,
+      "column": "AO",
+      "value": "其他"
+    },
+    {
+      "cell": "P3",
+      "row": 3,
+      "column": "P",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Q3",
+      "row": 3,
+      "column": "Q",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "Y3",
+      "row": 3,
+      "column": "Y",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Z3",
+      "row": 3,
+      "column": "Z",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AA3",
+      "row": 3,
+      "column": "AA",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AB3",
+      "row": 3,
+      "column": "AB",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AC3",
+      "row": 3,
+      "column": "AC",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AD3",
+      "row": 3,
+      "column": "AD",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AE3",
+      "row": 3,
+      "column": "AE",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AF3",
+      "row": 3,
+      "column": "AF",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AG3",
+      "row": 3,
+      "column": "AG",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AH3",
+      "row": 3,
+      "column": "AH",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AI3",
+      "row": 3,
+      "column": "AI",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AJ3",
+      "row": 3,
+      "column": "AJ",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AK3",
+      "row": 3,
+      "column": "AK",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AL3",
+      "row": 3,
+      "column": "AL",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AM3",
+      "row": 3,
+      "column": "AM",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AN3",
+      "row": 3,
+      "column": "AN",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AO3",
+      "row": 3,
+      "column": "AO",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AP3",
+      "row": 3,
+      "column": "AP",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "A4",
+      "row": 4,
+      "column": "A",
+      "value": "汉代采诗官的寻歌之旅"
+    },
+    {
+      "cell": "B4",
+      "row": 4,
+      "column": "B",
+      "value": "一"
+    },
+    {
+      "cell": "C4",
+      "row": 4,
+      "column": "C",
+      "value": "汉代乐府官署采用夯土高墙、青瓦朱门的古朴建筑样式；外出采风的采诗官身着素色汉代便服，配竹笠、布带，背负竹简、手持木铎，装束贴合远行需求。"
+    },
+    {
+      "cell": "D4",
+      "row": 4,
+      "column": "D",
+      "value": " 汉承秦制，乐府建筑应延续了类似规制——夯土高墙、青瓦坡顶、朱漆大门，庄重而不失气度。"
+    },
+    {
+      "cell": "E4",
+      "row": 4,
+      "column": "E",
+      "value": "一-1"
+    },
+    {
+      "cell": "G4",
+      "row": 4,
+      "column": "G",
+      "value": "晨雾中，长安城一角渐显。乐府官署坐落于宫城之侧，夯土围墙厚实沉稳，青瓦屋顶层层叠叠，院落布局规整，钟鼓声由远及近，厚重肃穆"
+    },
+    {
+      "cell": "H4",
+      "row": 4,
+      "column": "H",
+      "value": "很久以前，在汉朝的长安城，有一个专门管音乐的地方，叫作 “乐府”。 "
+    },
+    {
+      "cell": "K4",
+      "row": 4,
+      "column": "K",
+      "value": "汉朝·长安·乐府"
+    },
+    {
+      "cell": "M4",
+      "row": 4,
+      "column": "M",
+      "value": "汉"
+    },
+    {
+      "cell": "N4",
+      "row": 4,
+      "column": "N",
+      "value": "官员"
+    },
+    {
+      "cell": "T4",
+      "row": 4,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U4",
+      "row": 4,
+      "column": "U",
+      "value": "清晨"
+    },
+    {
+      "cell": "V4",
+      "row": 4,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W4",
+      "row": 4,
+      "column": "W",
+      "value": "初夏"
+    },
+    {
+      "cell": "X4",
+      "row": 4,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "Y4",
+      "row": 4,
+      "column": "Y",
+      "value": "长安城 中远景外景"
+    },
+    {
+      "cell": "Y6",
+      "row": 6,
+      "column": "Y",
+      "value": "汉代乐府官署采用夯土高墙、青瓦朱门的古朴建筑样式"
+    },
+    {
+      "cell": "E7",
+      "row": 7,
+      "column": "E",
+      "value": "一-2"
+    },
+    {
+      "cell": "G7",
+      "row": 7,
+      "column": "G",
+      "value": "镜头从乐府大门摇向内部院落—— 年轻的采诗官（22岁左右，眼神明亮）站在乐府令面前。他背着竹简，手里紧紧握着木铎，一脸期待。"
+    },
+    {
+      "cell": "H7",
+      "row": 7,
+      "column": "H",
+      "value": "为了收集各地鲜活歌谣，乐府会派出采诗官，背着竹简、摇着木铎，远赴四方采集民歌。"
+    },
+    {
+      "cell": "J7",
+      "row": 7,
+      "column": "J",
+      "value": "采诗官：（双手抱拳，认真行礼）大人，我第一次去民间采诗，您有什么要叮嘱我的吗？\n乐府令：（捋着胡须，语重心长）你要记住哦，最好听的歌都藏在老百姓的生活里！你要用心去听，把最动人的歌谣带回长安来。 \n采诗官：（抱拳，声音洪亮）大人放心！我定不辱使命。"
+    },
+    {
+      "cell": "K7",
+      "row": 7,
+      "column": "K",
+      "value": "乐府令  采诗官"
+    },
+    {
+      "cell": "M7",
+      "row": 7,
+      "column": "M",
+      "value": "汉"
+    },
+    {
+      "cell": "N7",
+      "row": 7,
+      "column": "N",
+      "value": " 官员"
+    },
+    {
+      "cell": "O7",
+      "row": 7,
+      "column": "O",
+      "value": "采诗官：22\n乐府令：50"
+    },
+    {
+      "cell": "P7",
+      "row": 7,
+      "column": "P",
+      "value": "汉乐府官员日常办公穿黑色朝服，参与祭祀换礼冠服，整体呈现出汉代宽衣博带的典型风貌。"
+    },
+    {
+      "cell": "R7",
+      "row": 7,
+      "column": "R",
+      "value": "采诗官彬彬有礼，乐府令语重心长"
+    },
+    {
+      "cell": "S7",
+      "row": 7,
+      "column": "S",
+      "value": "青年干练儒雅，老年中等身材"
+    },
+    {
+      "cell": "T7",
+      "row": 7,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U7",
+      "row": 7,
+      "column": "U",
+      "value": "清晨"
+    },
+    {
+      "cell": "V7",
+      "row": 7,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W7",
+      "row": 7,
+      "column": "W",
+      "value": "初夏"
+    },
+    {
+      "cell": "X7",
+      "row": 7,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "Y7",
+      "row": 7,
+      "column": "Y",
+      "value": "院落为西汉官署制式，青石板铺就天井，地面生零星青苔。四周环绕灰瓦木构回廊，廊下立素色木柱，悬麻布帷幔 "
+    },
+    {
+      "cell": "AC7",
+      "row": 7,
+      "column": "AC",
+      "value": "院角筑夯土矮墙，辟一方浅井，旁植数株青竹。（右图下部中间为井）"
+    },
+    {
+      "cell": "AI7",
+      "row": 7,
+      "column": "AI",
+      "value": "古代书生背着的书筐，里面有竹简和毛笔"
+    },
+    {
+      "cell": "AK7",
+      "row": 7,
+      "column": "AK",
+      "value": "采诗用的木铎"
+    },
+    {
+      "cell": "AJ8",
+      "row": 8,
+      "column": "AJ",
+      "value": "注：汉代背的书框无图像资料，参考晚期。"
+    },
+    {
+      "cell": "AL8",
+      "row": 8,
+      "column": "AL",
+      "value": "注：木铎的柄要加长，以便手持"
+    },
+    {
+      "cell": "D9",
+      "row": 9,
+      "column": "D",
+      "value": "采诗官采诗官外出穿便服（直裾襜褕），素色（青灰/米白），腰束布带，头戴竹编笠帽，背竹简、手持木铎（摇铃以吸引注意）。\n这样既符合汉代官员日常装束，又贴合远行采诗的务实场景，画面中也更显亲和。\n"
+    },
+    {
+      "cell": "E9",
+      "row": 9,
+      "column": "E",
+      "value": "一-3"
+    },
+    {
+      "cell": "G9",
+      "row": 9,
+      "column": "G",
+      "value": "朱门半开，身着素色直裾襜褕（汉代官员常服），腰束布带，头戴竹编笠帽，背缚竹简，手持木铎, 采诗官整装待发。"
+    },
+    {
+      "cell": "H9",
+      "row": 9,
+      "column": "H",
+      "value": " 年轻的采诗官背着竹简，摇着木铎，出发啦！ "
+    },
+    {
+      "cell": "L9",
+      "row": 9,
+      "column": "L",
+      "value": " "
+    },
+    {
+      "cell": "M9",
+      "row": 9,
+      "column": "M",
+      "value": "汉朝"
+    },
+    {
+      "cell": "N9",
+      "row": 9,
+      "column": "N",
+      "value": "官员"
+    },
+    {
+      "cell": "O9",
+      "row": 9,
+      "column": "O",
+      "value": "22"
+    },
+    {
+      "cell": "P9",
+      "row": 9,
+      "column": "P",
+      "value": "外出穿便服（直裾襜褕），素色（青灰/米白），腰束布带，头戴竹编笠帽，背竹简、手持木铎（摇铃以吸引注意）。"
+    },
+    {
+      "cell": "R9",
+      "row": 9,
+      "column": "R",
+      "value": "虔诚"
+    },
+    {
+      "cell": "T9",
+      "row": 9,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U9",
+      "row": 9,
+      "column": "U",
+      "value": "清晨"
+    },
+    {
+      "cell": "V9",
+      "row": 9,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W9",
+      "row": 9,
+      "column": "W",
+      "value": "初夏"
+    },
+    {
+      "cell": "X9",
+      "row": 9,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "Y9",
+      "row": 9,
+      "column": "Y",
+      "value": "大门高大，木门镶铜环，檐下悬挂隶书 “乐府” 木匾。"
+    },
+    {
+      "cell": "AC9",
+      "row": 9,
+      "column": "AC",
+      "value": " "
+    },
+    {
+      "cell": "AI9",
+      "row": 9,
+      "column": "AI",
+      "value": "同上"
+    },
+    {
+      "cell": "AK9",
+      "row": 9,
+      "column": "AK",
+      "value": "同上"
+    },
+    {
+      "cell": "B11",
+      "row": 11,
+      "column": "B",
+      "value": "二"
+    },
+    {
+      "cell": "C11",
+      "row": 11,
+      "column": "C",
+      "value": " 身着汉代官员常服的采诗官，背着竹简、缓步走在乡间阡陌，接触各类人物，采集歌谣。"
+    },
+    {
+      "cell": "D11",
+      "row": 11,
+      "column": "D",
+      "value": "1.人物动作放缓，行走姿态从容自然，贴合古代采诗官文雅稳重的气质，避免快步、随意走动。\n2.画面以田园自然实景为主，干净无现代杂物，保证古风场景统一。"
+    },
+    {
+      "cell": "E11",
+      "row": 11,
+      "column": "E",
+      "value": "二-1"
+    },
+    {
+      "cell": "G11",
+      "row": 11,
+      "column": "G",
+      "value": "夏日乡间小路平整开阔，田野草木翠绿。采诗官背着竹简，慢慢走在田间阡陌上，四处张望，认真观察乡间景色与村民生活。"
+    },
+    {
+      "cell": "H11",
+      "row": 11,
+      "column": "H",
+      "value": "他走过了长长的官道，来到了乡下的田野里。这里空气真好呀！"
+    },
+    {
+      "cell": "L11",
+      "row": 11,
+      "column": "L",
+      "value": " "
+    },
+    {
+      "cell": "M11",
+      "row": 11,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N11",
+      "row": 11,
+      "column": "N",
+      "value": " "
+    },
+    {
+      "cell": "O11",
+      "row": 11,
+      "column": "O",
+      "value": "22"
+    },
+    {
+      "cell": "P11",
+      "row": 11,
+      "column": "P",
+      "value": " "
+    },
+    {
+      "cell": "R11",
+      "row": 11,
+      "column": "R",
+      "value": "愉悦"
+    },
+    {
+      "cell": "S11",
+      "row": 11,
+      "column": "S",
+      "value": "步态悠闲"
+    },
+    {
+      "cell": "T11",
+      "row": 11,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U11",
+      "row": 11,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V11",
+      "row": 11,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W11",
+      "row": 11,
+      "column": "W",
+      "value": "初夏"
+    },
+    {
+      "cell": "X11",
+      "row": 11,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "AA11",
+      "row": 11,
+      "column": "AA",
+      "value": " 江南 夏天 田野风光"
+    },
+    {
+      "cell": "AC11",
+      "row": 11,
+      "column": "AC",
+      "value": "翠绿禾苗、杂草、野生藤蔓"
+    },
+    {
+      "cell": "E12",
+      "row": 12,
+      "column": "E",
+      "value": "二-2"
+    },
+    {
+      "cell": "G12",
+      "row": 12,
+      "column": "G",
+      "value": "采诗官行于乡野小道，风里遥遥飘来清浅歌声， 他闻声骤然驻足，循声望去，望见田间劳作的老农，随即快步上前，拱手躬身，恭敬的同老者攀谈。"
+    },
+    {
+      "cell": "H12",
+      "row": 12,
+      "column": "H",
+      "value": " "
+    },
+    {
+      "cell": "I12",
+      "row": 12,
+      "column": "I",
+      "value": "老农（轻轻的唱）：青青园中葵，朝日待露曦。少壮不努力，老大徒伤悲……"
+    },
+    {
+      "cell": "J12",
+      "row": 12,
+      "column": "J",
+      "value": "采诗官（拱手行礼）：老伯，方才听见您吟唱曲子，真好听！请问这首歌叫什么？能麻烦您再给我唱一遍吗？我想记下来带回长安。\n老农（放下锄头，爽朗一笑）：好啊！这是咱们乡里代代传唱的调子，名叫《长歌行》。劝后生们好好把握年少时光，别等长大了后悔。\n采诗官：原来歌里藏着这样的道理！这么好听又有意义的民间歌谣，我定好好记下，传往京城。"
+    },
+    {
+      "cell": "K12",
+      "row": 12,
+      "column": "K",
+      "value": " "
+    },
+    {
+      "cell": "M12",
+      "row": 12,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N12",
+      "row": 12,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O12",
+      "row": 12,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P12",
+      "row": 12,
+      "column": "P",
+      "value": "衣着：老农穿短褐（粗布短衣），方便干活。\n "
+    },
+    {
+      "cell": "R12",
+      "row": 12,
+      "column": "R",
+      "value": "采诗官谦恭有礼老人爽朗的笑"
+    },
+    {
+      "cell": "S12",
+      "row": 12,
+      "column": "S",
+      "value": "温馨和谐"
+    },
+    {
+      "cell": "T12",
+      "row": 12,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U12",
+      "row": 12,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V12",
+      "row": 12,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W12",
+      "row": 12,
+      "column": "W",
+      "value": "盛夏"
+    },
+    {
+      "cell": "X12",
+      "row": 12,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "AA12",
+      "row": 12,
+      "column": "AA",
+      "value": " 江南 夏天 荷塘风景"
+    },
+    {
+      "cell": "AK12",
+      "row": 12,
+      "column": "AK",
+      "value": "锄头/其他农具也行"
+    },
+    {
+      "cell": "E13",
+      "row": 13,
+      "column": "E",
+      "value": "二.3"
+    },
+    {
+      "cell": "G13",
+      "row": 13,
+      "column": "G",
+      "value": "采诗官坐在石头上，拿出笔，在竹简上认真地写字。老农在旁边哼着歌，采诗官一边写一边跟着点头。"
+    },
+    {
+      "cell": "H13",
+      "row": 13,
+      "column": "H",
+      "value": "年轻的采诗官把采集到的歌谣，都写进了竹简里。"
+    },
+    {
+      "cell": "P13",
+      "row": 13,
+      "column": "P",
+      "value": "\n "
+    },
+    {
+      "cell": "R13",
+      "row": 13,
+      "column": "R",
+      "value": "专注"
+    },
+    {
+      "cell": "T13",
+      "row": 13,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U13",
+      "row": 13,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V13",
+      "row": 13,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W13",
+      "row": 13,
+      "column": "W",
+      "value": "盛夏"
+    },
+    {
+      "cell": "X13",
+      "row": 13,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "AI13",
+      "row": 13,
+      "column": "AI",
+      "value": "竹简、毛笔"
+    },
+    {
+      "cell": "B14",
+      "row": 14,
+      "column": "B",
+      "value": "三"
+    },
+    {
+      "cell": "C14",
+      "row": 14,
+      "column": "C",
+      "value": "采诗官从田野走入水乡，河面波光粼粼，荷叶田田，意境渐柔。"
+    },
+    {
+      "cell": "D14",
+      "row": 14,
+      "column": "D",
+      "value": "1. 荷塘画面重点突出荷叶田田、挨挨挤挤的层次感，贴合古诗词义，不拍稀疏枯萎的荷叶。重点表现“莲叶何田田”。荷叶要茂密、层层叠叠，颜色翠绿。\n色彩：画面要清新明亮\n2. 全程画面干净无现代元素，人物动作轻柔舒缓，适配江南温柔的水乡意境。"
+    },
+    {
+      "cell": "E14",
+      "row": 14,
+      "column": "E",
+      "value": "三-1"
+    },
+    {
+      "cell": "G14",
+      "row": 14,
+      "column": "G",
+      "value": "采诗官走出田间小路，缓步走向河畔。阳光洒在河面，波光闪闪，河边长满层层叠叠、田田饱满的荷叶，清新动人。"
+    },
+    {
+      "cell": "H14",
+      "row": 14,
+      "column": "H",
+      "value": "就这样一路走，一路听，一路记~~ 这天，采诗官来到了美丽的江南。"
+    },
+    {
+      "cell": "M14",
+      "row": 14,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "O14",
+      "row": 14,
+      "column": "O",
+      "value": "22"
+    },
+    {
+      "cell": "T14",
+      "row": 14,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U14",
+      "row": 14,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V14",
+      "row": 14,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W14",
+      "row": 14,
+      "column": "W",
+      "value": "盛夏"
+    },
+    {
+      "cell": "X14",
+      "row": 14,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "AA14",
+      "row": 14,
+      "column": "AA",
+      "value": "河畔"
+    },
+    {
+      "cell": "AC14",
+      "row": 14,
+      "column": "AC",
+      "value": "荷花荷叶莲蓬"
+    },
+    {
+      "cell": "AG14",
+      "row": 14,
+      "column": "AG",
+      "value": " "
+    },
+    {
+      "cell": "E15",
+      "row": 15,
+      "column": "E",
+      "value": "三-2"
+    },
+    {
+      "cell": "F15",
+      "row": 15,
+      "column": "F",
+      "value": " "
+    },
+    {
+      "cell": "G15",
+      "row": 15,
+      "column": "G",
+      "value": " 镜头拉近，清澈的河面上，荷叶挨挨挤挤、片片田田，生机勃勃。采诗官停下脚步，静静欣赏荷塘美景。四周传出模模糊糊的歌声。"
+    },
+    {
+      "cell": "H15",
+      "row": 15,
+      "column": "H",
+      "value": "他看见荷塘里莲叶层层叠叠，听到采莲姑娘欢快的歌声远远地随风飘来。"
+    },
+    {
+      "cell": "L15",
+      "row": 15,
+      "column": "L",
+      "value": " "
+    },
+    {
+      "cell": "M15",
+      "row": 15,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N15",
+      "row": 15,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O15",
+      "row": 15,
+      "column": "O",
+      "value": "22"
+    },
+    {
+      "cell": "R15",
+      "row": 15,
+      "column": "R",
+      "value": "高兴"
+    },
+    {
+      "cell": "S15",
+      "row": 15,
+      "column": "S",
+      "value": " "
+    },
+    {
+      "cell": "T15",
+      "row": 15,
+      "column": "T",
+      "value": "广角"
+    },
+    {
+      "cell": "U15",
+      "row": 15,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V15",
+      "row": 15,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W15",
+      "row": 15,
+      "column": "W",
+      "value": "盛夏"
+    },
+    {
+      "cell": "X15",
+      "row": 15,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "Y15",
+      "row": 15,
+      "column": "Y",
+      "value": " "
+    },
+    {
+      "cell": "AA15",
+      "row": 15,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC15",
+      "row": 15,
+      "column": "AC",
+      "value": "荷花荷叶莲蓬"
+    },
+    {
+      "cell": "AG15",
+      "row": 15,
+      "column": "AG",
+      "value": " "
+    },
+    {
+      "cell": "E16",
+      "row": 16,
+      "column": "E",
+      "value": "三-3"
+    },
+    {
+      "cell": "G16",
+      "row": 16,
+      "column": "G",
+      "value": "采诗官站在田田荷叶边的河畔，聆听水乡百姓的欢快歌声，面带笑意，用心记录优美的水乡歌谣。"
+    },
+    {
+      "cell": "I16",
+      "row": 16,
+      "column": "I",
+      "value": "这曲子听着真好，我一定要把它记录下来。"
+    },
+    {
+      "cell": "M16",
+      "row": 16,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N16",
+      "row": 16,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O16",
+      "row": 16,
+      "column": "O",
+      "value": "22"
+    },
+    {
+      "cell": "T16",
+      "row": 16,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U16",
+      "row": 16,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V16",
+      "row": 16,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W16",
+      "row": 16,
+      "column": "W",
+      "value": "初夏"
+    },
+    {
+      "cell": "X16",
+      "row": 16,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "AA16",
+      "row": 16,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC16",
+      "row": 16,
+      "column": "AC",
+      "value": "荷花荷叶莲蓬"
+    },
+    {
+      "cell": "A17",
+      "row": 17,
+      "column": "A",
+      "value": "江南采莲MV"
+    },
+    {
+      "cell": "B17",
+      "row": 17,
+      "column": "B",
+      "value": "    一"
+    },
+    {
+      "cell": "C17",
+      "row": 17,
+      "column": "C",
+      "value": "标题"
+    },
+    {
+      "cell": "D17",
+      "row": 17,
+      "column": "D",
+      "value": "镜头多用远景、全景和航拍展现"
+    },
+    {
+      "cell": "E17",
+      "row": 17,
+      "column": "E",
+      "value": "一-1"
+    },
+    {
+      "cell": "G17",
+      "row": 17,
+      "column": "G",
+      "value": "镜头拉远，清晨江南水乡，薄雾轻笼河面，远处水天一色"
+    },
+    {
+      "cell": "H17",
+      "row": 17,
+      "column": "H",
+      "value": "（悠扬的古筝或笛子前奏音乐起）"
+    },
+    {
+      "cell": "AA17",
+      "row": 17,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC17",
+      "row": 17,
+      "column": "AC",
+      "value": "荷花荷叶莲蓬"
+    },
+    {
+      "cell": "E18",
+      "row": 18,
+      "column": "E",
+      "value": " 一-2"
+    },
+    {
+      "cell": "G18",
+      "row": 18,
+      "column": "G",
+      "value": "中国水墨风格的荷塘背景，中间浮现出毛笔字标题：江南，下方小字：汉乐府。"
+    },
+    {
+      "cell": "P18",
+      "row": 18,
+      "column": "P",
+      "value": " "
+    },
+    {
+      "cell": "AA18",
+      "row": 18,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC18",
+      "row": 18,
+      "column": "AC",
+      "value": "荷花荷叶 "
+    },
+    {
+      "cell": "B19",
+      "row": 19,
+      "column": "B",
+      "value": "   二"
+    },
+    {
+      "cell": "C19",
+      "row": 19,
+      "column": "C",
+      "value": "江南可采莲"
+    },
+    {
+      "cell": "D19",
+      "row": 19,
+      "column": "D",
+      "value": " "
+    },
+    {
+      "cell": "E19",
+      "row": 19,
+      "column": "E",
+      "value": "二-1"
+    },
+    {
+      "cell": "G19",
+      "row": 19,
+      "column": "G",
+      "value": "身穿素雅古风衣裙的采莲少女，坐着小小的木船，缓缓划入荷塘深处。少女笑容温柔，动作轻盈，伸手采摘鲜嫩的莲蓬。"
+    },
+    {
+      "cell": "I19",
+      "row": 19,
+      "column": "I",
+      "value": "少女唱：江南可采莲"
+    },
+    {
+      "cell": "M19",
+      "row": 19,
+      "column": "M",
+      "value": "汉"
+    },
+    {
+      "cell": "N19",
+      "row": 19,
+      "column": "N",
+      "value": "平民，女性"
+    },
+    {
+      "cell": "O19",
+      "row": 19,
+      "column": "O",
+      "value": "15"
+    },
+    {
+      "cell": "P19",
+      "row": 19,
+      "column": "P",
+      "value": "采莲女。服饰以素雅汉服为宜（短襦长裙，方便劳作）"
+    },
+    {
+      "cell": "R19",
+      "row": 19,
+      "column": "R",
+      "value": "欢乐"
+    },
+    {
+      "cell": "AA19",
+      "row": 19,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC19",
+      "row": 19,
+      "column": "AC",
+      "value": "荷花荷叶 "
+    },
+    {
+      "cell": "AE19",
+      "row": 19,
+      "column": "AE",
+      "value": "小木船"
+    },
+    {
+      "cell": "C20",
+      "row": 20,
+      "column": "C",
+      "value": "莲叶何田田"
+    },
+    {
+      "cell": "E20",
+      "row": 20,
+      "column": "E",
+      "value": "二-2"
+    },
+    {
+      "cell": "G20",
+      "row": 20,
+      "column": "G",
+      "value": "镜头缓缓扫过一大片碧绿茂盛的荷塘，荷叶层层叠叠，挨挨挤挤，充满生机。"
+    },
+    {
+      "cell": "I20",
+      "row": 20,
+      "column": "I",
+      "value": "少女唱：莲叶何田田"
+    },
+    {
+      "cell": "AA20",
+      "row": 20,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC20",
+      "row": 20,
+      "column": "AC",
+      "value": "荷花荷叶 "
+    },
+    {
+      "cell": "C21",
+      "row": 21,
+      "column": "C",
+      "value": "鱼戏莲叶间"
+    },
+    {
+      "cell": "E21",
+      "row": 21,
+      "column": "E",
+      "value": "二-3"
+    },
+    {
+      "cell": "G21",
+      "row": 21,
+      "column": "G",
+      "value": "特写，清澈水中，一尾红鱼悠然游过莲茎之间 "
+    },
+    {
+      "cell": "I21",
+      "row": 21,
+      "column": "I",
+      "value": "少女唱：鱼戏莲叶间 (只出现声音,不用出现采莲女的形象)"
+    },
+    {
+      "cell": "AA21",
+      "row": 21,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC21",
+      "row": 21,
+      "column": "AC",
+      "value": "红色的鲤鱼"
+    },
+    {
+      "cell": "C22",
+      "row": 22,
+      "column": "C",
+      "value": "鱼戏莲叶东 "
+    },
+    {
+      "cell": "D22",
+      "row": 22,
+      "column": "D",
+      "value": "东、西、南、北四个方向的镜头用横移、前推、后拉等不同运镜方式区分\n 鱼儿游动与歌词方位一一对应，形成视觉与听觉的复沓效果"
+    },
+    {
+      "cell": "E22",
+      "row": 22,
+      "column": "E",
+      "value": "二-4"
+    },
+    {
+      "cell": "G22",
+      "row": 22,
+      "column": "G",
+      "value": " 横移跟拍 ，镜头跟随一条鱼从左向右游动，穿过莲叶投下的光影"
+    },
+    {
+      "cell": "I22",
+      "row": 22,
+      "column": "I",
+      "value": "少女唱：鱼戏莲叶东(只出现声音,不用出现采莲女的形象)"
+    },
+    {
+      "cell": "AA22",
+      "row": 22,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC22",
+      "row": 22,
+      "column": "AC",
+      "value": "红色的鲤鱼"
+    },
+    {
+      "cell": "C23",
+      "row": 23,
+      "column": "C",
+      "value": "鱼戏莲叶西"
+    },
+    {
+      "cell": "E23",
+      "row": 23,
+      "column": "E",
+      "value": "二-5"
+    },
+    {
+      "cell": "G23",
+      "row": 23,
+      "column": "G",
+      "value": " 撑船的桨惊扰到了鱼，鱼往另一个方向游走"
+    },
+    {
+      "cell": "I23",
+      "row": 23,
+      "column": "I",
+      "value": "少女唱：鱼戏莲叶西(只出现声音,出现采莲女的形象)"
+    },
+    {
+      "cell": "AA23",
+      "row": 23,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC23",
+      "row": 23,
+      "column": "AC",
+      "value": "红色的鲤鱼"
+    },
+    {
+      "cell": "C24",
+      "row": 24,
+      "column": "C",
+      "value": "鱼戏莲叶南"
+    },
+    {
+      "cell": "E24",
+      "row": 24,
+      "column": "E",
+      "value": "二-6"
+    },
+    {
+      "cell": "G24",
+      "row": 24,
+      "column": "G",
+      "value": "前推 镜头跟随鱼儿由远及近游来，鱼群在莲叶间穿梭嬉戏"
+    },
+    {
+      "cell": "I24",
+      "row": 24,
+      "column": "I",
+      "value": "少女唱：鱼戏莲叶南(只出现声音,不用出现采莲女的形象)"
+    },
+    {
+      "cell": "AA24",
+      "row": 24,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC24",
+      "row": 24,
+      "column": "AC",
+      "value": "红色的鲤鱼"
+    },
+    {
+      "cell": "C25",
+      "row": 25,
+      "column": "C",
+      "value": "鱼戏莲叶北"
+    },
+    {
+      "cell": "E25",
+      "row": 25,
+      "column": "E",
+      "value": "二-7"
+    },
+    {
+      "cell": "G25",
+      "row": 25,
+      "column": "G",
+      "value": "采莲女扒开荷叶找鱼，鱼一下子消失了"
+    },
+    {
+      "cell": "I25",
+      "row": 25,
+      "column": "I",
+      "value": "少女唱：鱼戏莲叶北(只出现声音,出现采莲女的形象)"
+    },
+    {
+      "cell": "AA25",
+      "row": 25,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC25",
+      "row": 25,
+      "column": "AC",
+      "value": "红色的鲤鱼"
+    },
+    {
+      "cell": "B26",
+      "row": 26,
+      "column": "B",
+      "value": "   三"
+    },
+    {
+      "cell": "C26",
+      "row": 26,
+      "column": "C",
+      "value": "劳动的喜悦"
+    },
+    {
+      "cell": "D26",
+      "row": 26,
+      "column": "D",
+      "value": "重点捕捉采摘动作的轻巧娴熟、伙伴间的说笑互动、满载而归的满足笑容"
+    },
+    {
+      "cell": "E26",
+      "row": 26,
+      "column": "E",
+      "value": "三-1"
+    },
+    {
+      "cell": "G26",
+      "row": 26,
+      "column": "G",
+      "value": "全景 缓慢环绕 多条小船在荷塘中散布，采莲姑娘们边劳动边说笑，荷塘上一片欢声笑语 "
+    },
+    {
+      "cell": "H26",
+      "row": 26,
+      "column": "H",
+      "value": "（歌声渐弱，转为欢快的背景音乐）"
+    },
+    {
+      "cell": "P26",
+      "row": 26,
+      "column": "P",
+      "value": "5、6个少女，衣服同中有异，形式差不多，色彩可以不同"
+    },
+    {
+      "cell": "R26",
+      "row": 26,
+      "column": "R",
+      "value": "欢乐"
+    },
+    {
+      "cell": "AA26",
+      "row": 26,
+      "column": "AA",
+      "value": "江南水乡"
+    },
+    {
+      "cell": "AC26",
+      "row": 26,
+      "column": "AC",
+      "value": "红色的鲤鱼"
+    }
+  ]
+}

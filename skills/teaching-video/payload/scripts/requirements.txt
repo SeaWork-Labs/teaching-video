@@ -1,0 +1,5 @@
+Pillow>=10.0.0
+# 画面生成（图/视频）由内置智能体工具承接，无需任何 HTTP 客户端或 API 密钥。
+# 视频合成依赖系统二进制：ffmpeg（需包含 overlay / alimiter / sidechaincompress 等滤镜）。
+# 字幕走 Pillow PNG + overlay，不依赖特定宿主是否编译 libass。
+# 离线 STT 运行在独立环境（见 assets/third_party/setup_stt.sh），不使用本 requirements。

@@ -1,0 +1,966 @@
+{
+  "source_id": "sujiande-2",
+  "title": "《宿建德江》视频脚本",
+  "sheet_name": "成品MV欣赏",
+  "revision": 947,
+  "retrieved_on": "2026-11-03",
+  "status": "user_confirmed_final",
+  "status_basis": "用户于2026-11-03确认定稿",
+  "verification": "text_snapshot_not_fact_checked",
+  "ranges": [
+    "A1:AP194"
+  ],
+  "merged_cells": [
+    {
+      "range": "A1:A3"
+    },
+    {
+      "range": "B1:B3"
+    },
+    {
+      "range": "C1:C3"
+    },
+    {
+      "range": "D1:D3"
+    },
+    {
+      "range": "E1:E3"
+    },
+    {
+      "range": "F1:F3"
+    },
+    {
+      "range": "G1:K1"
+    },
+    {
+      "range": "L1:S1"
+    },
+    {
+      "range": "T1:AD1"
+    },
+    {
+      "range": "AE1:AP1"
+    },
+    {
+      "range": "G2:G3"
+    },
+    {
+      "range": "H2:H3"
+    },
+    {
+      "range": "I2:I3"
+    },
+    {
+      "range": "J2:J3"
+    },
+    {
+      "range": "K2:K3"
+    },
+    {
+      "range": "L2:L3"
+    },
+    {
+      "range": "M2:M3"
+    },
+    {
+      "range": "N2:N3"
+    },
+    {
+      "range": "O2:O3"
+    },
+    {
+      "range": "P2:Q2"
+    },
+    {
+      "range": "R2:R3"
+    },
+    {
+      "range": "S2:S3"
+    },
+    {
+      "range": "T2:T3"
+    },
+    {
+      "range": "U2:U3"
+    },
+    {
+      "range": "V2:V3"
+    },
+    {
+      "range": "W2:W3"
+    },
+    {
+      "range": "X2:X3"
+    },
+    {
+      "range": "Y2:Z2"
+    },
+    {
+      "range": "AA2:AB2"
+    },
+    {
+      "range": "AC2:AD2"
+    },
+    {
+      "range": "AE2:AF2"
+    },
+    {
+      "range": "AG2:AH2"
+    },
+    {
+      "range": "AI2:AJ2"
+    },
+    {
+      "range": "AK2:AL2"
+    },
+    {
+      "range": "AM2:AN2"
+    },
+    {
+      "range": "AO2:AP2"
+    },
+    {
+      "range": "A4:A8"
+    },
+    {
+      "range": "B4:B8"
+    },
+    {
+      "range": "C4:C8"
+    }
+  ],
+  "hidden_rows": [],
+  "hidden_columns": [],
+  "scope": "全部非空单元格显示值；保留原字与空白，不填充合并格。排除图片、附件、样式、评论及访问标识。",
+  "nonempty_cell_count": 138,
+  "cells": [
+    {
+      "cell": "A1",
+      "row": 1,
+      "column": "A",
+      "value": "视频名称"
+    },
+    {
+      "cell": "B1",
+      "row": 1,
+      "column": "B",
+      "value": "视频片段序号"
+    },
+    {
+      "cell": "C1",
+      "row": 1,
+      "column": "C",
+      "value": "该片段内容描述"
+    },
+    {
+      "cell": "D1",
+      "row": 1,
+      "column": "D",
+      "value": "该片段教学重点\n（作为教学设计者，要求视频的画面和台词中一定要呈现出来的内容。后续制作的时候会第一优先级遵循）"
+    },
+    {
+      "cell": "E1",
+      "row": 1,
+      "column": "E",
+      "value": "分镜序号"
+    },
+    {
+      "cell": "F1",
+      "row": 1,
+      "column": "F",
+      "value": "分镜图\n（脚本作者、文博专家都不用管，视频编导会根据后面的内容来出图供审核）"
+    },
+    {
+      "cell": "G1",
+      "row": 1,
+      "column": "G",
+      "value": "分镜音画对应\n（注意不要太长的台词内容对应太短促的画面，否则视频没法做。\n一般台词五个字对应视频时长一秒钟，宁可画面丰富些，也别台词太多。）"
+    },
+    {
+      "cell": "L1",
+      "row": 1,
+      "column": "L",
+      "value": "人物需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）\n（若有多人，每个人的信息在表格内单起一行。）"
+    },
+    {
+      "cell": "T1",
+      "row": 1,
+      "column": "T",
+      "value": "场景需求\n（如果跟上个分镜相同，可以直接写“同上”）"
+    },
+    {
+      "cell": "AE1",
+      "row": 1,
+      "column": "AE",
+      "value": "道具需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）"
+    },
+    {
+      "cell": "G2",
+      "row": 2,
+      "column": "G",
+      "value": "分镜画面内容"
+    },
+    {
+      "cell": "H2",
+      "row": 2,
+      "column": "H",
+      "value": "分镜匹配旁白"
+    },
+    {
+      "cell": "I2",
+      "row": 2,
+      "column": "I",
+      "value": "分镜匹配独白"
+    },
+    {
+      "cell": "J2",
+      "row": 2,
+      "column": "J",
+      "value": "分镜匹配对话"
+    },
+    {
+      "cell": "K2",
+      "row": 2,
+      "column": "K",
+      "value": "分镜匹配贴片文案\n（人物字号、地名、诗句上屏等）"
+    },
+    {
+      "cell": "L2",
+      "row": 2,
+      "column": "L",
+      "value": "姓名、字号"
+    },
+    {
+      "cell": "M2",
+      "row": 2,
+      "column": "M",
+      "value": "所处朝代"
+    },
+    {
+      "cell": "N2",
+      "row": 2,
+      "column": "N",
+      "value": "身份"
+    },
+    {
+      "cell": "O2",
+      "row": 2,
+      "column": "O",
+      "value": "年龄"
+    },
+    {
+      "cell": "P2",
+      "row": 2,
+      "column": "P",
+      "value": "衣着\n（服饰制式、色彩、配饰细节）"
+    },
+    {
+      "cell": "R2",
+      "row": 2,
+      "column": "R",
+      "value": "神态"
+    },
+    {
+      "cell": "S2",
+      "row": 2,
+      "column": "S",
+      "value": "体态"
+    },
+    {
+      "cell": "T2",
+      "row": 2,
+      "column": "T",
+      "value": "景别"
+    },
+    {
+      "cell": "U2",
+      "row": 2,
+      "column": "U",
+      "value": "光线"
+    },
+    {
+      "cell": "V2",
+      "row": 2,
+      "column": "V",
+      "value": "室内室外"
+    },
+    {
+      "cell": "W2",
+      "row": 2,
+      "column": "W",
+      "value": "季节"
+    },
+    {
+      "cell": "X2",
+      "row": 2,
+      "column": "X",
+      "value": "氛围"
+    },
+    {
+      "cell": "Y2",
+      "row": 2,
+      "column": "Y",
+      "value": "建筑\n（若有，室内描述内景需求，室外描述外景需求，最好标明制式）"
+    },
+    {
+      "cell": "AA2",
+      "row": 2,
+      "column": "AA",
+      "value": "山水\n（若有，最好标明参考地）"
+    },
+    {
+      "cell": "AC2",
+      "row": 2,
+      "column": "AC",
+      "value": "动植物\n（若有，最好声明物种）"
+    },
+    {
+      "cell": "AE2",
+      "row": 2,
+      "column": "AE",
+      "value": "交通工具"
+    },
+    {
+      "cell": "AG2",
+      "row": 2,
+      "column": "AG",
+      "value": "生活用品"
+    },
+    {
+      "cell": "AI2",
+      "row": 2,
+      "column": "AI",
+      "value": "文具"
+    },
+    {
+      "cell": "AK2",
+      "row": 2,
+      "column": "AK",
+      "value": "工农商生产工具"
+    },
+    {
+      "cell": "AM2",
+      "row": 2,
+      "column": "AM",
+      "value": "文玩摆件"
+    },
+    {
+      "cell": "AO2",
+      "row": 2,
+      "column": "AO",
+      "value": "其他"
+    },
+    {
+      "cell": "P3",
+      "row": 3,
+      "column": "P",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Q3",
+      "row": 3,
+      "column": "Q",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "Y3",
+      "row": 3,
+      "column": "Y",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Z3",
+      "row": 3,
+      "column": "Z",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AA3",
+      "row": 3,
+      "column": "AA",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AB3",
+      "row": 3,
+      "column": "AB",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AC3",
+      "row": 3,
+      "column": "AC",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AD3",
+      "row": 3,
+      "column": "AD",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AE3",
+      "row": 3,
+      "column": "AE",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AF3",
+      "row": 3,
+      "column": "AF",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AG3",
+      "row": 3,
+      "column": "AG",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AH3",
+      "row": 3,
+      "column": "AH",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AI3",
+      "row": 3,
+      "column": "AI",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AJ3",
+      "row": 3,
+      "column": "AJ",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AK3",
+      "row": 3,
+      "column": "AK",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AL3",
+      "row": 3,
+      "column": "AL",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AM3",
+      "row": 3,
+      "column": "AM",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AN3",
+      "row": 3,
+      "column": "AN",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AO3",
+      "row": 3,
+      "column": "AO",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AP3",
+      "row": 3,
+      "column": "AP",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "A4",
+      "row": 4,
+      "column": "A",
+      "value": "成品MV欣赏"
+    },
+    {
+      "cell": "B4",
+      "row": 4,
+      "column": "B",
+      "value": "一"
+    },
+    {
+      "cell": "C4",
+      "row": 4,
+      "column": "C",
+      "value": "从授课PPT中的“MV封面”动态推进到末句对应画面"
+    },
+    {
+      "cell": "D4",
+      "row": 4,
+      "column": "D",
+      "value": "暮色下的江面雾气朦胧"
+    },
+    {
+      "cell": "E4",
+      "row": 4,
+      "column": "E",
+      "value": "1"
+    },
+    {
+      "cell": "G4",
+      "row": 4,
+      "column": "G",
+      "value": "（画面淡入）暮色江景，雾气从水面升起，出现类似课程PPT-4中“MV封面”图。配乐为古琴曲《秋江夜泊》选段（持续到MV结尾）。浮现诗题“宿建德江”及作者“孟浩然”。"
+    },
+    {
+      "cell": "H4",
+      "row": 4,
+      "column": "H",
+      "value": "宿建德江\n唐·孟浩然"
+    },
+    {
+      "cell": "I4",
+      "row": 4,
+      "column": "I",
+      "value": "/"
+    },
+    {
+      "cell": "J4",
+      "row": 4,
+      "column": "J",
+      "value": "/"
+    },
+    {
+      "cell": "L4",
+      "row": 4,
+      "column": "L",
+      "value": "孟浩然"
+    },
+    {
+      "cell": "M4",
+      "row": 4,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N4",
+      "row": 4,
+      "column": "N",
+      "value": "诗人"
+    },
+    {
+      "cell": "O4",
+      "row": 4,
+      "column": "O",
+      "value": "40"
+    },
+    {
+      "cell": "P4",
+      "row": 4,
+      "column": "P",
+      "value": "唐代旅人服饰"
+    },
+    {
+      "cell": "T4",
+      "row": 4,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U4",
+      "row": 4,
+      "column": "U",
+      "value": "黄昏"
+    },
+    {
+      "cell": "V4",
+      "row": 4,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W4",
+      "row": 4,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "X4",
+      "row": 4,
+      "column": "X",
+      "value": "和缓带点苍凉"
+    },
+    {
+      "cell": "AA4",
+      "row": 4,
+      "column": "AA",
+      "value": "浙江新安江建德段"
+    },
+    {
+      "cell": "AE4",
+      "row": 4,
+      "column": "AE",
+      "value": "舟"
+    },
+    {
+      "cell": "AO4",
+      "row": 4,
+      "column": "AO",
+      "value": "古琴曲《秋江夜泊》选段"
+    },
+    {
+      "cell": "AP4",
+      "row": 4,
+      "column": "AP",
+      "value": "《古琴》秋江夜泊.mp3"
+    },
+    {
+      "cell": "D5",
+      "row": 5,
+      "column": "D",
+      "value": "远景靠岸的小舟"
+    },
+    {
+      "cell": "E5",
+      "row": 5,
+      "column": "E",
+      "value": "2"
+    },
+    {
+      "cell": "G5",
+      "row": 5,
+      "column": "G",
+      "value": "暮色中，一叶小舟从江心缓缓划向沙洲。船桨划破水面，涟漪荡开。沙洲上雾气笼罩，朦胧隐约。（远景-慢慢拉近）"
+    },
+    {
+      "cell": "H5",
+      "row": 5,
+      "column": "H",
+      "value": "移舟泊烟渚"
+    },
+    {
+      "cell": "I5",
+      "row": 5,
+      "column": "I",
+      "value": "/"
+    },
+    {
+      "cell": "J5",
+      "row": 5,
+      "column": "J",
+      "value": "/"
+    },
+    {
+      "cell": "K5",
+      "row": 5,
+      "column": "K",
+      "value": "建德"
+    },
+    {
+      "cell": "T5",
+      "row": 5,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U5",
+      "row": 5,
+      "column": "U",
+      "value": "傍晚"
+    },
+    {
+      "cell": "V5",
+      "row": 5,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W5",
+      "row": 5,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "X5",
+      "row": 5,
+      "column": "X",
+      "value": "和缓"
+    },
+    {
+      "cell": "AE5",
+      "row": 5,
+      "column": "AE",
+      "value": "舟"
+    },
+    {
+      "cell": "D6",
+      "row": 6,
+      "column": "D",
+      "value": "中景落寞的诗人"
+    },
+    {
+      "cell": "E6",
+      "row": 6,
+      "column": "E",
+      "value": "3"
+    },
+    {
+      "cell": "G6",
+      "row": 6,
+      "column": "G",
+      "value": "镜头切至船头。诗人独坐，天色渐暗。远处飞鸟归林，人家亮起灯火——而诗人背对灯火，面向空旷的江面。（中景）"
+    },
+    {
+      "cell": "H6",
+      "row": 6,
+      "column": "H",
+      "value": "日暮客愁新"
+    },
+    {
+      "cell": "I6",
+      "row": 6,
+      "column": "I",
+      "value": "/"
+    },
+    {
+      "cell": "J6",
+      "row": 6,
+      "column": "J",
+      "value": "/"
+    },
+    {
+      "cell": "K6",
+      "row": 6,
+      "column": "K",
+      "value": "孟浩然"
+    },
+    {
+      "cell": "R6",
+      "row": 6,
+      "column": "R",
+      "value": "淡淡忧伤"
+    },
+    {
+      "cell": "T6",
+      "row": 6,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U6",
+      "row": 6,
+      "column": "U",
+      "value": "傍晚"
+    },
+    {
+      "cell": "V6",
+      "row": 6,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W6",
+      "row": 6,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "X6",
+      "row": 6,
+      "column": "X",
+      "value": "忧伤"
+    },
+    {
+      "cell": "AE6",
+      "row": 6,
+      "column": "AE",
+      "value": "舟"
+    },
+    {
+      "cell": "AO6",
+      "row": 6,
+      "column": "AO",
+      "value": "古琴曲《秋江夜泊》选段"
+    },
+    {
+      "cell": "D7",
+      "row": 7,
+      "column": "D",
+      "value": "广角镜头下的“天低树”"
+    },
+    {
+      "cell": "E7",
+      "row": 7,
+      "column": "E",
+      "value": "4"
+    },
+    {
+      "cell": "G7",
+      "row": 7,
+      "column": "G",
+      "value": "镜头随诗人抬头，视线从船头、水面，再放远，缓缓外扩摇向直到纳入岛上的树、远方天际线——成为广角远景——原野空旷，天幕低垂，远处的天际线在树之下——镜头转变为第三人视角——天地之间一叶孤舟，诗人和舟都显得很小。"
+    },
+    {
+      "cell": "H7",
+      "row": 7,
+      "column": "H",
+      "value": "野旷天低树"
+    },
+    {
+      "cell": "I7",
+      "row": 7,
+      "column": "I",
+      "value": "/"
+    },
+    {
+      "cell": "J7",
+      "row": 7,
+      "column": "J",
+      "value": "/"
+    },
+    {
+      "cell": "K7",
+      "row": 7,
+      "column": "K",
+      "value": "/"
+    },
+    {
+      "cell": "S7",
+      "row": 7,
+      "column": "S",
+      "value": "抬头望远"
+    },
+    {
+      "cell": "T7",
+      "row": 7,
+      "column": "T",
+      "value": "广角"
+    },
+    {
+      "cell": "U7",
+      "row": 7,
+      "column": "U",
+      "value": "傍晚"
+    },
+    {
+      "cell": "V7",
+      "row": 7,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W7",
+      "row": 7,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "X7",
+      "row": 7,
+      "column": "X",
+      "value": "空旷"
+    },
+    {
+      "cell": "AE7",
+      "row": 7,
+      "column": "AE",
+      "value": "舟"
+    },
+    {
+      "cell": "AO7",
+      "row": 7,
+      "column": "AO",
+      "value": "古琴曲《秋江夜泊》选段"
+    },
+    {
+      "cell": "D8",
+      "row": 8,
+      "column": "D",
+      "value": "特写的水中月亮"
+    },
+    {
+      "cell": "E8",
+      "row": 8,
+      "column": "E",
+      "value": "5"
+    },
+    {
+      "cell": "G8",
+      "row": 8,
+      "column": "G",
+      "value": "镜头缓缓下摇，从天空、旷野，摇回江面——转变为特写：江水清澈，一轮月影倒映在船边的水面上，微微晃动。诗人低头凝视，伸出手触碰水中月亮——月影碎了，又聚起来。"
+    },
+    {
+      "cell": "H8",
+      "row": 8,
+      "column": "H",
+      "value": "江清月近人"
+    },
+    {
+      "cell": "I8",
+      "row": 8,
+      "column": "I",
+      "value": "/"
+    },
+    {
+      "cell": "J8",
+      "row": 8,
+      "column": "J",
+      "value": "/"
+    },
+    {
+      "cell": "K8",
+      "row": 8,
+      "column": "K",
+      "value": "/"
+    },
+    {
+      "cell": "R8",
+      "row": 8,
+      "column": "R",
+      "value": "若有所思-略感欣慰"
+    },
+    {
+      "cell": "S8",
+      "row": 8,
+      "column": "S",
+      "value": "低头看月影"
+    },
+    {
+      "cell": "T8",
+      "row": 8,
+      "column": "T",
+      "value": "特写"
+    },
+    {
+      "cell": "U8",
+      "row": 8,
+      "column": "U",
+      "value": "傍晚"
+    },
+    {
+      "cell": "V8",
+      "row": 8,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W8",
+      "row": 8,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "X8",
+      "row": 8,
+      "column": "X",
+      "value": "宁静"
+    },
+    {
+      "cell": "AE8",
+      "row": 8,
+      "column": "AE",
+      "value": "舟"
+    },
+    {
+      "cell": "AO8",
+      "row": 8,
+      "column": "AO",
+      "value": "古琴曲《秋江夜泊》选段"
+    }
+  ]
+}

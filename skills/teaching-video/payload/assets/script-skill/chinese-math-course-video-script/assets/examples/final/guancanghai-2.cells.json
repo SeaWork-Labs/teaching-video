@@ -1,0 +1,1563 @@
+{
+  "source_id": "guancanghai-2",
+  "title": "《观沧海》视频脚本",
+  "sheet_name": "【视频2】碣石山的见证",
+  "revision": 1523,
+  "retrieved_on": "2026-11-03",
+  "status": "user_confirmed_final",
+  "status_basis": "用户于2026-11-03确认定稿",
+  "verification": "text_snapshot_not_fact_checked",
+  "ranges": [
+    "A1:AP211"
+  ],
+  "merged_cells": [
+    {
+      "range": "A1:A3"
+    },
+    {
+      "range": "A4:A21"
+    },
+    {
+      "range": "B22:B27"
+    },
+    {
+      "range": "B4:B8"
+    },
+    {
+      "range": "B13:B16"
+    },
+    {
+      "range": "B9:B12"
+    },
+    {
+      "range": "B1:B3"
+    },
+    {
+      "range": "B17:B19"
+    },
+    {
+      "range": "C22:C27"
+    },
+    {
+      "range": "C4:C8"
+    },
+    {
+      "range": "C13:C16"
+    },
+    {
+      "range": "C9:C12"
+    },
+    {
+      "range": "C1:C3"
+    },
+    {
+      "range": "C17:C19"
+    },
+    {
+      "range": "D22:D27"
+    },
+    {
+      "range": "D4:D8"
+    },
+    {
+      "range": "D13:D16"
+    },
+    {
+      "range": "D9:D12"
+    },
+    {
+      "range": "D1:D3"
+    },
+    {
+      "range": "D17:D19"
+    },
+    {
+      "range": "E1:E3"
+    },
+    {
+      "range": "F1:F3"
+    },
+    {
+      "range": "G2:G3"
+    },
+    {
+      "range": "G1:K1"
+    },
+    {
+      "range": "H2:H3"
+    },
+    {
+      "range": "I2:I3"
+    },
+    {
+      "range": "J2:J3"
+    },
+    {
+      "range": "K2:K3"
+    },
+    {
+      "range": "L2:L3"
+    },
+    {
+      "range": "L1:S1"
+    },
+    {
+      "range": "M2:M3"
+    },
+    {
+      "range": "N2:N3"
+    },
+    {
+      "range": "O2:O3"
+    },
+    {
+      "range": "P2:Q2"
+    },
+    {
+      "range": "R2:R3"
+    },
+    {
+      "range": "S2:S3"
+    },
+    {
+      "range": "T2:T3"
+    },
+    {
+      "range": "T1:AD1"
+    },
+    {
+      "range": "U2:U3"
+    },
+    {
+      "range": "V2:V3"
+    },
+    {
+      "range": "W2:W3"
+    },
+    {
+      "range": "X2:X3"
+    },
+    {
+      "range": "Y2:Z2"
+    },
+    {
+      "range": "AA2:AB2"
+    },
+    {
+      "range": "AC2:AD2"
+    },
+    {
+      "range": "AE2:AF2"
+    },
+    {
+      "range": "AE1:AP1"
+    },
+    {
+      "range": "AG2:AH2"
+    },
+    {
+      "range": "AI2:AJ2"
+    },
+    {
+      "range": "AK2:AL2"
+    },
+    {
+      "range": "AM2:AN2"
+    },
+    {
+      "range": "AO2:AP2"
+    }
+  ],
+  "hidden_rows": [],
+  "hidden_columns": [],
+  "scope": "全部非空单元格显示值；保留原字与空白，不填充合并格。排除图片、附件、样式、评论及访问标识。",
+  "nonempty_cell_count": 231,
+  "cells": [
+    {
+      "cell": "A1",
+      "row": 1,
+      "column": "A",
+      "value": "视频名称"
+    },
+    {
+      "cell": "B1",
+      "row": 1,
+      "column": "B",
+      "value": "视频片段序号"
+    },
+    {
+      "cell": "C1",
+      "row": 1,
+      "column": "C",
+      "value": "该片段内容描述"
+    },
+    {
+      "cell": "D1",
+      "row": 1,
+      "column": "D",
+      "value": "该片段教学重点\n（作为教学设计者，要求视频的画面和台词中一定要呈现出来的内容。后续制作的时候会第一优先级遵循）"
+    },
+    {
+      "cell": "E1",
+      "row": 1,
+      "column": "E",
+      "value": "分镜序号"
+    },
+    {
+      "cell": "F1",
+      "row": 1,
+      "column": "F",
+      "value": "分镜图\n（脚本作者、文博专家都不用管，视频编导会根据后面的内容来出图供审核）"
+    },
+    {
+      "cell": "G1",
+      "row": 1,
+      "column": "G",
+      "value": "分镜音画对应\n（注意不要太长的台词内容对应太短促的画面，否则视频没法做。\n一般台词五个字对应视频时长一秒钟，宁可画面丰富些，也别台词太多。）"
+    },
+    {
+      "cell": "L1",
+      "row": 1,
+      "column": "L",
+      "value": "人物需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）\n（若有多人，每个人的信息在表格内单起一行。）"
+    },
+    {
+      "cell": "T1",
+      "row": 1,
+      "column": "T",
+      "value": "场景需求\n（如果跟上个分镜相同，可以直接写“同上”）"
+    },
+    {
+      "cell": "AE1",
+      "row": 1,
+      "column": "AE",
+      "value": "道具需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）"
+    },
+    {
+      "cell": "G2",
+      "row": 2,
+      "column": "G",
+      "value": "分镜画面内容"
+    },
+    {
+      "cell": "H2",
+      "row": 2,
+      "column": "H",
+      "value": "分镜匹配旁白"
+    },
+    {
+      "cell": "I2",
+      "row": 2,
+      "column": "I",
+      "value": "分镜匹配独白"
+    },
+    {
+      "cell": "J2",
+      "row": 2,
+      "column": "J",
+      "value": "分镜匹配对话"
+    },
+    {
+      "cell": "K2",
+      "row": 2,
+      "column": "K",
+      "value": "分镜匹配贴片文案\n（人物字号、地名、诗句上屏等）"
+    },
+    {
+      "cell": "L2",
+      "row": 2,
+      "column": "L",
+      "value": "姓名、字号"
+    },
+    {
+      "cell": "M2",
+      "row": 2,
+      "column": "M",
+      "value": "所处朝代"
+    },
+    {
+      "cell": "N2",
+      "row": 2,
+      "column": "N",
+      "value": "身份"
+    },
+    {
+      "cell": "O2",
+      "row": 2,
+      "column": "O",
+      "value": "年龄"
+    },
+    {
+      "cell": "P2",
+      "row": 2,
+      "column": "P",
+      "value": "衣着\n（服饰制式、色彩、配饰细节）"
+    },
+    {
+      "cell": "R2",
+      "row": 2,
+      "column": "R",
+      "value": "神态"
+    },
+    {
+      "cell": "S2",
+      "row": 2,
+      "column": "S",
+      "value": "体态"
+    },
+    {
+      "cell": "T2",
+      "row": 2,
+      "column": "T",
+      "value": "景别"
+    },
+    {
+      "cell": "U2",
+      "row": 2,
+      "column": "U",
+      "value": "光线"
+    },
+    {
+      "cell": "V2",
+      "row": 2,
+      "column": "V",
+      "value": "室内室外"
+    },
+    {
+      "cell": "W2",
+      "row": 2,
+      "column": "W",
+      "value": "季节"
+    },
+    {
+      "cell": "X2",
+      "row": 2,
+      "column": "X",
+      "value": "氛围"
+    },
+    {
+      "cell": "Y2",
+      "row": 2,
+      "column": "Y",
+      "value": "建筑\n（若有，室内描述内景需求，室外描述外景需求，最好标明制式）"
+    },
+    {
+      "cell": "AA2",
+      "row": 2,
+      "column": "AA",
+      "value": "山水\n（若有，最好标明参考地）"
+    },
+    {
+      "cell": "AC2",
+      "row": 2,
+      "column": "AC",
+      "value": "动植物\n（若有，最好声明物种）"
+    },
+    {
+      "cell": "AE2",
+      "row": 2,
+      "column": "AE",
+      "value": "交通工具"
+    },
+    {
+      "cell": "AG2",
+      "row": 2,
+      "column": "AG",
+      "value": "生活用品"
+    },
+    {
+      "cell": "AI2",
+      "row": 2,
+      "column": "AI",
+      "value": "文具"
+    },
+    {
+      "cell": "AK2",
+      "row": 2,
+      "column": "AK",
+      "value": "工农商生产工具"
+    },
+    {
+      "cell": "AM2",
+      "row": 2,
+      "column": "AM",
+      "value": "文玩摆件"
+    },
+    {
+      "cell": "AO2",
+      "row": 2,
+      "column": "AO",
+      "value": "其他"
+    },
+    {
+      "cell": "P3",
+      "row": 3,
+      "column": "P",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Q3",
+      "row": 3,
+      "column": "Q",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "Y3",
+      "row": 3,
+      "column": "Y",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Z3",
+      "row": 3,
+      "column": "Z",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AA3",
+      "row": 3,
+      "column": "AA",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AB3",
+      "row": 3,
+      "column": "AB",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AC3",
+      "row": 3,
+      "column": "AC",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AD3",
+      "row": 3,
+      "column": "AD",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AE3",
+      "row": 3,
+      "column": "AE",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AF3",
+      "row": 3,
+      "column": "AF",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AG3",
+      "row": 3,
+      "column": "AG",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AH3",
+      "row": 3,
+      "column": "AH",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AI3",
+      "row": 3,
+      "column": "AI",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AJ3",
+      "row": 3,
+      "column": "AJ",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AK3",
+      "row": 3,
+      "column": "AK",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AL3",
+      "row": 3,
+      "column": "AL",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AM3",
+      "row": 3,
+      "column": "AM",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AN3",
+      "row": 3,
+      "column": "AN",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AO3",
+      "row": 3,
+      "column": "AO",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AP3",
+      "row": 3,
+      "column": "AP",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "A4",
+      "row": 4,
+      "column": "A",
+      "value": "碣石山的见证"
+    },
+    {
+      "cell": "B4",
+      "row": 4,
+      "column": "B",
+      "value": "一"
+    },
+    {
+      "cell": "C4",
+      "row": 4,
+      "column": "C",
+      "value": "秦始皇碣石山刻石纪功"
+    },
+    {
+      "cell": "D4",
+      "row": 4,
+      "column": "D",
+      "value": "秦始皇刻石"
+    },
+    {
+      "cell": "E4",
+      "row": 4,
+      "column": "E",
+      "value": "一-1"
+    },
+    {
+      "cell": "G4",
+      "row": 4,
+      "column": "G",
+      "value": "碣石山全景航拍视角——山海交融，海天一线。镜头缓慢推进。字幕浮现：“一座山，见证了两千年的雄心”"
+    },
+    {
+      "cell": "H4",
+      "row": 4,
+      "column": "H",
+      "value": "在渤海岸边，有一座山。它不高，却让无数领袖风云人物为之驻足，它就是碣石山。"
+    },
+    {
+      "cell": "K4",
+      "row": 4,
+      "column": "K",
+      "value": "一座山，见证了两千年的雄心"
+    },
+    {
+      "cell": "T4",
+      "row": 4,
+      "column": "T",
+      "value": "广角"
+    },
+    {
+      "cell": "U4",
+      "row": 4,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V4",
+      "row": 4,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W4",
+      "row": 4,
+      "column": "W",
+      "value": "初秋"
+    },
+    {
+      "cell": "AA4",
+      "row": 4,
+      "column": "AA",
+      "value": "河北昌黎西北碣石山，现代样子"
+    },
+    {
+      "cell": "E5",
+      "row": 5,
+      "column": "E",
+      "value": "一-2"
+    },
+    {
+      "cell": "G5",
+      "row": 5,
+      "column": "G",
+      "value": "秦始皇车驾行于山道，旌旗招展。"
+    },
+    {
+      "cell": "H5",
+      "row": 5,
+      "column": "H",
+      "value": "公元前215年，秦始皇东巡至此。"
+    },
+    {
+      "cell": "L5",
+      "row": 5,
+      "column": "L",
+      "value": "嬴政"
+    },
+    {
+      "cell": "M5",
+      "row": 5,
+      "column": "M",
+      "value": "秦"
+    },
+    {
+      "cell": "N5",
+      "row": 5,
+      "column": "N",
+      "value": "秦始皇"
+    },
+    {
+      "cell": "O5",
+      "row": 5,
+      "column": "O",
+      "value": "44"
+    },
+    {
+      "cell": "P5",
+      "row": 5,
+      "column": "P",
+      "value": "秦帝王服饰"
+    },
+    {
+      "cell": "T5",
+      "row": 5,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U5",
+      "row": 5,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V5",
+      "row": 5,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W5",
+      "row": 5,
+      "column": "W",
+      "value": "初秋"
+    },
+    {
+      "cell": "AA5",
+      "row": 5,
+      "column": "AA",
+      "value": "河北昌黎西北碣石山，秦汉时样子"
+    },
+    {
+      "cell": "AE5",
+      "row": 5,
+      "column": "AE",
+      "value": "秦始皇车驾（注：两辆都需要。上面为开道车，下面为秦始皇乘坐的车）"
+    },
+    {
+      "cell": "E6",
+      "row": 6,
+      "column": "E",
+      "value": "一-3"
+    },
+    {
+      "cell": "G6",
+      "row": 6,
+      "column": "G",
+      "value": "山顶上，秦始皇面朝大海，群臣跪拜。特写岩石上刻字——“碣石门”。"
+    },
+    {
+      "cell": "H6",
+      "row": 6,
+      "column": "H",
+      "value": "他在碣石山刻石纪功，颂扬自己“堕坏城郭，决通川防，夷去险阻”的功绩。"
+    },
+    {
+      "cell": "K6",
+      "row": 6,
+      "column": "K",
+      "value": "堕坏城郭，决通川防，夷去险阻。——《史记·秦始皇本纪》\n释义：拆毁（六国的）城郭，疏通（各地的）河道堤防，铲平（交通上的）险阻"
+    },
+    {
+      "cell": "U6",
+      "row": 6,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V6",
+      "row": 6,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W6",
+      "row": 6,
+      "column": "W",
+      "value": "初秋"
+    },
+    {
+      "cell": "E7",
+      "row": 7,
+      "column": "E",
+      "value": "一-4"
+    },
+    {
+      "cell": "G7",
+      "row": 7,
+      "column": "G",
+      "value": "特写，秦始皇立于山巅，面朝大海，目光如炬，群臣跪拜于身后。"
+    },
+    {
+      "cell": "J7",
+      "row": 7,
+      "column": "J",
+      "value": "秦始皇：朕统六合，此山为证。"
+    },
+    {
+      "cell": "K7",
+      "row": 7,
+      "column": "K",
+      "value": "嬴政"
+    },
+    {
+      "cell": "L7",
+      "row": 7,
+      "column": "L",
+      "value": "群臣"
+    },
+    {
+      "cell": "M7",
+      "row": 7,
+      "column": "M",
+      "value": "秦"
+    },
+    {
+      "cell": "N7",
+      "row": 7,
+      "column": "N",
+      "value": "大臣"
+    },
+    {
+      "cell": "O7",
+      "row": 7,
+      "column": "O",
+      "value": "约40"
+    },
+    {
+      "cell": "P7",
+      "row": 7,
+      "column": "P",
+      "value": "秦代大臣服饰"
+    },
+    {
+      "cell": "R7",
+      "row": 7,
+      "column": "R",
+      "value": "倨傲"
+    },
+    {
+      "cell": "T7",
+      "row": 7,
+      "column": "T",
+      "value": "特写"
+    },
+    {
+      "cell": "U7",
+      "row": 7,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V7",
+      "row": 7,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W7",
+      "row": 7,
+      "column": "W",
+      "value": "初秋"
+    },
+    {
+      "cell": "E8",
+      "row": 8,
+      "column": "E",
+      "value": "一-5"
+    },
+    {
+      "cell": "G8",
+      "row": 8,
+      "column": "G",
+      "value": "画面上浮现秦代小篆刻石文字“遂兴师旅，诛戮无道……皇帝奋威，德并诸侯——《碣石门辞》”"
+    },
+    {
+      "cell": "H8",
+      "row": 8,
+      "column": "H",
+      "value": "碣石山记下了，始皇帝要的是——天下一统，万世基业。"
+    },
+    {
+      "cell": "K8",
+      "row": 8,
+      "column": "K",
+      "value": "遂兴师旅，诛戮无道……皇帝奋威，德并诸侯。——《碣石门辞》"
+    },
+    {
+      "cell": "U8",
+      "row": 8,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V8",
+      "row": 8,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W8",
+      "row": 8,
+      "column": "W",
+      "value": "初秋"
+    },
+    {
+      "cell": "AO8",
+      "row": 8,
+      "column": "AO",
+      "value": "秦代小篆刻石文字参考\n“遂兴师旅，诛戮无道……皇帝奋威，德并诸侯——《碣石门辞》”"
+    },
+    {
+      "cell": "B9",
+      "row": 9,
+      "column": "B",
+      "value": "二"
+    },
+    {
+      "cell": "C9",
+      "row": 9,
+      "column": "C",
+      "value": "汉武帝泰山封禅后也北巡至碣石"
+    },
+    {
+      "cell": "D9",
+      "row": 9,
+      "column": "D",
+      "value": "汉武帝望海"
+    },
+    {
+      "cell": "E9",
+      "row": 9,
+      "column": "E",
+      "value": "二-1"
+    },
+    {
+      "cell": "G9",
+      "row": 9,
+      "column": "G",
+      "value": "汉武帝封禅泰山的宏大场面（泰山封禅台、群臣、云气）"
+    },
+    {
+      "cell": "H9",
+      "row": 9,
+      "column": "H",
+      "value": "一百多年后，汉武帝封禅泰山，"
+    },
+    {
+      "cell": "U9",
+      "row": 9,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V9",
+      "row": 9,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W9",
+      "row": 9,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "AA9",
+      "row": 9,
+      "column": "AA",
+      "value": "泰山封禅台"
+    },
+    {
+      "cell": "E10",
+      "row": 10,
+      "column": "E",
+      "value": "二-2"
+    },
+    {
+      "cell": "G10",
+      "row": 10,
+      "column": "G",
+      "value": "汉武帝銮驾北上，抵达碣石山。"
+    },
+    {
+      "cell": "H10",
+      "row": 10,
+      "column": "H",
+      "value": "随后“至碣石”，登临此山以望巨海。"
+    },
+    {
+      "cell": "K10",
+      "row": 10,
+      "column": "K",
+      "value": "行自泰山，复东巡海上，至碣石。——《汉书·武帝纪》"
+    },
+    {
+      "cell": "L10",
+      "row": 10,
+      "column": "L",
+      "value": "刘彻"
+    },
+    {
+      "cell": "M10",
+      "row": 10,
+      "column": "M",
+      "value": "西汉"
+    },
+    {
+      "cell": "N10",
+      "row": 10,
+      "column": "N",
+      "value": "汉武帝"
+    },
+    {
+      "cell": "O10",
+      "row": 10,
+      "column": "O",
+      "value": "46"
+    },
+    {
+      "cell": "P10",
+      "row": 10,
+      "column": "P",
+      "value": "汉帝王服饰"
+    },
+    {
+      "cell": "U10",
+      "row": 10,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V10",
+      "row": 10,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W10",
+      "row": 10,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "AA10",
+      "row": 10,
+      "column": "AA",
+      "value": "河北昌黎西北碣石山，秦汉时样子"
+    },
+    {
+      "cell": "E11",
+      "row": 11,
+      "column": "E",
+      "value": "二-3"
+    },
+    {
+      "cell": "G11",
+      "row": 11,
+      "column": "G",
+      "value": "特写：汉武帝独立山巅，身后大汉旌旗猎猎，他远眺沧海，意气风发。"
+    },
+    {
+      "cell": "J11",
+      "row": 11,
+      "column": "J",
+      "value": "汉武帝：出长城，逐匈奴。我大汉疆土，当远及四海。"
+    },
+    {
+      "cell": "K11",
+      "row": 11,
+      "column": "K",
+      "value": "刘彻"
+    },
+    {
+      "cell": "R11",
+      "row": 11,
+      "column": "R",
+      "value": "意气风发"
+    },
+    {
+      "cell": "T11",
+      "row": 11,
+      "column": "T",
+      "value": "特写"
+    },
+    {
+      "cell": "U11",
+      "row": 11,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V11",
+      "row": 11,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W11",
+      "row": 11,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "E12",
+      "row": 12,
+      "column": "E",
+      "value": "二-4"
+    },
+    {
+      "cell": "G12",
+      "row": 12,
+      "column": "G",
+      "value": "画面上浮现汉代“千秋万岁”瓦当纹样"
+    },
+    {
+      "cell": "H12",
+      "row": 12,
+      "column": "H",
+      "value": "碣石山听到了，汉武帝要大汉天威，远播四海。"
+    },
+    {
+      "cell": "U12",
+      "row": 12,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V12",
+      "row": 12,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W12",
+      "row": 12,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "Y12",
+      "row": 12,
+      "column": "Y",
+      "value": "汉代“千秋万岁”瓦当纹样"
+    },
+    {
+      "cell": "AO12",
+      "row": 12,
+      "column": "AO",
+      "value": "汉代“千秋万岁”瓦当"
+    },
+    {
+      "cell": "B13",
+      "row": 13,
+      "column": "B",
+      "value": "三"
+    },
+    {
+      "cell": "C13",
+      "row": 13,
+      "column": "C",
+      "value": "曹操碣石赋诗"
+    },
+    {
+      "cell": "D13",
+      "row": 13,
+      "column": "D",
+      "value": "曹操吟诗"
+    },
+    {
+      "cell": "E13",
+      "row": 13,
+      "column": "E",
+      "value": "三-1"
+    },
+    {
+      "cell": "G13",
+      "row": 13,
+      "column": "G",
+      "value": "承接第一个视频——曹操北征乌桓几个总要画面闪现，然后接登上碣石山。"
+    },
+    {
+      "cell": "H13",
+      "row": 13,
+      "column": "H",
+      "value": "又过了三百多年，曹操来了。53岁的他，刚刚打完一场九死一生的硬仗。"
+    },
+    {
+      "cell": "U13",
+      "row": 13,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V13",
+      "row": 13,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W13",
+      "row": 13,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "AA13",
+      "row": 13,
+      "column": "AA",
+      "value": "河北昌黎西北碣石山，秦汉时样子"
+    },
+    {
+      "cell": "E14",
+      "row": 14,
+      "column": "E",
+      "value": "三-2"
+    },
+    {
+      "cell": "G14",
+      "row": 14,
+      "column": "G",
+      "value": "秋风拂过他的衣袍，他面朝大海，目光望向远方。"
+    },
+    {
+      "cell": "H14",
+      "row": 14,
+      "column": "H",
+      "value": "站在秦皇汉武站过的地方，他观的是沧海山木，想到的是日月星汉。"
+    },
+    {
+      "cell": "T14",
+      "row": 14,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U14",
+      "row": 14,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V14",
+      "row": 14,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W14",
+      "row": 14,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "E15",
+      "row": 15,
+      "column": "E",
+      "value": "三-3"
+    },
+    {
+      "cell": "G15",
+      "row": 15,
+      "column": "G",
+      "value": "曹操在碣石山上吟诗，眼望远方。"
+    },
+    {
+      "cell": "J15",
+      "row": 15,
+      "column": "J",
+      "value": "曹操：日月之行，若出其中；星汉灿烂，若出其里"
+    },
+    {
+      "cell": "K15",
+      "row": 15,
+      "column": "K",
+      "value": "曹操"
+    },
+    {
+      "cell": "L15",
+      "row": 15,
+      "column": "L",
+      "value": "曹操"
+    },
+    {
+      "cell": "M15",
+      "row": 15,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N15",
+      "row": 15,
+      "column": "N",
+      "value": "司空、将军"
+    },
+    {
+      "cell": "O15",
+      "row": 15,
+      "column": "O",
+      "value": "53"
+    },
+    {
+      "cell": "P15",
+      "row": 15,
+      "column": "P",
+      "value": "东汉将军服饰"
+    },
+    {
+      "cell": "R15",
+      "row": 15,
+      "column": "R",
+      "value": "豪迈"
+    },
+    {
+      "cell": "T15",
+      "row": 15,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U15",
+      "row": 15,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V15",
+      "row": 15,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W15",
+      "row": 15,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "E16",
+      "row": 16,
+      "column": "E",
+      "value": "三-4"
+    },
+    {
+      "cell": "G16",
+      "row": 16,
+      "column": "G",
+      "value": "视频一中曹操那份地图，曹操势力范围往外扩大（虚影，表示是曹操的想象）"
+    },
+    {
+      "cell": "H16",
+      "row": 16,
+      "column": "H",
+      "value": "碣石山明白了，曹操所想，是吞吐天下，一统江山。"
+    },
+    {
+      "cell": "U16",
+      "row": 16,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V16",
+      "row": 16,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "B17",
+      "row": 17,
+      "column": "B",
+      "value": "四"
+    },
+    {
+      "cell": "C17",
+      "row": 17,
+      "column": "C",
+      "value": "唐太宗东征"
+    },
+    {
+      "cell": "D17",
+      "row": 17,
+      "column": "D",
+      "value": "唐太宗东征"
+    },
+    {
+      "cell": "E17",
+      "row": 17,
+      "column": "E",
+      "value": "四-1"
+    },
+    {
+      "cell": "G17",
+      "row": 17,
+      "column": "G",
+      "value": "唐军旌旗招展、行军队伍浩荡。春天的碣石山，远景逐渐拉近，呈现树木茂盛，春暖花开的样子。"
+    },
+    {
+      "cell": "H17",
+      "row": 17,
+      "column": "H",
+      "value": "又过了四百多年，唐太宗来了。贞观十九年，他亲率大军东征高句丽。途经碣石一带，正值春暖花开，他眺望大海，写下了 《春日望海》 。"
+    },
+    {
+      "cell": "T17",
+      "row": 17,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U17",
+      "row": 17,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V17",
+      "row": 17,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W17",
+      "row": 17,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "AE17",
+      "row": 17,
+      "column": "AE",
+      "value": "唐太宗帝王仪仗\n（旌旗、车马等）"
+    },
+    {
+      "cell": "E18",
+      "row": 18,
+      "column": "E",
+      "value": "四-2"
+    },
+    {
+      "cell": "G18",
+      "row": 18,
+      "column": "G",
+      "value": "唐太宗立于海边高崖之上，敞开衣襟，远眺沧海，吟《春日望海》中句子。"
+    },
+    {
+      "cell": "J18",
+      "row": 18,
+      "column": "J",
+      "value": "唐太宗：之罘思汉帝，碣石想秦皇。霓裳非本意，端拱且图王。"
+    },
+    {
+      "cell": "K18",
+      "row": 18,
+      "column": "K",
+      "value": "李世民"
+    },
+    {
+      "cell": "L18",
+      "row": 18,
+      "column": "L",
+      "value": "李世民"
+    },
+    {
+      "cell": "M18",
+      "row": 18,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N18",
+      "row": 18,
+      "column": "N",
+      "value": "唐太宗"
+    },
+    {
+      "cell": "O18",
+      "row": 18,
+      "column": "O",
+      "value": "47"
+    },
+    {
+      "cell": "P18",
+      "row": 18,
+      "column": "P",
+      "value": "唐帝王服饰"
+    },
+    {
+      "cell": "R18",
+      "row": 18,
+      "column": "R",
+      "value": "平和"
+    },
+    {
+      "cell": "T18",
+      "row": 18,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U18",
+      "row": 18,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V18",
+      "row": 18,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W18",
+      "row": 18,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "AA18",
+      "row": 18,
+      "column": "AA",
+      "value": "河北昌黎西北碣石山，唐时样子"
+    },
+    {
+      "cell": "E19",
+      "row": 19,
+      "column": "E",
+      "value": "四-3"
+    },
+    {
+      "cell": "G19",
+      "row": 19,
+      "column": "G",
+      "value": "唐太宗立于海边高崖之上，海风吹拂衣袍，他远眺沧海，气度从容。"
+    },
+    {
+      "cell": "H19",
+      "row": 19,
+      "column": "H",
+      "value": "唐太宗在这里想起了汉武帝、秦始皇——但他不要像他们那样求仙问道，他要的是——天下太平，无为而治。"
+    },
+    {
+      "cell": "K19",
+      "row": 19,
+      "column": "K",
+      "value": "之罘思汉帝，碣石想秦皇。\n霓裳非本意，端拱是图王。\n——李世民《春日望海》"
+    },
+    {
+      "cell": "T19",
+      "row": 19,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U19",
+      "row": 19,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V19",
+      "row": 19,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W19",
+      "row": 19,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "B20",
+      "row": 20,
+      "column": "B",
+      "value": "五"
+    },
+    {
+      "cell": "C20",
+      "row": 20,
+      "column": "C",
+      "value": "总结"
+    },
+    {
+      "cell": "E20",
+      "row": 20,
+      "column": "E",
+      "value": "五-1"
+    },
+    {
+      "cell": "G20",
+      "row": 20,
+      "column": "G",
+      "value": "四组画面依次快速闪回——秦始皇刻石、汉武帝望海、曹操赋诗、唐太宗点评——最终汇聚为同一片大海的全景。"
+    },
+    {
+      "cell": "H20",
+      "row": 20,
+      "column": "H",
+      "value": "不同的时代，同一座山；不同的领袖人，同一片海。不同的理想抱负，同样的雄心壮志。"
+    },
+    {
+      "cell": "E21",
+      "row": 21,
+      "column": "E",
+      "value": "五-2"
+    },
+    {
+      "cell": "G21",
+      "row": 21,
+      "column": "G",
+      "value": "定格大海与星空交融的画面，字幕浮现——“碣石山的见证：日月流转，沧海桑田。志在天下的人，眼里是星辰大海。 ”"
+    },
+    {
+      "cell": "H21",
+      "row": 21,
+      "column": "H",
+      "value": "日月流转，沧海桑田。碣石山见证着——志在天下的人，眼里是星辰大海。"
+    },
+    {
+      "cell": "K21",
+      "row": 21,
+      "column": "K",
+      "value": "碣石山的见证：日月流转，沧海桑田。志在天下的人，眼里是星辰大海。"
+    }
+  ]
+}

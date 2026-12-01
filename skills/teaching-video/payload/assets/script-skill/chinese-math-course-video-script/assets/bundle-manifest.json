@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0",
+  "delivery_schema_version": "1.2",
+  "profile": "text_only",
+  "subjects": [
+    "chinese",
+    "math",
+    "english",
+    "physics",
+    "chemistry",
+    "biology",
+    "science",
+    "geography"
+  ],
+  "file_count": 55,
+  "files": [
+    {
+      "path": "assets/examples/dengguan-case.md",
+      "bytes": 4444,
+      "sha256": "3c8bb6b5d0a49e0b6cb80ade3f907d5a9ebc4148106dbe013c768ec56e007f24"
+    },
+    {
+      "path": "assets/examples/dengguan-v05.md",
+      "bytes": 26645,
+      "sha256": "532dd7ac1d81be90475202aa8459c6ee2434eef67f70f2821524031f871f014e"
+    },
+    {
+      "path": "assets/examples/final/guancanghai-1.cells.json",
+      "bytes": 62302,
+      "sha256": "8f1305770f2fbbc768cfdfef1b546895c352240745656c27296f4969d6d0e7b8"
+    },
+    {
+      "path": "assets/examples/final/guancanghai-1.md",
+      "bytes": 22797,
+      "sha256": "bc5b21b3deec6791b90dd2de8ef9204f10a1a946d5083def4c2489e75f417578"
+    },
+    {
+      "path": "assets/examples/final/guancanghai-2.cells.json",
+      "bytes": 30353,
+      "sha256": "3d04a8d4aaafe2e0cae9ccb7011ac932f9fe470db281428fc721b76ea30a151a"
+    },
+    {
+      "path": "assets/examples/final/guancanghai-2.md",
+      "bytes": 10352,
+      "sha256": "bc6db8566ab66ce63aca7ec2018850fa6372822f3b9337a783b70047e2e10727"
+    },
+    {
+      "path": "assets/examples/final/jiangnan.cells.json",
+      "bytes": 39767,
+      "sha256": "a32049f20d11bdff6cad30b058b51ff70f178dc877a87f4af9415751f1d692e5"
+    },
+    {
+      "path": "assets/examples/final/jiangnan.md",
+      "bytes": 14435,
+      "sha256": "6e2918edfee96076833929266774ae26eaf6f1db75654a2557db2c026ca8bc2d"
+    },
+    {
+      "path": "assets/examples/final/jiangxue.cells.json",
+      "bytes": 52500,
+      "sha256": "16edf75986e12bb3b10a6e703ff73ce53eabea7069f357ae4a522bae05502e68"
+    },
+    {
+      "path": "assets/examples/final/jiangxue.md",
+      "bytes": 17116,
+      "sha256": "eca03b4ac67f2e3f72ec662f113c1f8680d308e69182f1e4bbba6f5d80d9f04a"
+    },
+    {
+      "path": "assets/examples/final/sujiande-1.cells.json",
+      "bytes": 47681,
+      "sha256": "2d656851f064c242fb9b002b23db9eb70e39760541145ebe2f37505e1da05b61"
+    },
+    {
+      "path": "assets/examples/final/sujiande-1.md",
+      "bytes": 17224,
+      "sha256": "35ce50e09f167e4673da3781771208e15b06e188b77a74d05b7357087ba225c4"
+    },
+    {
+      "path": "assets/examples/final/sujiande-2.cells.json",
+      "bytes": 18032,
+      "sha256": "a6e817a78bbed45249d54610eecce508a0d3ca6711f186d9b5b03b4027d67dc8"
+    },
+    {
+      "path": "assets/examples/final/sujiande-2.md",
+      "bytes": 5693,
+      "sha256": "077f1927c9c3e1de695485a22b1be67874ebaf4c0ce38eb05389e9caf128fc41"
+    },
+    {
+      "path": "assets/examples/final/wangdongting-1.cells.json",
+      "bytes": 109030,
+      "sha256": "66e230345a48643adb771e801c90d4fa225fad00defab512db7cf90b66fd0ed6"
+    },
+    {
+      "path": "assets/examples/final/wangdongting-1.md",
+      "bytes": 37616,
+      "sha256": "775697c908b9b6f7f2263aeac2f2bf71311686d8476e3878453b3a86e36a6e18"
+    },
+    {
+      "path": "assets/examples/final/wangdongting-2.cells.json",
+      "bytes": 100247,
+      "sha256": "02d0ff6d98d6a3f0c406e956dba3409db410e2fdc13ac70d9f7186e912f642e1"
+    },
+    {
+      "path": "assets/examples/final/wangdongting-2.md",
+      "bytes": 33454,
+      "sha256": "b29b7817d8a9acbb579ff1c817a28054790e32f245fb9f25455767973529064f"
+    },
+    {
+      "path": "assets/examples/final/wangdongting-3.cells.json",
+      "bytes": 31812,
+      "sha256": "c93ee33a07d3a3b513fdbfd58e1bf9040a8914aadab83414c7f8f9a72ac6dfaa"
+    },
+    {
+      "path": "assets/examples/final/wangdongting-3.md",
+      "bytes": 10111,
+      "sha256": "6b0a0dee38628baf48481cf1445d291ee442d0fa3607ab8144c8094b4bb6f7ac"
+    },
+    {
+      "path": "assets/examples/handoff-knowledge.md",
+      "bytes": 6433,
+      "sha256": "8817035c173117c1078d35a507e44d7e0cd5d8685124a44539ac12c2978e9baf"
+    },
+    {
+      "path": "assets/examples/jueju-comments.md",
+      "bytes": 2405,
+      "sha256": "3bfe7f20f92cfc671748623033dd2a50dbf527a151c868008164b4b4df155f8d"
+    },
+    {
+      "path": "assets/examples/jueju-current.cells.json",
+      "bytes": 38501,
+      "sha256": "64a2e661d8b5842cc822a980ef4ec76b31afc08e53bc3dd99de84a7500e472cd"
+    },
+    {
+      "path": "assets/examples/jueju-current.md",
+      "bytes": 21508,
+      "sha256": "ed4c9dae04ad66ec9ec7479299133a21f5687b6b55dce1f05f4681478f72c8e2"
+    },
+    {
+      "path": "assets/examples/jueju-hidden-draft.cells.json",
+      "bytes": 29325,
+      "sha256": "006083c5b60a213765bbaee8e5c66803af6e67236db8f90c7c72350ecc46c9f5"
+    },
+    {
+      "path": "assets/examples/jueju-hidden-draft.md",
+      "bytes": 21039,
+      "sha256": "beb481d6f908d2738e6765005cf49c6f7d2401082b43b99273dd92a9b70c8a12"
+    },
+    {
+      "path": "assets/examples/math/source-collection.md",
+      "bytes": 31073,
+      "sha256": "e04ddd4c69812422b6983af77727a52537068f196fddffb52936328ad2bc5e5a"
+    },
+    {
+      "path": "assets/examples/math/source-prompt.txt",
+      "bytes": 809,
+      "sha256": "08312d4b2ed04625dffdfcb1e3be13793e2d3a825dc889d5093c0d613f86f549"
+    },
+    {
+      "path": "assets/examples/production-template.cells.json",
+      "bytes": 17929,
+      "sha256": "5f7c37d066dccfbd34b0df69bd3ea1dacd1cbfb653dda53cc3bf8f23a5c03f52"
+    },
+    {
+      "path": "assets/examples/production-template.md",
+      "bytes": 8044,
+      "sha256": "6075039f410cab0ccc0671ae9753565a54e1b7b24de514bee6a5bbf950f7ce66"
+    },
+    {
+      "path": "assets/history/rules.json",
+      "bytes": 509204,
+      "sha256": "2c96a7c36db5fba78f2d1e0951ac4a64b419c95fbf8518d86f723e636a7560be"
+    },
+    {
+      "path": "assets/source-provenance.json",
+      "bytes": 7788,
+      "sha256": "d4f7dedc5109140e00b76c5d9f9c1ff75d2912a7c5fe25503eb82916a138fa55"
+    },
+    {
+      "path": "assets/templates/delivery.schema.json",
+      "bytes": 44174,
+      "sha256": "13225ba5b93b33e8e76dbece759653cb91c91738f9d56bb3f2d4d032d39a33e6"
+    },
+    {
+      "path": "assets/templates/input.example.json",
+      "bytes": 742,
+      "sha256": "03621ce7e3fce3162f961b85e26d0b196ff37bd7c7b0b70ac690985f66559cd4"
+    },
+    {
+      "path": "assets/templates/input.schema.json",
+      "bytes": 3239,
+      "sha256": "a81fcf86618a7f26fd9f84ad2b710ff606fd4e8057229da2d44441e2dcd0094f"
+    },
+    {
+      "path": "assets/templates/math-input.example.json",
+      "bytes": 752,
+      "sha256": "92eb3d60843b17073a7d8419f15e748c4b2a18a687a974664ee8ca4dd4bf80e1"
+    },
+    {
+      "path": "references/audit.md",
+      "bytes": 6657,
+      "sha256": "3480628fc262be37540cf5b8a36ccbc4952443f67828622b634a29514cb5653a"
+    },
+    {
+      "path": "references/delivery-dimensions.md",
+      "bytes": 5436,
+      "sha256": "25db65d765f2c283dad3e4a0028c7e97d75142a57f199375542e106c23000287"
+    },
+    {
+      "path": "references/evidence-and-assets.md",
+      "bytes": 3179,
+      "sha256": "e623b7832349e38953c6d96ade50fa5ceea6fcd2eeb63b642e5dfb9003267604"
+    },
+    {
+      "path": "references/example-guidance.md",
+      "bytes": 3266,
+      "sha256": "e0584a7edc1d8481257189ae2cf280cd284046b69537bb295fca8d47259526c3"
+    },
+    {
+      "path": "references/final-examples.md",
+      "bytes": 5125,
+      "sha256": "ad4cc176a1147dcf9dca21170373c6f8adda5693cdbe098a061ec4da25951e84"
+    },
+    {
+      "path": "references/input-contract.md",
+      "bytes": 6573,
+      "sha256": "c6f3b4a7d51de226455b89aae2f4319c353eff32c0d8b23a80df4112e75bebd4"
+    },
+    {
+      "path": "references/math-accuracy-and-production.md",
+      "bytes": 3845,
+      "sha256": "b0274ffaa7572c25df894c072ea75214c511702f08ebb5dab8195986848357e3"
+    },
+    {
+      "path": "references/math-cases.md",
+      "bytes": 3248,
+      "sha256": "eb20b56f493963db9bd02f9cda617391541d5ccc2bce05cd3204cc2017401635"
+    },
+    {
+      "path": "references/math-contract.md",
+      "bytes": 3201,
+      "sha256": "61fdd93cdfa0d1faa727ba122ea89c1d679d8ea3fa71e378213e8bad624dffb3"
+    },
+    {
+      "path": "references/math-sources.md",
+      "bytes": 2032,
+      "sha256": "addc8aac53e119ddbb10cc3bdcc27c10f6b004c13f72d807207534372c7d890d"
+    },
+    {
+      "path": "references/math-teaching-script.md",
+      "bytes": 5974,
+      "sha256": "82f180c6a35e16db01ebf55144d927b57da64941a5e5986951f6f418e0166421"
+    },
+    {
+      "path": "references/multisubject-teaching-script.md",
+      "bytes": 8398,
+      "sha256": "09212f348f9be3c1084812afc931349670a4319a1f8bd95972cdab529de97c7c"
+    },
+    {
+      "path": "references/output-contract.md",
+      "bytes": 9374,
+      "sha256": "283d683b9107875effd8fc85bff142c8ac52c23e1d0ba569b2c7b6ef6d172c24"
+    },
+    {
+      "path": "references/resource-index.md",
+      "bytes": 3092,
+      "sha256": "0f7491ca2dbfe8b597646cfdd31bb001395de2f7f91cfe6be987a70b4b3a0ea7"
+    },
+    {
+      "path": "references/script-standard.md",
+      "bytes": 5975,
+      "sha256": "4bb71bfc84f2ae259bb1080fb6d494dd882a5496805ab81f65ca18976103d9f5"
+    },
+    {
+      "path": "references/video-types.md",
+      "bytes": 6231,
+      "sha256": "54d422a48147572991b7d9e8f7bbae2aef3073b48e3abe24c8ee439bd4bf79ad"
+    },
+    {
+      "path": "references/workflow.md",
+      "bytes": 9383,
+      "sha256": "0a8348b42ce1690e8b2c60e4924e408820d77eff33d9824416edacd32d618e7e"
+    },
+    {
+      "path": "scripts/skill_tools.py",
+      "bytes": 37827,
+      "sha256": "329481f809f191ee3d15518a094ee0b7a87f15aa5551b88070e858d8d226b256"
+    },
+    {
+      "path": "脚本模块.md",
+      "bytes": 12637,
+      "sha256": "f6ad40b9db398d4e008672af14bef59c8b815956009e1ad586f0010be022e04f"
+    }
+  ]
+}

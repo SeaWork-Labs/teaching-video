@@ -1,0 +1,216 @@
+{
+  "snapshot_date": "2026-11-02",
+  "scope": "规范、工作样本、499条史实完整文字字段；排除图片附件和图片资产核对流程",
+  "sources": [
+    {
+      "id": "production-template",
+      "title": "SeaWorkAI学精品课-视频脚本制作模板",
+      "range": "A1:AP200",
+      "revision": 454
+    },
+    {
+      "id": "video-types",
+      "title": "SeaWork爱学·语文课视频类型与内容取向要点",
+      "revision": 996
+    },
+    {
+      "id": "jueju",
+      "title": "绝句创作背景脚本",
+      "range": "A1:AQ212",
+      "revision": 1163,
+      "hidden_draft_range": "A1:AQ221",
+      "comment_threads": 4
+    },
+    {
+      "id": "history",
+      "title": "有来源依据视觉史实参考表",
+      "records": 499
+    }
+  ],
+  "normalization": [
+    "Removed private access identifiers and links; complete usable text bundled.",
+    "Flattened spreadsheet values with original coordinates and merged ranges.",
+    "Kept original source type labels; did not promote them to confidence scores.",
+    "Source cited example titles are provenance only, not runtime dependencies.",
+    "Text-only variant removes image attachments, media index and image-asset verification. Character, scene and prop descriptions and textual evidence remain."
+  ],
+  "profile": "text_only",
+  "final_examples_snapshot_date": "2026-11-03",
+  "final_examples": [
+    {
+      "source_id": "wangdongting-1",
+      "title": "《望洞庭》视频脚本（二稿）",
+      "sheet_name": "视频一：洞庭山水",
+      "revision": 1382,
+      "retrieved_on": "2026-11-03",
+      "status": "user_confirmed_final",
+      "status_basis": "用户于2026-11-03确认定稿",
+      "verification": "text_snapshot_not_fact_checked",
+      "ranges": [
+        "A1:AP196"
+      ],
+      "nonempty_cell_count": 876,
+      "snapshot_path": "assets/examples/final/wangdongting-1.cells.json",
+      "sha256": "66e230345a48643adb771e801c90d4fa225fad00defab512db7cf90b66fd0ed6"
+    },
+    {
+      "source_id": "wangdongting-2",
+      "title": "《望洞庭》视频脚本（二稿）",
+      "sheet_name": "视频二：刘禹锡（上）：半生风雨过",
+      "revision": 1382,
+      "retrieved_on": "2026-11-03",
+      "status": "user_confirmed_final",
+      "status_basis": "用户于2026-11-03确认定稿",
+      "verification": "text_snapshot_not_fact_checked",
+      "ranges": [
+        "A1:AW194"
+      ],
+      "nonempty_cell_count": 819,
+      "snapshot_path": "assets/examples/final/wangdongting-2.cells.json",
+      "sha256": "02d0ff6d98d6a3f0c406e956dba3409db410e2fdc13ac70d9f7186e912f642e1"
+    },
+    {
+      "source_id": "wangdongting-3",
+      "title": "《望洞庭》视频脚本（二稿）",
+      "sheet_name": "视频三：刘禹锡（下）：归来仍少年",
+      "revision": 1382,
+      "retrieved_on": "2026-11-03",
+      "status": "user_confirmed_final",
+      "status_basis": "用户于2026-11-03确认定稿",
+      "verification": "text_snapshot_not_fact_checked",
+      "ranges": [
+        "A1:AP161"
+      ],
+      "nonempty_cell_count": 252,
+      "snapshot_path": "assets/examples/final/wangdongting-3.cells.json",
+      "sha256": "c93ee33a07d3a3b513fdbfd58e1bf9040a8914aadab83414c7f8f9a72ac6dfaa"
+    },
+    {
+      "source_id": "sujiande-1",
+      "title": "《宿建德江》视频脚本",
+      "sheet_name": "诗歌背景-孟浩然与《宿建德江》",
+      "revision": 947,
+      "retrieved_on": "2026-11-03",
+      "status": "user_confirmed_final",
+      "status_basis": "用户于2026-11-03确认定稿",
+      "verification": "text_snapshot_not_fact_checked",
+      "ranges": [
+        "A1:AP226"
+      ],
+      "nonempty_cell_count": 366,
+      "snapshot_path": "assets/examples/final/sujiande-1.cells.json",
+      "sha256": "2d656851f064c242fb9b002b23db9eb70e39760541145ebe2f37505e1da05b61"
+    },
+    {
+      "source_id": "sujiande-2",
+      "title": "《宿建德江》视频脚本",
+      "sheet_name": "成品MV欣赏",
+      "revision": 947,
+      "retrieved_on": "2026-11-03",
+      "status": "user_confirmed_final",
+      "status_basis": "用户于2026-11-03确认定稿",
+      "verification": "text_snapshot_not_fact_checked",
+      "ranges": [
+        "A1:AP194"
+      ],
+      "nonempty_cell_count": 138,
+      "snapshot_path": "assets/examples/final/sujiande-2.cells.json",
+      "sha256": "a6e817a78bbed45249d54610eecce508a0d3ca6711f186d9b5b03b4027d67dc8"
+    },
+    {
+      "source_id": "guancanghai-1",
+      "title": "《观沧海》视频脚本",
+      "sheet_name": "【视频1】曹操北征乌桓经过",
+      "revision": 1523,
+      "retrieved_on": "2026-11-03",
+      "status": "user_confirmed_final",
+      "status_basis": "用户于2026-11-03确认定稿",
+      "verification": "text_snapshot_not_fact_checked",
+      "ranges": [
+        "A1:AP227"
+      ],
+      "nonempty_cell_count": 480,
+      "snapshot_path": "assets/examples/final/guancanghai-1.cells.json",
+      "sha256": "8f1305770f2fbbc768cfdfef1b546895c352240745656c27296f4969d6d0e7b8"
+    },
+    {
+      "source_id": "guancanghai-2",
+      "title": "《观沧海》视频脚本",
+      "sheet_name": "【视频2】碣石山的见证",
+      "revision": 1523,
+      "retrieved_on": "2026-11-03",
+      "status": "user_confirmed_final",
+      "status_basis": "用户于2026-11-03确认定稿",
+      "verification": "text_snapshot_not_fact_checked",
+      "ranges": [
+        "A1:AP211"
+      ],
+      "nonempty_cell_count": 231,
+      "snapshot_path": "assets/examples/final/guancanghai-2.cells.json",
+      "sha256": "3d04a8d4aaafe2e0cae9ccb7011ac932f9fe470db281428fc721b76ea30a151a"
+    },
+    {
+      "source_id": "jiangnan",
+      "title": "古诗江南视频脚本",
+      "sheet_name": "示例",
+      "revision": 831,
+      "retrieved_on": "2026-11-03",
+      "status": "user_confirmed_final",
+      "status_basis": "用户于2026-11-03确认定稿",
+      "verification": "text_snapshot_not_fact_checked",
+      "ranges": [
+        "A1:AP209"
+      ],
+      "nonempty_cell_count": 287,
+      "snapshot_path": "assets/examples/final/jiangnan.cells.json",
+      "sha256": "a32049f20d11bdff6cad30b058b51ff70f178dc877a87f4af9415751f1d692e5"
+    },
+    {
+      "source_id": "jiangxue",
+      "title": "《江雪》写作背景脚本",
+      "sheet_name": "【视频1】江雪写作背景",
+      "revision": 86,
+      "retrieved_on": "2026-11-03",
+      "status": "user_confirmed_final",
+      "status_basis": "用户于2026-11-03确认定稿",
+      "verification": "text_snapshot_not_fact_checked",
+      "ranges": [
+        "A1:AP200"
+      ],
+      "nonempty_cell_count": 428,
+      "snapshot_path": "assets/examples/final/jiangxue.cells.json",
+      "sha256": "16edf75986e12bb3b10a6e703ff73ce53eabea7069f357ae4a522bae05502e68"
+    }
+  ],
+  "script_only_revision": {
+    "version": "1.2",
+    "date": "2026-11-03",
+    "base": "语文课程视频脚本Skill_无图片版_v1.1",
+    "base_skill": "chinese-course-video-script",
+    "subjects": [
+      "chinese",
+      "math"
+    ],
+    "math_materials": [
+      {
+        "path": "assets/examples/math/source-collection.md",
+        "kind": "user_markdown_original",
+        "bytes": 31073,
+        "sha256": "e04ddd4c69812422b6983af77727a52537068f196fddffb52936328ad2bc5e5a"
+      },
+      {
+        "path": "assets/examples/math/source-prompt.txt",
+        "kind": "user_screenshot_request_transcription"
+      },
+      {
+        "path": "references/math-cases.md",
+        "kind": "prior_research_observations_not_full_final_transcripts"
+      },
+      {
+        "path": "references/math-sources.md",
+        "kind": "public_source_index_with_access_boundaries"
+      }
+    ],
+    "boundary": "Scripts and text specifications only; no image, audio or video generation."
+  }
+}

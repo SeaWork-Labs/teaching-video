@@ -1,0 +1,53 @@
+{
+  "method": "staged_self_review",
+  "rounds": 1,
+  "contract_checked": true,
+  "ai_content_reviewed": true,
+  "downstream_tested": false,
+  "render_reviewed": false,
+  "checks": [
+    {
+      "id": "video-1_math_curriculum",
+      "location": "videos[0]",
+      "result": "pass",
+      "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+    },
+    {
+      "id": "video-1_math_mathematics",
+      "location": "videos[0]",
+      "result": "pass",
+      "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+    },
+    {
+      "id": "video-1_math_disclosure",
+      "location": "videos[0]",
+      "result": "pass",
+      "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+    },
+    {
+      "id": "video-1_math_representation",
+      "location": "videos[0]",
+      "result": "pass",
+      "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+    },
+    {
+      "id": "video-1_math_timing",
+      "location": "videos[0]",
+      "result": "pass",
+      "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+    },
+    {
+      "id": "video-1_math_continuity",
+      "location": "videos[0]",
+      "result": "pass",
+      "evidence": "模拟审稿记录，仅测合同字段；不代表实际内容评估"
+    },
+    {
+      "id": "video-1_capacity_pacing",
+      "location": "videos[0]",
+      "result": "pass",
+      "evidence": "模拟容量与节奏审稿记录，仅测合同字段；不代表实际内容评估"
+    }
+  ],
+  "issues": []
+}

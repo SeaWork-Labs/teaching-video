@@ -1,0 +1,581 @@
+{
+  "schema_version": "1.2",
+  "status": "ready",
+  "course": {
+    "course_id": "fixture-001",
+    "title": "咏鹅",
+    "author": "骆宾王",
+    "text": "鹅，鹅，鹅，曲项向天歌。白毛浮绿水，红掌拨清波。",
+    "grade": "小学",
+    "edition": "合成测试输入",
+    "teaching_goals": [
+      "按原文依次呈现鹅的叫声、曲颈、白毛与红掌"
+    ],
+    "locked_fields": {
+      "text": "鹅，鹅，鹅，曲项向天歌。白毛浮绿水，红掌拨清波。"
+    }
+  },
+  "decisions": {
+    "input_resolutions": [
+      {
+        "field": "text",
+        "value": "鹅，鹅，鹅，曲项向天歌。白毛浮绿水，红掌拨清波。",
+        "origin": "user",
+        "reason": "模拟输入用于合同测试"
+      }
+    ],
+    "type_reason": "短诗的对象、色彩和动作可完整演绎",
+    "exceptions": [],
+    "research_scope": "合成契约夹具；没有真实多课LLM生产与独立质量评测",
+    "downstream_compatibility": "neutral_contract",
+    "clarifications": []
+  },
+  "sources": [
+    {
+      "id": "source-text",
+      "kind": "user_text",
+      "title": "合成输入原诗",
+      "locator": "全文",
+      "excerpt": "鹅，鹅，鹅，曲项向天歌。白毛浮绿水，红掌拨清波。",
+      "snapshot_path": "evidence/text.txt",
+      "source_url": "",
+      "retrieved_on": "2026-11-02",
+      "verification": "user_supplied"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-text",
+      "kind": "textual",
+      "statement": "原文依次写鸣叫、曲颈、白毛和红掌",
+      "scope": "原诗全文",
+      "source_ids": [
+        "source-text"
+      ],
+      "support": "鹅，鹅，鹅，曲项向天歌。白毛浮绿水，红掌拨清波。",
+      "uncertainty": ""
+    },
+    {
+      "id": "claim-staging",
+      "kind": "visual_convention",
+      "statement": "采用同一只鹅与同一水面",
+      "scope": "镜头连续设计，不重建作者亲历",
+      "source_ids": [],
+      "support": "仅作构图和连续性设计",
+      "uncertainty": "不指定地点和编年"
+    }
+  ],
+  "assets": {
+    "characters": [
+      {
+        "id": "singer-1",
+        "description": "合成测试画外歌者，不入画",
+        "claim_ids": [
+          "claim-staging"
+        ],
+        "rule_ids": [],
+        "reference_files": [],
+        "person_id": "voice-person-1",
+        "name": "画外歌者",
+        "dynasty": "现代配唱",
+        "period": "不入画",
+        "identity": "画外配唱",
+        "age": "成年，精确年龄未采用",
+        "appearance": "不入画",
+        "wardrobe": "不入画",
+        "voice": "清晰、舒缓"
+      }
+    ],
+    "props": [],
+    "scenes": [
+      {
+        "id": "scene-water",
+        "description": "平静水面，背景中性，主体始终是白鹅",
+        "claim_ids": [
+          "claim-text",
+          "claim-staging"
+        ],
+        "rule_ids": [],
+        "reference_files": [],
+        "dynasty": "不指定历史年代",
+        "period": "文本情境",
+        "region": "不指定具体地域",
+        "interior_exterior": "exterior",
+        "season": "不指定",
+        "time_of_day": "日间",
+        "lighting": "柔和自然光",
+        "architecture": "无建筑",
+        "landscape": "绿色平静水面",
+        "flora_fauna": "白鹅，红色蹼掌；不加入无关物种",
+        "spatial_layout": "鹅在画面中部，持续向右缓慢移动"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "id": "video-1",
+      "title": "看鹅游水",
+      "type": "content",
+      "placement": "before_text_instruction",
+      "content_scope": "full_text",
+      "text_selection": "鹅，鹅，鹅，曲项向天歌。白毛浮绿水，红掌拨清波。",
+      "purpose": "感受诗中对象、色彩与动作",
+      "cognitive_anchor": "跟随白鹅看见动作与色彩",
+      "production_boundaries": [
+        "不将景物表演重建为作者写诗实录"
+      ],
+      "target_duration_seconds": 32,
+      "segments": [
+        {
+          "id": "segment-1",
+          "description": "同一水面上鹅的特征逐步显现",
+          "teaching_focus": [
+            "按原文依次呈现鹅的叫声、曲颈、白毛与红掌"
+          ],
+          "coverage": [
+            {
+              "focus": "按原文依次呈现鹅的叫声、曲颈、白毛与红掌",
+              "shot_id": "shot-4",
+              "element_ids": [
+                "action-4"
+              ],
+              "observable_evidence": "红掌划水的动作在近景可见；前镜头已呈现鸣叫、颈与白毛"
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "id": "shot-1",
+          "segment_id": "segment-1",
+          "duration_seconds": 8,
+          "timing_status": "estimated",
+          "visual": "水面上同一只白鹅鸣叫，镜头保留完整的颈部轮廓。",
+          "character_ids": [
+            "singer-1"
+          ],
+          "scene_id": "scene-water",
+          "prop_ids": [],
+          "claim_ids": [
+            "claim-text",
+            "claim-staging"
+          ],
+          "reference_files": [],
+          "audio": [
+            {
+              "id": "audio-1",
+              "channel": "singing",
+              "speaker_id": "singer-1",
+              "addressee_ids": [],
+              "text": "鹅，鹅，鹅。",
+              "performance": "画外独唱；约60拍/分钟，三字三拍，句尾留换气",
+              "start": 1,
+              "end": 4,
+              "claim_ids": [
+                "claim-text"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "id": "action-1",
+              "description": "水面上同一只白鹅鸣叫，镜头保留完整的颈部轮廓。",
+              "start": 1,
+              "end": 7,
+              "mode": "parallel",
+              "anchor": {
+                "audio_id": "audio-1",
+                "quote": "鹅",
+                "edge": "start",
+                "occurrence": 1
+              }
+            }
+          ],
+          "overlays": [],
+          "transition": {
+            "from_shot_id": "",
+            "time_change": "同一时段",
+            "spatial_continuity": "同一水面，鹅的移动方向保持",
+            "character_state": "无人类角色",
+            "prop_state": "无道具"
+          },
+          "acceptance": {
+            "must_achieve": [
+              "可观察到相应身体特征和动作"
+            ],
+            "unacceptable": [
+              "把鹅画成鸭子或改变原诗文字"
+            ],
+            "flexible": [
+              "镜头运动速度可微调"
+            ]
+          },
+          "camera": {
+            "framing": "近景",
+            "angle": "水面平视",
+            "movement": "缓慢向右横移"
+          },
+          "atmosphere": "从容；留出观察动作的时间",
+          "sound_cues": [
+            {
+              "id": "cue-1",
+              "kind": "music",
+              "description": "轻柔拨弦伴奏",
+              "start": 1,
+              "end": 8,
+              "anchor": {
+                "audio_id": "audio-1",
+                "quote": "鹅",
+                "edge": "start",
+                "occurrence": 1
+              },
+              "mix": "低于人声，末尾自然减弱",
+              "continuity": "本镜结束，不跨镜头",
+              "claim_ids": []
+            },
+            {
+              "id": "cue-2",
+              "kind": "ambience",
+              "description": "细微水面声",
+              "start": 1,
+              "end": 8,
+              "anchor": {
+                "audio_id": "audio-1",
+                "quote": "鹅",
+                "edge": "start",
+                "occurrence": 1
+              },
+              "mix": "低于人声，末尾自然减弱",
+              "continuity": "本镜结束，不跨镜头",
+              "claim_ids": []
+            },
+            {
+              "id": "cue-3",
+              "kind": "sfx",
+              "description": "短促划水声",
+              "start": 1,
+              "end": 4,
+              "anchor": {
+                "audio_id": "audio-1",
+                "quote": "鹅",
+                "edge": "start",
+                "occurrence": 1
+              },
+              "mix": "低于人声，末尾自然减弱",
+              "continuity": "本镜结束，不跨镜头",
+              "claim_ids": []
+            }
+          ]
+        },
+        {
+          "id": "shot-2",
+          "segment_id": "segment-1",
+          "duration_seconds": 8,
+          "timing_status": "estimated",
+          "visual": "白鹅颈部弯曲，抬头鸣叫；不做成人类唱歌或张开人的嘴。",
+          "character_ids": [],
+          "scene_id": "scene-water",
+          "prop_ids": [],
+          "claim_ids": [
+            "claim-text",
+            "claim-staging"
+          ],
+          "reference_files": [],
+          "audio": [
+            {
+              "id": "audio-2",
+              "channel": "narration",
+              "speaker_id": "narrator",
+              "addressee_ids": [],
+              "text": "曲项向天歌。",
+              "performance": "清晰、舒缓",
+              "start": 1,
+              "end": 4,
+              "claim_ids": [
+                "claim-text"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "id": "action-2",
+              "description": "白鹅颈部弯曲，抬头鸣叫；不做成人类唱歌或张开人的嘴。",
+              "start": 1,
+              "end": 7,
+              "mode": "parallel",
+              "anchor": {
+                "audio_id": "audio-2",
+                "quote": "曲",
+                "edge": "start",
+                "occurrence": 1
+              }
+            }
+          ],
+          "overlays": [],
+          "transition": {
+            "from_shot_id": "shot-1",
+            "time_change": "同一时段",
+            "spatial_continuity": "同一水面，鹅的移动方向保持",
+            "character_state": "无人类角色",
+            "prop_state": "无道具"
+          },
+          "acceptance": {
+            "must_achieve": [
+              "可观察到相应身体特征和动作"
+            ],
+            "unacceptable": [
+              "把鹅画成鸭子或改变原诗文字"
+            ],
+            "flexible": [
+              "镜头运动速度可微调"
+            ]
+          },
+          "camera": {
+            "framing": "近景",
+            "angle": "水面平视",
+            "movement": "缓慢向右横移"
+          },
+          "atmosphere": "从容；留出观察动作的时间",
+          "sound_cues": []
+        },
+        {
+          "id": "shot-3",
+          "segment_id": "segment-1",
+          "duration_seconds": 8,
+          "timing_status": "estimated",
+          "visual": "鹅身浮在绿色水面上，白色羽毛与水面形成清楚色彩关系。",
+          "character_ids": [],
+          "scene_id": "scene-water",
+          "prop_ids": [],
+          "claim_ids": [
+            "claim-text",
+            "claim-staging"
+          ],
+          "reference_files": [],
+          "audio": [
+            {
+              "id": "audio-3",
+              "channel": "narration",
+              "speaker_id": "narrator",
+              "addressee_ids": [],
+              "text": "白毛浮绿水。",
+              "performance": "清晰、舒缓",
+              "start": 1,
+              "end": 4,
+              "claim_ids": [
+                "claim-text"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "id": "action-3",
+              "description": "鹅身浮在绿色水面上，白色羽毛与水面形成清楚色彩关系。",
+              "start": 1,
+              "end": 7,
+              "mode": "parallel",
+              "anchor": {
+                "audio_id": "audio-3",
+                "quote": "白",
+                "edge": "start",
+                "occurrence": 1
+              }
+            }
+          ],
+          "overlays": [],
+          "transition": {
+            "from_shot_id": "shot-2",
+            "time_change": "同一时段",
+            "spatial_continuity": "同一水面，鹅的移动方向保持",
+            "character_state": "无人类角色",
+            "prop_state": "无道具"
+          },
+          "acceptance": {
+            "must_achieve": [
+              "可观察到相应身体特征和动作"
+            ],
+            "unacceptable": [
+              "把鹅画成鸭子或改变原诗文字"
+            ],
+            "flexible": [
+              "镜头运动速度可微调"
+            ]
+          },
+          "camera": {
+            "framing": "近景",
+            "angle": "水面平视",
+            "movement": "缓慢向右横移"
+          },
+          "atmosphere": "从容；留出观察动作的时间",
+          "sound_cues": []
+        },
+        {
+          "id": "shot-4",
+          "segment_id": "segment-1",
+          "duration_seconds": 8,
+          "timing_status": "estimated",
+          "visual": "近景可见鹅的红色蹼掌在水下向后划动，水面泛起波纹。",
+          "character_ids": [],
+          "scene_id": "scene-water",
+          "prop_ids": [],
+          "claim_ids": [
+            "claim-text",
+            "claim-staging"
+          ],
+          "reference_files": [],
+          "audio": [
+            {
+              "id": "audio-4",
+              "channel": "narration",
+              "speaker_id": "narrator",
+              "addressee_ids": [],
+              "text": "红掌拨清波。",
+              "performance": "清晰、舒缓",
+              "start": 1,
+              "end": 4,
+              "claim_ids": [
+                "claim-text"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "id": "action-4",
+              "description": "近景可见鹅的红色蹼掌在水下向后划动，水面泛起波纹。",
+              "start": 1,
+              "end": 7,
+              "mode": "parallel",
+              "anchor": {
+                "audio_id": "audio-4",
+                "quote": "红",
+                "edge": "start",
+                "occurrence": 1
+              }
+            }
+          ],
+          "overlays": [],
+          "transition": {
+            "from_shot_id": "shot-3",
+            "time_change": "同一时段",
+            "spatial_continuity": "同一水面，鹅的移动方向保持",
+            "character_state": "无人类角色",
+            "prop_state": "无道具"
+          },
+          "acceptance": {
+            "must_achieve": [
+              "可观察到相应身体特征和动作"
+            ],
+            "unacceptable": [
+              "把鹅画成鸭子或改变原诗文字"
+            ],
+            "flexible": [
+              "镜头运动速度可微调"
+            ]
+          },
+          "camera": {
+            "framing": "近景",
+            "angle": "水面平视",
+            "movement": "缓慢向右横移"
+          },
+          "atmosphere": "从容；留出观察动作的时间",
+          "sound_cues": []
+        }
+      ],
+      "acceptance": {
+        "must_achieve": [
+          "可观察到相应身体特征和动作"
+        ],
+        "unacceptable": [
+          "把鹅画成鸭子或改变原诗文字"
+        ],
+        "flexible": [
+          "镜头运动速度可微调"
+        ]
+      },
+      "duration_spec": {
+        "raw_request": "32秒",
+        "min_seconds": 32,
+        "max_seconds": 32,
+        "planning_target_seconds": 32,
+        "mode": "exact",
+        "origin": "user"
+      },
+      "capacity_plan": {
+        "learning_load": "按原文顺序呈现关键观察对象，保留学生观察动作与声音的时间。",
+        "must_cover": [
+          {
+            "point": "按原文依次呈现鹅的叫声、曲颈、白毛与红掌",
+            "depth": "demonstrate",
+            "segment_id": "segment-1"
+          }
+        ],
+        "deferred_or_omitted": [
+          "不影响认知落点的背景补充"
+        ],
+        "pace_strategy": "正常口播；关键动作后留出观察时间；不以重复内容占用时长。",
+        "time_budget": [
+          {
+            "segment_id": "segment-1",
+            "seconds": 32.0,
+            "speech_seconds": 30.0,
+            "observation_seconds": 1,
+            "action_pause_seconds": 1,
+            "reason": "承载该片段的实际教学重点、动作和观察留白。"
+          }
+        ],
+        "fit_status": "fit"
+      }
+    }
+  ],
+  "audit": {
+    "method": "staged_self_review",
+    "rounds": 1,
+    "contract_checked": true,
+    "ai_content_reviewed": true,
+    "downstream_tested": false,
+    "render_reviewed": false,
+    "checks": [
+      {
+        "id": "fixture-gate",
+        "location": "$",
+        "result": "pass",
+        "evidence": "v1.2结构测试的模拟审核标志，不是实际AI内容评估"
+      },
+      {
+        "id": "video-1_capacity_pacing",
+        "location": "videos[0]",
+        "result": "pass",
+        "evidence": "合成测试：容量要点、片段预算与镜头总时长一致；非真实内容审核证明"
+      }
+    ],
+    "issues": []
+  },
+  "failures": [],
+  "files": [
+    {
+      "path": "evidence/text.txt",
+      "kind": "evidence",
+      "bytes": 150,
+      "sha256": "ca7ebff03c56f3aeb4570b4974eb6cc72807ce6ec1f01f3d7553d2e0aa500ce8"
+    },
+    {
+      "path": "脚本.md",
+      "kind": "script",
+      "bytes": 10200,
+      "sha256": "b1283a9f9e38fc880156978f9bf4625e8ba16d10f69d72c99b8628a76a9fe5ca"
+    },
+    {
+      "path": "镜头表.csv",
+      "kind": "shot_table",
+      "bytes": 9808,
+      "sha256": "54a3925e38b46a3d9f702a5669b67397f314dd7c335bd5d88f227d7c28c3a102"
+    },
+    {
+      "path": "audit.json",
+      "kind": "audit",
+      "bytes": 602,
+      "sha256": "c0bd200bfa607bc3036d79d1104a1305f3516328d2b200decfdde23f33eda606"
+    }
+  ],
+  "subject": "chinese"
+}

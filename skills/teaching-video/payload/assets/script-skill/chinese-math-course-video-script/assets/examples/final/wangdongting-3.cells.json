@@ -1,0 +1,1689 @@
+{
+  "source_id": "wangdongting-3",
+  "title": "《望洞庭》视频脚本（二稿）",
+  "sheet_name": "视频三：刘禹锡（下）：归来仍少年",
+  "revision": 1382,
+  "retrieved_on": "2026-11-03",
+  "status": "user_confirmed_final",
+  "status_basis": "用户于2026-11-03确认定稿",
+  "verification": "text_snapshot_not_fact_checked",
+  "ranges": [
+    "A1:AP161"
+  ],
+  "merged_cells": [
+    {
+      "range": "A1:A3"
+    },
+    {
+      "range": "A4:A16"
+    },
+    {
+      "range": "B1:B3"
+    },
+    {
+      "range": "B13:B16"
+    },
+    {
+      "range": "B9:B11"
+    },
+    {
+      "range": "B4:B8"
+    },
+    {
+      "range": "C1:C3"
+    },
+    {
+      "range": "C13:C16"
+    },
+    {
+      "range": "C9:C11"
+    },
+    {
+      "range": "C4:C8"
+    },
+    {
+      "range": "D1:D3"
+    },
+    {
+      "range": "D13:D16"
+    },
+    {
+      "range": "D9:D11"
+    },
+    {
+      "range": "D4:D8"
+    },
+    {
+      "range": "E1:E3"
+    },
+    {
+      "range": "E13:E14"
+    },
+    {
+      "range": "E11:E12"
+    },
+    {
+      "range": "F1:F3"
+    },
+    {
+      "range": "F13:F14"
+    },
+    {
+      "range": "F11:F12"
+    },
+    {
+      "range": "G2:G3"
+    },
+    {
+      "range": "G1:K1"
+    },
+    {
+      "range": "G13:G14"
+    },
+    {
+      "range": "G11:G12"
+    },
+    {
+      "range": "H2:H3"
+    },
+    {
+      "range": "I2:I3"
+    },
+    {
+      "range": "J2:J3"
+    },
+    {
+      "range": "K2:K3"
+    },
+    {
+      "range": "L1:S1"
+    },
+    {
+      "range": "L2:L3"
+    },
+    {
+      "range": "M2:M3"
+    },
+    {
+      "range": "N2:N3"
+    },
+    {
+      "range": "O2:O3"
+    },
+    {
+      "range": "P2:Q2"
+    },
+    {
+      "range": "R2:R3"
+    },
+    {
+      "range": "S2:S3"
+    },
+    {
+      "range": "T1:AD1"
+    },
+    {
+      "range": "T2:T3"
+    },
+    {
+      "range": "U2:U3"
+    },
+    {
+      "range": "V2:V3"
+    },
+    {
+      "range": "W2:W3"
+    },
+    {
+      "range": "X2:X3"
+    },
+    {
+      "range": "Y2:Z2"
+    },
+    {
+      "range": "AA2:AB2"
+    },
+    {
+      "range": "AC2:AD2"
+    },
+    {
+      "range": "AE1:AP1"
+    },
+    {
+      "range": "AE2:AF2"
+    },
+    {
+      "range": "AG2:AH2"
+    },
+    {
+      "range": "AI2:AJ2"
+    },
+    {
+      "range": "AK2:AL2"
+    },
+    {
+      "range": "AM2:AN2"
+    },
+    {
+      "range": "AO2:AP2"
+    }
+  ],
+  "hidden_rows": [],
+  "hidden_columns": [],
+  "scope": "全部非空单元格显示值；保留原字与空白，不填充合并格。排除图片、附件、样式、评论及访问标识。",
+  "nonempty_cell_count": 252,
+  "cells": [
+    {
+      "cell": "A1",
+      "row": 1,
+      "column": "A",
+      "value": "视频名称"
+    },
+    {
+      "cell": "B1",
+      "row": 1,
+      "column": "B",
+      "value": "视频片段序号"
+    },
+    {
+      "cell": "C1",
+      "row": 1,
+      "column": "C",
+      "value": "该片段内容描述"
+    },
+    {
+      "cell": "D1",
+      "row": 1,
+      "column": "D",
+      "value": "该片段教学重点\n（作为教学设计者，要求视频的画面和台词中一定要呈现出来的内容。后续制作的时候会第一优先级遵循）"
+    },
+    {
+      "cell": "E1",
+      "row": 1,
+      "column": "E",
+      "value": "分镜序号"
+    },
+    {
+      "cell": "F1",
+      "row": 1,
+      "column": "F",
+      "value": "分镜图\n（脚本作者、文博专家都不用管，视频编导会根据后面的内容来出图供审核）"
+    },
+    {
+      "cell": "G1",
+      "row": 1,
+      "column": "G",
+      "value": "分镜音画对应\n（注意不要太长的台词内容对应太短促的画面，否则视频没法做。\n一般台词五个字对应视频时长一秒钟，宁可画面丰富些，也别台词太多。）"
+    },
+    {
+      "cell": "L1",
+      "row": 1,
+      "column": "L",
+      "value": "人物需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）\n（若有多人，每个人的信息在表格内单起一行。）"
+    },
+    {
+      "cell": "T1",
+      "row": 1,
+      "column": "T",
+      "value": "场景需求\n（如果跟上个分镜相同，可以直接写“同上”）"
+    },
+    {
+      "cell": "AE1",
+      "row": 1,
+      "column": "AE",
+      "value": "道具需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）"
+    },
+    {
+      "cell": "G2",
+      "row": 2,
+      "column": "G",
+      "value": "分镜画面内容"
+    },
+    {
+      "cell": "H2",
+      "row": 2,
+      "column": "H",
+      "value": "分镜匹配旁白"
+    },
+    {
+      "cell": "I2",
+      "row": 2,
+      "column": "I",
+      "value": "分镜匹配独白"
+    },
+    {
+      "cell": "J2",
+      "row": 2,
+      "column": "J",
+      "value": "分镜匹配对话"
+    },
+    {
+      "cell": "K2",
+      "row": 2,
+      "column": "K",
+      "value": "分镜匹配贴片文案\n（人物字号、地名、诗句上屏等）"
+    },
+    {
+      "cell": "L2",
+      "row": 2,
+      "column": "L",
+      "value": "姓名、字号"
+    },
+    {
+      "cell": "M2",
+      "row": 2,
+      "column": "M",
+      "value": "所处朝代"
+    },
+    {
+      "cell": "N2",
+      "row": 2,
+      "column": "N",
+      "value": "身份"
+    },
+    {
+      "cell": "O2",
+      "row": 2,
+      "column": "O",
+      "value": "年龄"
+    },
+    {
+      "cell": "P2",
+      "row": 2,
+      "column": "P",
+      "value": "衣着\n（服饰制式、色彩、配饰细节）"
+    },
+    {
+      "cell": "R2",
+      "row": 2,
+      "column": "R",
+      "value": "神态"
+    },
+    {
+      "cell": "S2",
+      "row": 2,
+      "column": "S",
+      "value": "体态"
+    },
+    {
+      "cell": "T2",
+      "row": 2,
+      "column": "T",
+      "value": "景别"
+    },
+    {
+      "cell": "U2",
+      "row": 2,
+      "column": "U",
+      "value": "光线"
+    },
+    {
+      "cell": "V2",
+      "row": 2,
+      "column": "V",
+      "value": "室内室外"
+    },
+    {
+      "cell": "W2",
+      "row": 2,
+      "column": "W",
+      "value": "季节"
+    },
+    {
+      "cell": "X2",
+      "row": 2,
+      "column": "X",
+      "value": "氛围"
+    },
+    {
+      "cell": "Y2",
+      "row": 2,
+      "column": "Y",
+      "value": "建筑\n（若有，室内描述内景需求，室外描述外景需求，最好标明制式）"
+    },
+    {
+      "cell": "AA2",
+      "row": 2,
+      "column": "AA",
+      "value": "山水\n（若有，最好标明参考地）"
+    },
+    {
+      "cell": "AC2",
+      "row": 2,
+      "column": "AC",
+      "value": "动植物\n（若有，最好声明物种）"
+    },
+    {
+      "cell": "AE2",
+      "row": 2,
+      "column": "AE",
+      "value": "交通工具"
+    },
+    {
+      "cell": "AG2",
+      "row": 2,
+      "column": "AG",
+      "value": "生活用品"
+    },
+    {
+      "cell": "AI2",
+      "row": 2,
+      "column": "AI",
+      "value": "文具"
+    },
+    {
+      "cell": "AK2",
+      "row": 2,
+      "column": "AK",
+      "value": "工农商生产工具"
+    },
+    {
+      "cell": "AM2",
+      "row": 2,
+      "column": "AM",
+      "value": "文玩摆件"
+    },
+    {
+      "cell": "AO2",
+      "row": 2,
+      "column": "AO",
+      "value": "其他"
+    },
+    {
+      "cell": "P3",
+      "row": 3,
+      "column": "P",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Q3",
+      "row": 3,
+      "column": "Q",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "Y3",
+      "row": 3,
+      "column": "Y",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Z3",
+      "row": 3,
+      "column": "Z",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AA3",
+      "row": 3,
+      "column": "AA",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AB3",
+      "row": 3,
+      "column": "AB",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AC3",
+      "row": 3,
+      "column": "AC",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AD3",
+      "row": 3,
+      "column": "AD",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AE3",
+      "row": 3,
+      "column": "AE",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AF3",
+      "row": 3,
+      "column": "AF",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AG3",
+      "row": 3,
+      "column": "AG",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AH3",
+      "row": 3,
+      "column": "AH",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AI3",
+      "row": 3,
+      "column": "AI",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AJ3",
+      "row": 3,
+      "column": "AJ",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AK3",
+      "row": 3,
+      "column": "AK",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AL3",
+      "row": 3,
+      "column": "AL",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AM3",
+      "row": 3,
+      "column": "AM",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AN3",
+      "row": 3,
+      "column": "AN",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AO3",
+      "row": 3,
+      "column": "AO",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AP3",
+      "row": 3,
+      "column": "AP",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "A4",
+      "row": 4,
+      "column": "A",
+      "value": "刘禹锡（下）：归来仍少年"
+    },
+    {
+      "cell": "B4",
+      "row": 4,
+      "column": "B",
+      "value": "一"
+    },
+    {
+      "cell": "C4",
+      "row": 4,
+      "column": "C",
+      "value": "扬州处逢白居易"
+    },
+    {
+      "cell": "D4",
+      "row": 4,
+      "column": "D",
+      "value": "1.五十四岁刘禹锡牵马入城，鬓角已染霜色 有沧桑，但精神矍铄\n2.拍案叫绝、满眼赞叹，发自内心的折服，\"诗豪\" 二字从他口中说出要有分量感"
+    },
+    {
+      "cell": "E4",
+      "row": 4,
+      "column": "E",
+      "value": "一、1"
+    },
+    {
+      "cell": "G4",
+      "row": 4,
+      "column": "G",
+      "value": "扬州城门远景：刘禹锡牵着马缓步入城（背影）"
+    },
+    {
+      "cell": "H4",
+      "row": 4,
+      "column": "H",
+      "value": "宝历二年，五十四岁的刘禹锡结束贬谪生涯，奉诏北归"
+    },
+    {
+      "cell": "L4",
+      "row": 4,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M4",
+      "row": 4,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N4",
+      "row": 4,
+      "column": "N",
+      "value": "主客郎中"
+    },
+    {
+      "cell": "O4",
+      "row": 4,
+      "column": "O",
+      "value": "54"
+    },
+    {
+      "cell": "P4",
+      "row": 4,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R4",
+      "row": 4,
+      "column": "R",
+      "value": "从容淡然"
+    },
+    {
+      "cell": "S4",
+      "row": 4,
+      "column": "S",
+      "value": "缓步行走"
+    },
+    {
+      "cell": "T4",
+      "row": 4,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U4",
+      "row": 4,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V4",
+      "row": 4,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W4",
+      "row": 4,
+      "column": "W",
+      "value": "初冬"
+    },
+    {
+      "cell": "X4",
+      "row": 4,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "AC4",
+      "row": 4,
+      "column": "AC",
+      "value": "马"
+    },
+    {
+      "cell": "E5",
+      "row": 5,
+      "column": "E",
+      "value": "一、2"
+    },
+    {
+      "cell": "G5",
+      "row": 5,
+      "column": "G",
+      "value": "人物近景特写：鬓角已白，眼角皱纹加深，风拂动素色衣袍，他脊背依旧挺直"
+    },
+    {
+      "cell": "H5",
+      "row": 5,
+      "column": "H",
+      "value": "从永贞元年被贬到此时北归，已有整整二十三个年头"
+    },
+    {
+      "cell": "L5",
+      "row": 5,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M5",
+      "row": 5,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N5",
+      "row": 5,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O5",
+      "row": 5,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P5",
+      "row": 5,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R5",
+      "row": 5,
+      "column": "R",
+      "value": "同上"
+    },
+    {
+      "cell": "S5",
+      "row": 5,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T5",
+      "row": 5,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U5",
+      "row": 5,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V5",
+      "row": 5,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W5",
+      "row": 5,
+      "column": "W",
+      "value": "初冬"
+    },
+    {
+      "cell": "X5",
+      "row": 5,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "E6",
+      "row": 6,
+      "column": "E",
+      "value": "一、3"
+    },
+    {
+      "cell": "G6",
+      "row": 6,
+      "column": "G",
+      "value": "中景：宴席之上，二人对坐饮酒，相谈甚欢"
+    },
+    {
+      "cell": "H6",
+      "row": 6,
+      "column": "H",
+      "value": "北归途中，他在扬州与白居易初逢"
+    },
+    {
+      "cell": "K6",
+      "row": 6,
+      "column": "K",
+      "value": "人物介绍：白居易，字乐天"
+    },
+    {
+      "cell": "L6",
+      "row": 6,
+      "column": "L",
+      "value": "白居易，字乐天\n刘禹锡，字梦得"
+    },
+    {
+      "cell": "M6",
+      "row": 6,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N6",
+      "row": 6,
+      "column": "N",
+      "value": "白，刺史；刘，主客郎中"
+    },
+    {
+      "cell": "O6",
+      "row": 6,
+      "column": "O",
+      "value": "白，55"
+    },
+    {
+      "cell": "P6",
+      "row": 6,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R6",
+      "row": 6,
+      "column": "R",
+      "value": "眉眼含笑"
+    },
+    {
+      "cell": "S6",
+      "row": 6,
+      "column": "S",
+      "value": "端正坐席，身姿微躬，执杯对饮"
+    },
+    {
+      "cell": "T6",
+      "row": 6,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U6",
+      "row": 6,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V6",
+      "row": 6,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W6",
+      "row": 6,
+      "column": "W",
+      "value": "初冬"
+    },
+    {
+      "cell": "X6",
+      "row": 6,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "AG6",
+      "row": 6,
+      "column": "AG",
+      "value": "酒杯"
+    },
+    {
+      "cell": "AO6",
+      "row": 6,
+      "column": "AO",
+      "value": "佳肴美酒"
+    },
+    {
+      "cell": "E7",
+      "row": 7,
+      "column": "E",
+      "value": "一、4"
+    },
+    {
+      "cell": "G7",
+      "row": 7,
+      "column": "G",
+      "value": "宴席近景：刘禹锡举杯浅酌，神色淡然通透，面对白居易的感慨，从容开口，轻声吟诵千古诗句"
+    },
+    {
+      "cell": "J7",
+      "row": 7,
+      "column": "J",
+      "value": "白居易：梦得兄半生浮沉，实在太过坎坷辛苦\n刘禹锡：沉舟侧畔千帆过，病树前头万木春。世事新生不息，何须困于旧日失意？"
+    },
+    {
+      "cell": "K7",
+      "row": 7,
+      "column": "K",
+      "value": "沉舟侧畔千帆过，病树前头万木春"
+    },
+    {
+      "cell": "L7",
+      "row": 7,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M7",
+      "row": 7,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N7",
+      "row": 7,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O7",
+      "row": 7,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P7",
+      "row": 7,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R7",
+      "row": 7,
+      "column": "R",
+      "value": "白：惋惜动容；刘：从容浅笑"
+    },
+    {
+      "cell": "S7",
+      "row": 7,
+      "column": "S",
+      "value": "举杯、浅酌"
+    },
+    {
+      "cell": "T7",
+      "row": 7,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U7",
+      "row": 7,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V7",
+      "row": 7,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W7",
+      "row": 7,
+      "column": "W",
+      "value": "初冬"
+    },
+    {
+      "cell": "X7",
+      "row": 7,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "E8",
+      "row": 8,
+      "column": "E",
+      "value": "一、5"
+    },
+    {
+      "cell": "G8",
+      "row": 8,
+      "column": "G",
+      "value": "中景：白居易拍案叫绝，满眼赞叹"
+    },
+    {
+      "cell": "J8",
+      "row": 8,
+      "column": "J",
+      "value": "白居易：好一句千帆过、万木春！梦得兄当真是千古诗豪！"
+    },
+    {
+      "cell": "L8",
+      "row": 8,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M8",
+      "row": 8,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N8",
+      "row": 8,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O8",
+      "row": 8,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P8",
+      "row": 8,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R8",
+      "row": 8,
+      "column": "R",
+      "value": "豁然开朗"
+    },
+    {
+      "cell": "S8",
+      "row": 8,
+      "column": "S",
+      "value": "抚掌赞叹"
+    },
+    {
+      "cell": "T8",
+      "row": 8,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U8",
+      "row": 8,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V8",
+      "row": 8,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W8",
+      "row": 8,
+      "column": "W",
+      "value": "初冬"
+    },
+    {
+      "cell": "X8",
+      "row": 8,
+      "column": "X",
+      "value": "温馨"
+    },
+    {
+      "cell": "B9",
+      "row": 9,
+      "column": "B",
+      "value": "二"
+    },
+    {
+      "cell": "C9",
+      "row": 9,
+      "column": "C",
+      "value": "再游玄都观"
+    },
+    {
+      "cell": "D9",
+      "row": 9,
+      "column": "D",
+      "value": "庭院萧条，长满青苔与野菜 ，与上篇 \"千树桃花灼灼盛放\" 形成强烈对比，物是人非的感觉要出来"
+    },
+    {
+      "cell": "E9",
+      "row": 9,
+      "column": "E",
+      "value": "二、1"
+    },
+    {
+      "cell": "G9",
+      "row": 9,
+      "column": "G",
+      "value": "长安玄都观外景：暮春时节，玄都观山门清冷寂寥，往日游人络绎不绝的场景不复存在，观外阶台荒芜、青苔遍布，野草丛生"
+    },
+    {
+      "cell": "H9",
+      "row": 9,
+      "column": "H",
+      "value": "重回长安后，刘禹锡再游玄都观"
+    },
+    {
+      "cell": "L9",
+      "row": 9,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M9",
+      "row": 9,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N9",
+      "row": 9,
+      "column": "N",
+      "value": "主客郎中"
+    },
+    {
+      "cell": "O9",
+      "row": 9,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P9",
+      "row": 9,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "S9",
+      "row": 9,
+      "column": "S",
+      "value": "端立挺拔"
+    },
+    {
+      "cell": "T9",
+      "row": 9,
+      "column": "T",
+      "value": "无特殊需求"
+    },
+    {
+      "cell": "U9",
+      "row": 9,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V9",
+      "row": 9,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W9",
+      "row": 9,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "X9",
+      "row": 9,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "Y9",
+      "row": 9,
+      "column": "Y",
+      "value": "暮春时节，玄都观山门"
+    },
+    {
+      "cell": "AC9",
+      "row": 9,
+      "column": "AC",
+      "value": "青苔、荒草"
+    },
+    {
+      "cell": "E10",
+      "row": 10,
+      "column": "E",
+      "value": "二、2"
+    },
+    {
+      "cell": "G10",
+      "row": 10,
+      "column": "G",
+      "value": "中景：刘禹锡缓步踏入玄都观庭院，满目荒芜零落，院内无一桃树，只有大半长满青苔和野菜花，三三两两的游人"
+    },
+    {
+      "cell": "H10",
+      "row": 10,
+      "column": "H",
+      "value": "当年盛放的千树桃花早已不复存在，当年炙手可热的权贵也烟消云散"
+    },
+    {
+      "cell": "L10",
+      "row": 10,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M10",
+      "row": 10,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N10",
+      "row": 10,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O10",
+      "row": 10,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P10",
+      "row": 10,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R10",
+      "row": 10,
+      "column": "R",
+      "value": "略有怅然"
+    },
+    {
+      "cell": "S10",
+      "row": 10,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T10",
+      "row": 10,
+      "column": "T",
+      "value": "无特殊需求"
+    },
+    {
+      "cell": "U10",
+      "row": 10,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V10",
+      "row": 10,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W10",
+      "row": 10,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "X10",
+      "row": 10,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "Y10",
+      "row": 10,
+      "column": "Y",
+      "value": "玄都观庭院"
+    },
+    {
+      "cell": "AC10",
+      "row": 10,
+      "column": "AC",
+      "value": "青苔、野菜花"
+    },
+    {
+      "cell": "E11",
+      "row": 11,
+      "column": "E",
+      "value": "二、3"
+    },
+    {
+      "cell": "G11",
+      "row": 11,
+      "column": "G",
+      "value": "白首刘禹锡立于荒芜庭院中央，带着一抹淡然的笑意，开口道：……\n镜头短暂定格两秒，随后缓缓向上拉高、全景俯瞰，将孤身一人的他、满目荒疏的桃林、清冷寂寥的玄都观庭院尽数纳入画面，天地空阔，斯人独立"
+    },
+    {
+      "cell": "J11",
+      "row": 11,
+      "column": "J",
+      "value": "刘禹锡有感而发：“种桃道士归何处？前度刘郎今又来。”"
+    },
+    {
+      "cell": "K11",
+      "row": 11,
+      "column": "K",
+      "value": "种桃道士归何处？前度刘郎今又来。"
+    },
+    {
+      "cell": "L11",
+      "row": 11,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M11",
+      "row": 11,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N11",
+      "row": 11,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O11",
+      "row": 11,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P11",
+      "row": 11,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R11",
+      "row": 11,
+      "column": "R",
+      "value": "同上"
+    },
+    {
+      "cell": "S11",
+      "row": 11,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T11",
+      "row": 11,
+      "column": "T",
+      "value": "无特殊需求"
+    },
+    {
+      "cell": "U11",
+      "row": 11,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V11",
+      "row": 11,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W11",
+      "row": 11,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "X11",
+      "row": 11,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "H12",
+      "row": 12,
+      "column": "H",
+      "value": "二十多年风雨过去，刘禹锡一身傲骨，分毫未改"
+    },
+    {
+      "cell": "L12",
+      "row": 12,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M12",
+      "row": 12,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N12",
+      "row": 12,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O12",
+      "row": 12,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P12",
+      "row": 12,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "S12",
+      "row": 12,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T12",
+      "row": 12,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U12",
+      "row": 12,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V12",
+      "row": 12,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W12",
+      "row": 12,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "X12",
+      "row": 12,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "B13",
+      "row": 13,
+      "column": "B",
+      "value": "三"
+    },
+    {
+      "cell": "C13",
+      "row": 13,
+      "column": "C",
+      "value": "落幕：一生风骨，永留诗坛"
+    },
+    {
+      "cell": "D13",
+      "row": 13,
+      "column": "D",
+      "value": "凸显意境的悠远，生命的落幕与天地的辽阔融为一体"
+    },
+    {
+      "cell": "E13",
+      "row": 13,
+      "column": "E",
+      "value": "三、1"
+    },
+    {
+      "cell": "G13",
+      "row": 13,
+      "column": "G",
+      "value": "中景：洛阳宅邸内室。七十一岁的刘禹锡身着素色宽袍，鬓发全白，面容清瘦病弱，仍端正坐于书案前。他右手执笔，正伏案书写。然后缓缓抬头望向窗外，念道：……\n窗外洛阳秋意萧瑟，黄叶缓缓飘落。"
+    },
+    {
+      "cell": "H13",
+      "row": 13,
+      "column": "H",
+      "value": "会昌二年，刘禹锡病逝，享年七十一岁。临终前，他仍在伏案撰写《子刘子自传》，用一句话总结了自己颠沛却坦荡的一生"
+    },
+    {
+      "cell": "L13",
+      "row": 13,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M13",
+      "row": 13,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N13",
+      "row": 13,
+      "column": "N",
+      "value": "检校礼部尚书"
+    },
+    {
+      "cell": "O13",
+      "row": 13,
+      "column": "O",
+      "value": "71"
+    },
+    {
+      "cell": "P13",
+      "row": 13,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R13",
+      "row": 13,
+      "column": "R",
+      "value": "认真"
+    },
+    {
+      "cell": "S13",
+      "row": 13,
+      "column": "S",
+      "value": "端坐"
+    },
+    {
+      "cell": "T13",
+      "row": 13,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U13",
+      "row": 13,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V13",
+      "row": 13,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W13",
+      "row": 13,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "X13",
+      "row": 13,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "Y13",
+      "row": 13,
+      "column": "Y",
+      "value": "洛阳普通的宅邸内室"
+    },
+    {
+      "cell": "AI13",
+      "row": 13,
+      "column": "AI",
+      "value": "毛笔\n纸"
+    },
+    {
+      "cell": "J14",
+      "row": 14,
+      "column": "J",
+      "value": "刘禹锡：“天与所长，不使施兮。人或加讪，心无疵兮。“（字幕解释：上天赋予我出众的才华，却不让我有机会施展；即便有人对我诽谤、非议，我的内心也毫无愧疚、坦荡光明。）"
+    },
+    {
+      "cell": "E15",
+      "row": 15,
+      "column": "E",
+      "value": "三、2"
+    },
+    {
+      "cell": "G15",
+      "row": 15,
+      "column": "G",
+      "value": "镜头从书案前缓缓拉远，穿过窗棂，望向洛阳秋日的天空。"
+    },
+    {
+      "cell": "H15",
+      "row": 15,
+      "column": "H",
+      "value": "他用一生的刚直与豁达，在中唐的风雨里立起了一座精神丰碑"
+    },
+    {
+      "cell": "L15",
+      "row": 15,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M15",
+      "row": 15,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N15",
+      "row": 15,
+      "column": "N",
+      "value": "检校礼部尚书"
+    },
+    {
+      "cell": "O15",
+      "row": 15,
+      "column": "O",
+      "value": "71"
+    },
+    {
+      "cell": "P15",
+      "row": 15,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "T15",
+      "row": 15,
+      "column": "T",
+      "value": "无特殊需求"
+    },
+    {
+      "cell": "U15",
+      "row": 15,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V15",
+      "row": 15,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W15",
+      "row": 15,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "X15",
+      "row": 15,
+      "column": "X",
+      "value": "悲伤"
+    },
+    {
+      "cell": "Y15",
+      "row": 15,
+      "column": "Y",
+      "value": "宅邸窗户形制参考"
+    },
+    {
+      "cell": "E16",
+      "row": 16,
+      "column": "E",
+      "value": "三、3"
+    },
+    {
+      "cell": "G16",
+      "row": 16,
+      "column": "G",
+      "value": "水墨长卷自下而上缓缓展开，\"诗豪\" 二字苍劲浮现。下方是刘禹锡的剪影叠化 —— 从青年策马赴长安，到中年贬途行舟，再到白首独立山岗仰望晴空一鹤，数个身影层层交叠，最终定格于他独立洛水之畔、衣袂临风的姿态，背影挺拔如初。"
+    },
+    {
+      "cell": "H16",
+      "row": 16,
+      "column": "H",
+      "value": "诗豪 二字，既是对他诗风的赞叹，更是对他一生风骨的最高褒奖"
+    },
+    {
+      "cell": "L16",
+      "row": 16,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M16",
+      "row": 16,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N16",
+      "row": 16,
+      "column": "N",
+      "value": "检校礼部尚书"
+    },
+    {
+      "cell": "O16",
+      "row": 16,
+      "column": "O",
+      "value": "71"
+    },
+    {
+      "cell": "P16",
+      "row": 16,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "T16",
+      "row": 16,
+      "column": "T",
+      "value": "无特殊需求"
+    },
+    {
+      "cell": "U16",
+      "row": 16,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V16",
+      "row": 16,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W16",
+      "row": 16,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "X16",
+      "row": 16,
+      "column": "X",
+      "value": "悲伤"
+    }
+  ]
+}

@@ -1,0 +1,2727 @@
+{
+  "source_id": "jiangxue",
+  "title": "《江雪》写作背景脚本",
+  "sheet_name": "【视频1】江雪写作背景",
+  "revision": 86,
+  "retrieved_on": "2026-11-03",
+  "status": "user_confirmed_final",
+  "status_basis": "用户于2026-11-03确认定稿",
+  "verification": "text_snapshot_not_fact_checked",
+  "ranges": [
+    "A1:AP200"
+  ],
+  "merged_cells": [
+    {
+      "range": "A1:A3"
+    },
+    {
+      "range": "A4:A24"
+    },
+    {
+      "range": "B1:B3"
+    },
+    {
+      "range": "B4:B11"
+    },
+    {
+      "range": "B12:B17"
+    },
+    {
+      "range": "B18:B24"
+    },
+    {
+      "range": "C1:C3"
+    },
+    {
+      "range": "C4:C11"
+    },
+    {
+      "range": "C12:C17"
+    },
+    {
+      "range": "C18:C24"
+    },
+    {
+      "range": "D1:D3"
+    },
+    {
+      "range": "D4:D11"
+    },
+    {
+      "range": "D12:D17"
+    },
+    {
+      "range": "D18:D24"
+    },
+    {
+      "range": "E1:E3"
+    },
+    {
+      "range": "F1:F3"
+    },
+    {
+      "range": "G1:K1"
+    },
+    {
+      "range": "G2:G3"
+    },
+    {
+      "range": "H2:H3"
+    },
+    {
+      "range": "I2:I3"
+    },
+    {
+      "range": "J2:J3"
+    },
+    {
+      "range": "K2:K3"
+    },
+    {
+      "range": "L1:S1"
+    },
+    {
+      "range": "L2:L3"
+    },
+    {
+      "range": "M2:M3"
+    },
+    {
+      "range": "N2:N3"
+    },
+    {
+      "range": "O2:O3"
+    },
+    {
+      "range": "P2:Q2"
+    },
+    {
+      "range": "R2:R3"
+    },
+    {
+      "range": "S2:S3"
+    },
+    {
+      "range": "T1:AD1"
+    },
+    {
+      "range": "T2:T3"
+    },
+    {
+      "range": "U2:U3"
+    },
+    {
+      "range": "V2:V3"
+    },
+    {
+      "range": "W2:W3"
+    },
+    {
+      "range": "X2:X3"
+    },
+    {
+      "range": "Y2:Z2"
+    },
+    {
+      "range": "AA2:AB2"
+    },
+    {
+      "range": "AC2:AD2"
+    },
+    {
+      "range": "AE1:AP1"
+    },
+    {
+      "range": "AE2:AF2"
+    },
+    {
+      "range": "AG2:AH2"
+    },
+    {
+      "range": "AI2:AJ2"
+    },
+    {
+      "range": "AK2:AL2"
+    },
+    {
+      "range": "AM2:AN2"
+    },
+    {
+      "range": "AO2:AP2"
+    }
+  ],
+  "hidden_rows": [],
+  "hidden_columns": [],
+  "scope": "全部非空单元格显示值；保留原字与空白，不填充合并格。排除图片、附件、样式、评论及访问标识。",
+  "nonempty_cell_count": 428,
+  "cells": [
+    {
+      "cell": "A1",
+      "row": 1,
+      "column": "A",
+      "value": "视频名称"
+    },
+    {
+      "cell": "B1",
+      "row": 1,
+      "column": "B",
+      "value": "视频片段序号"
+    },
+    {
+      "cell": "C1",
+      "row": 1,
+      "column": "C",
+      "value": "该片段内容描述"
+    },
+    {
+      "cell": "D1",
+      "row": 1,
+      "column": "D",
+      "value": "该片段教学重点\n（作为教学设计者，要求视频的画面和台词中一定要呈现出来的内容。后续制作的时候会第一优先级遵循）"
+    },
+    {
+      "cell": "E1",
+      "row": 1,
+      "column": "E",
+      "value": "分镜序号"
+    },
+    {
+      "cell": "F1",
+      "row": 1,
+      "column": "F",
+      "value": "分镜图\n（脚本作者、文博专家都不用管，视频编导会根据后面的内容来出图供审核）"
+    },
+    {
+      "cell": "G1",
+      "row": 1,
+      "column": "G",
+      "value": "分镜音画对应\n（注意不要太长的台词内容对应太短促的画面，否则视频没法做。\n一般台词五个字对应视频时长一秒钟，宁可画面丰富些，也别台词太多。）"
+    },
+    {
+      "cell": "L1",
+      "row": 1,
+      "column": "L",
+      "value": "人物需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）\n（若有多人，每个人的信息在表格内单起一行。）"
+    },
+    {
+      "cell": "T1",
+      "row": 1,
+      "column": "T",
+      "value": "场景需求\n（如果跟上个分镜相同，可以直接写“同上”）"
+    },
+    {
+      "cell": "AE1",
+      "row": 1,
+      "column": "AE",
+      "value": "道具需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）"
+    },
+    {
+      "cell": "G2",
+      "row": 2,
+      "column": "G",
+      "value": "分镜画面内容"
+    },
+    {
+      "cell": "H2",
+      "row": 2,
+      "column": "H",
+      "value": "分镜匹配旁白"
+    },
+    {
+      "cell": "I2",
+      "row": 2,
+      "column": "I",
+      "value": "分镜匹配独白"
+    },
+    {
+      "cell": "J2",
+      "row": 2,
+      "column": "J",
+      "value": "分镜匹配对话"
+    },
+    {
+      "cell": "K2",
+      "row": 2,
+      "column": "K",
+      "value": "分镜匹配贴片文案\n（人物字号、地名、诗句上屏等）"
+    },
+    {
+      "cell": "L2",
+      "row": 2,
+      "column": "L",
+      "value": "姓名、字号\n（第一次出现时黄底）"
+    },
+    {
+      "cell": "M2",
+      "row": 2,
+      "column": "M",
+      "value": "所处朝代"
+    },
+    {
+      "cell": "N2",
+      "row": 2,
+      "column": "N",
+      "value": "身份"
+    },
+    {
+      "cell": "O2",
+      "row": 2,
+      "column": "O",
+      "value": "年龄"
+    },
+    {
+      "cell": "P2",
+      "row": 2,
+      "column": "P",
+      "value": "衣着\n（服饰制式、色彩、配饰细节）"
+    },
+    {
+      "cell": "R2",
+      "row": 2,
+      "column": "R",
+      "value": "神态"
+    },
+    {
+      "cell": "S2",
+      "row": 2,
+      "column": "S",
+      "value": "体态"
+    },
+    {
+      "cell": "T2",
+      "row": 2,
+      "column": "T",
+      "value": "景别"
+    },
+    {
+      "cell": "U2",
+      "row": 2,
+      "column": "U",
+      "value": "光线"
+    },
+    {
+      "cell": "V2",
+      "row": 2,
+      "column": "V",
+      "value": "室内室外"
+    },
+    {
+      "cell": "W2",
+      "row": 2,
+      "column": "W",
+      "value": "季节"
+    },
+    {
+      "cell": "X2",
+      "row": 2,
+      "column": "X",
+      "value": "氛围"
+    },
+    {
+      "cell": "Y2",
+      "row": 2,
+      "column": "Y",
+      "value": "建筑\n（若有，室内描述内景需求，室外描述外景需求，最好标明制式）"
+    },
+    {
+      "cell": "AA2",
+      "row": 2,
+      "column": "AA",
+      "value": "山水\n（若有，最好标明参考地）"
+    },
+    {
+      "cell": "AC2",
+      "row": 2,
+      "column": "AC",
+      "value": "动植物\n（若有，最好声明物种）"
+    },
+    {
+      "cell": "AE2",
+      "row": 2,
+      "column": "AE",
+      "value": "交通工具"
+    },
+    {
+      "cell": "AG2",
+      "row": 2,
+      "column": "AG",
+      "value": "生活用品"
+    },
+    {
+      "cell": "AI2",
+      "row": 2,
+      "column": "AI",
+      "value": "文具"
+    },
+    {
+      "cell": "AK2",
+      "row": 2,
+      "column": "AK",
+      "value": "工农商生产工具"
+    },
+    {
+      "cell": "AM2",
+      "row": 2,
+      "column": "AM",
+      "value": "文玩摆件"
+    },
+    {
+      "cell": "AO2",
+      "row": 2,
+      "column": "AO",
+      "value": "其他"
+    },
+    {
+      "cell": "P3",
+      "row": 3,
+      "column": "P",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Q3",
+      "row": 3,
+      "column": "Q",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "Y3",
+      "row": 3,
+      "column": "Y",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Z3",
+      "row": 3,
+      "column": "Z",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AA3",
+      "row": 3,
+      "column": "AA",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AB3",
+      "row": 3,
+      "column": "AB",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AC3",
+      "row": 3,
+      "column": "AC",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AD3",
+      "row": 3,
+      "column": "AD",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AE3",
+      "row": 3,
+      "column": "AE",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AF3",
+      "row": 3,
+      "column": "AF",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AG3",
+      "row": 3,
+      "column": "AG",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AH3",
+      "row": 3,
+      "column": "AH",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AI3",
+      "row": 3,
+      "column": "AI",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AJ3",
+      "row": 3,
+      "column": "AJ",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AK3",
+      "row": 3,
+      "column": "AK",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AL3",
+      "row": 3,
+      "column": "AL",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AM3",
+      "row": 3,
+      "column": "AM",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AN3",
+      "row": 3,
+      "column": "AN",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AO3",
+      "row": 3,
+      "column": "AO",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AP3",
+      "row": 3,
+      "column": "AP",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "A4",
+      "row": 4,
+      "column": "A",
+      "value": "《江雪》写作背景"
+    },
+    {
+      "cell": "B4",
+      "row": 4,
+      "column": "B",
+      "value": "一"
+    },
+    {
+      "cell": "C4",
+      "row": 4,
+      "column": "C",
+      "value": "八司马事件：革新百日的荣光与坠落"
+    },
+    {
+      "cell": "D4",
+      "row": 4,
+      "column": "D",
+      "value": "1.时代背景：永贞革新（805年）的背景、内容与结局\n2.创作人身份与处境：礼部员外郎→永州司马\n3.用对话演绎呈现\"八司马事件\"的经过\n（约40s）"
+    },
+    {
+      "cell": "E4",
+      "row": 4,
+      "column": "E",
+      "value": "一-1"
+    },
+    {
+      "cell": "G4",
+      "row": 4,
+      "column": "G",
+      "value": "【全景】长安皇城，尚书省礼部官署外景缓缓推入，转入官署厅堂内景，烛火摇曳。柳宗元、刘禹锡、王叔文围在案前，翻看成堆奏章，神情振奋。"
+    },
+    {
+      "cell": "H4",
+      "row": 4,
+      "column": "H",
+      "value": "公元805年，风雨飘摇的大唐王朝，一场革新运动在朝堂展开。柳宗元，32岁，礼部员外郎，站在这场风暴的中心。"
+    },
+    {
+      "cell": "K4",
+      "row": 4,
+      "column": "K",
+      "value": "公元805年（永贞元年）\n唐顺宗即位，永贞革新拉开序幕\n柳宗元·礼部员外郎·32岁"
+    },
+    {
+      "cell": "L4",
+      "row": 4,
+      "column": "L",
+      "value": "柳宗元\n刘禹锡\n王叔文"
+    },
+    {
+      "cell": "M4",
+      "row": 4,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N4",
+      "row": 4,
+      "column": "N",
+      "value": "礼部员外郎\n屯田员外郎\n翰林学士"
+    },
+    {
+      "cell": "O4",
+      "row": 4,
+      "column": "O",
+      "value": "32\n约34\n约50"
+    },
+    {
+      "cell": "P4",
+      "row": 4,
+      "column": "P",
+      "value": "唐代官员服饰（三人服饰近似，均为六品上下的朝服）"
+    },
+    {
+      "cell": "R4",
+      "row": 4,
+      "column": "R",
+      "value": "柳宗元：坚定\n刘禹锡：激昂\n王叔文：果决"
+    },
+    {
+      "cell": "S4",
+      "row": 4,
+      "column": "S",
+      "value": "围立案前，俯身看奏章"
+    },
+    {
+      "cell": "T4",
+      "row": 4,
+      "column": "T",
+      "value": "全景-推镜"
+    },
+    {
+      "cell": "U4",
+      "row": 4,
+      "column": "U",
+      "value": "烛火弱光"
+    },
+    {
+      "cell": "V4",
+      "row": 4,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W4",
+      "row": 4,
+      "column": "W",
+      "value": "春季"
+    },
+    {
+      "cell": "X4",
+      "row": 4,
+      "column": "X",
+      "value": "昂扬"
+    },
+    {
+      "cell": "Y4",
+      "row": 4,
+      "column": "Y",
+      "value": "唐代尚书省礼部官署厅堂"
+    },
+    {
+      "cell": "AG4",
+      "row": 4,
+      "column": "AG",
+      "value": "烛台"
+    },
+    {
+      "cell": "AO4",
+      "row": 4,
+      "column": "AO",
+      "value": "奏章（仅供参考格式）\n官印"
+    },
+    {
+      "cell": "E5",
+      "row": 5,
+      "column": "E",
+      "value": "一-2"
+    },
+    {
+      "cell": "G5",
+      "row": 5,
+      "column": "G",
+      "value": "【中近景，承接上镜厅堂内】三人互相看向彼此，手势激昂，互相策谋。"
+    },
+    {
+      "cell": "J5",
+      "row": 5,
+      "column": "J",
+      "value": "王叔文：\"皇上新立，正是除弊革新的时机！\"\n柳宗元：\"罢贪吏、抑宦官、削藩镇——还天下一个清朗！\"\n刘禹锡（轻击案沿）：\"说得好！时不我待！\""
+    },
+    {
+      "cell": "L5",
+      "row": 5,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M5",
+      "row": 5,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N5",
+      "row": 5,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O5",
+      "row": 5,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P5",
+      "row": 5,
+      "column": "P",
+      "value": "唐代宦官服饰（此处用常服）"
+    },
+    {
+      "cell": "R5",
+      "row": 5,
+      "column": "R",
+      "value": "同上"
+    },
+    {
+      "cell": "S5",
+      "row": 5,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T5",
+      "row": 5,
+      "column": "T",
+      "value": "中近景"
+    },
+    {
+      "cell": "U5",
+      "row": 5,
+      "column": "U",
+      "value": "烛火弱光"
+    },
+    {
+      "cell": "V5",
+      "row": 5,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W5",
+      "row": 5,
+      "column": "W",
+      "value": "春季"
+    },
+    {
+      "cell": "X5",
+      "row": 5,
+      "column": "X",
+      "value": "意气风发"
+    },
+    {
+      "cell": "Y5",
+      "row": 5,
+      "column": "Y",
+      "value": "同上"
+    },
+    {
+      "cell": "AG5",
+      "row": 5,
+      "column": "AG",
+      "value": "同上"
+    },
+    {
+      "cell": "AO5",
+      "row": 5,
+      "column": "AO",
+      "value": "同上"
+    },
+    {
+      "cell": "E6",
+      "row": 6,
+      "column": "E",
+      "value": "一-3"
+    },
+    {
+      "cell": "G6",
+      "row": 6,
+      "column": "G",
+      "value": "【转场切幽暗宫闱】宦官数人围坐密室，面色阴沉窃窃私语。"
+    },
+    {
+      "cell": "H6",
+      "row": 6,
+      "column": "H",
+      "value": "改革触动宦官与藩镇利益。短短百余日，一股强大的反扑势力已经暗中集结。"
+    },
+    {
+      "cell": "L6",
+      "row": 6,
+      "column": "L",
+      "value": "宦官甲、乙"
+    },
+    {
+      "cell": "M6",
+      "row": 6,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N6",
+      "row": 6,
+      "column": "N",
+      "value": "宦官"
+    },
+    {
+      "cell": "O6",
+      "row": 6,
+      "column": "O",
+      "value": "40—50"
+    },
+    {
+      "cell": "P6",
+      "row": 6,
+      "column": "P",
+      "value": "唐代官员服饰\n唐代宦官服饰（此处用朝服）"
+    },
+    {
+      "cell": "R6",
+      "row": 6,
+      "column": "R",
+      "value": "阴鸷、面露怨毒"
+    },
+    {
+      "cell": "S6",
+      "row": 6,
+      "column": "S",
+      "value": "围坐密谈"
+    },
+    {
+      "cell": "T6",
+      "row": 6,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U6",
+      "row": 6,
+      "column": "U",
+      "value": "昏暗烛火"
+    },
+    {
+      "cell": "V6",
+      "row": 6,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "X6",
+      "row": 6,
+      "column": "X",
+      "value": "诡谲压抑"
+    },
+    {
+      "cell": "Y6",
+      "row": 6,
+      "column": "Y",
+      "value": "唐代宫闱宦官密室"
+    },
+    {
+      "cell": "E7",
+      "row": 7,
+      "column": "E",
+      "value": "一-4"
+    },
+    {
+      "cell": "G7",
+      "row": 7,
+      "column": "G",
+      "value": "宫闱密室，宦官交头接耳，冷笑谋划。"
+    },
+    {
+      "cell": "J7",
+      "row": 7,
+      "column": "J",
+      "value": "宦官甲：\"王叔文等人，这是要断我们的活路！\"\n宦官乙：\"那就把他们逐出长安！\""
+    },
+    {
+      "cell": "L7",
+      "row": 7,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M7",
+      "row": 7,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N7",
+      "row": 7,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O7",
+      "row": 7,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P7",
+      "row": 7,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R7",
+      "row": 7,
+      "column": "R",
+      "value": "同上"
+    },
+    {
+      "cell": "S7",
+      "row": 7,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T7",
+      "row": 7,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U7",
+      "row": 7,
+      "column": "U",
+      "value": "昏暗烛火"
+    },
+    {
+      "cell": "V7",
+      "row": 7,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "X7",
+      "row": 7,
+      "column": "X",
+      "value": "阴狠压抑"
+    },
+    {
+      "cell": "Y7",
+      "row": 7,
+      "column": "Y",
+      "value": "同上"
+    },
+    {
+      "cell": "E8",
+      "row": 8,
+      "column": "E",
+      "value": "一-5"
+    },
+    {
+      "cell": "G8",
+      "row": 8,
+      "column": "G",
+      "value": "镜头切至宫廷大殿，肃杀肃穆。内侍宣读诏书，柳宗元跪在阶下。"
+    },
+    {
+      "cell": "H8",
+      "row": 8,
+      "column": "H",
+      "value": "不久后，宦官发动政变，顺宗被迫禅位，革新彻底失败。一纸贬谪诏令，柳宗元被外放为永州司马。"
+    },
+    {
+      "cell": "L8",
+      "row": 8,
+      "column": "L",
+      "value": "柳宗元\n宣旨内侍"
+    },
+    {
+      "cell": "M8",
+      "row": 8,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N8",
+      "row": 8,
+      "column": "N",
+      "value": "被贬永州司马\n宣旨内侍"
+    },
+    {
+      "cell": "O8",
+      "row": 8,
+      "column": "O",
+      "value": "32\n约40"
+    },
+    {
+      "cell": "P8",
+      "row": 8,
+      "column": "P",
+      "value": "唐官服饰\n内侍服饰"
+    },
+    {
+      "cell": "R8",
+      "row": 8,
+      "column": "R",
+      "value": "柳宗元：凛然不屈\n内侍：冷漠"
+    },
+    {
+      "cell": "S8",
+      "row": 8,
+      "column": "S",
+      "value": "柳宗元跪伏阶下"
+    },
+    {
+      "cell": "T8",
+      "row": 8,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U8",
+      "row": 8,
+      "column": "U",
+      "value": "殿内天光"
+    },
+    {
+      "cell": "V8",
+      "row": 8,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W8",
+      "row": 8,
+      "column": "W",
+      "value": "秋季"
+    },
+    {
+      "cell": "X8",
+      "row": 8,
+      "column": "X",
+      "value": "肃杀压抑"
+    },
+    {
+      "cell": "Y8",
+      "row": 8,
+      "column": "Y",
+      "value": "唐代宫廷大殿"
+    },
+    {
+      "cell": "AO8",
+      "row": 8,
+      "column": "AO",
+      "value": "贬谪诏书（仅供参考格式）"
+    },
+    {
+      "cell": "E9",
+      "row": 9,
+      "column": "E",
+      "value": "一-6"
+    },
+    {
+      "cell": "G9",
+      "row": 9,
+      "column": "G",
+      "value": "大殿阶下，柳宗元跪听旨意。"
+    },
+    {
+      "cell": "J9",
+      "row": 9,
+      "column": "J",
+      "value": "内侍（朗声宣读）：\"柳宗元贬永州司马，即日启程！无诏不得离开贬所。\""
+    },
+    {
+      "cell": "L9",
+      "row": 9,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M9",
+      "row": 9,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N9",
+      "row": 9,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O9",
+      "row": 9,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P9",
+      "row": 9,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R9",
+      "row": 9,
+      "column": "R",
+      "value": "同上"
+    },
+    {
+      "cell": "S9",
+      "row": 9,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T9",
+      "row": 9,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U9",
+      "row": 9,
+      "column": "U",
+      "value": "殿内天光"
+    },
+    {
+      "cell": "V9",
+      "row": 9,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W9",
+      "row": 9,
+      "column": "W",
+      "value": "秋季"
+    },
+    {
+      "cell": "X9",
+      "row": 9,
+      "column": "X",
+      "value": "冰冷压抑"
+    },
+    {
+      "cell": "Y9",
+      "row": 9,
+      "column": "Y",
+      "value": "同上"
+    },
+    {
+      "cell": "AO9",
+      "row": 9,
+      "column": "AO",
+      "value": "贬谪诏书"
+    },
+    {
+      "cell": "E10",
+      "row": 10,
+      "column": "E",
+      "value": "一-7"
+    },
+    {
+      "cell": "G10",
+      "row": 10,
+      "column": "G",
+      "value": "长安城外官道远景，八位被贬官员陆续动身离开长安。"
+    },
+    {
+      "cell": "H10",
+      "row": 10,
+      "column": "H",
+      "value": "连同柳宗元，一共八位革新官员同时贬往远州，史称\"八司马事件\"。"
+    },
+    {
+      "cell": "K10",
+      "row": 10,
+      "column": "K",
+      "value": "刘禹锡→朗州司马\n柳宗元→永州司马"
+    },
+    {
+      "cell": "L10",
+      "row": 10,
+      "column": "L",
+      "value": "柳宗元\n刘禹锡"
+    },
+    {
+      "cell": "M10",
+      "row": 10,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N10",
+      "row": 10,
+      "column": "N",
+      "value": "永州司马\n朗州司马"
+    },
+    {
+      "cell": "O10",
+      "row": 10,
+      "column": "O",
+      "value": "32\n约34"
+    },
+    {
+      "cell": "P10",
+      "row": 10,
+      "column": "P",
+      "value": "唐代士人旅途装束"
+    },
+    {
+      "cell": "R10",
+      "row": 10,
+      "column": "R",
+      "value": "柳宗元：坚定\n刘禹锡：旷达"
+    },
+    {
+      "cell": "S10",
+      "row": 10,
+      "column": "S",
+      "value": "二人官道偶遇，拱手作别"
+    },
+    {
+      "cell": "T10",
+      "row": 10,
+      "column": "T",
+      "value": "远景-缓推"
+    },
+    {
+      "cell": "U10",
+      "row": 10,
+      "column": "U",
+      "value": "白日自然光"
+    },
+    {
+      "cell": "V10",
+      "row": 10,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W10",
+      "row": 10,
+      "column": "W",
+      "value": "秋末"
+    },
+    {
+      "cell": "X10",
+      "row": 10,
+      "column": "X",
+      "value": "苍凉"
+    },
+    {
+      "cell": "Y10",
+      "row": 10,
+      "column": "Y",
+      "value": "长安城外官道驿站"
+    },
+    {
+      "cell": "AA10",
+      "row": 10,
+      "column": "AA",
+      "value": "远山官道"
+    },
+    {
+      "cell": "E11",
+      "row": 11,
+      "column": "E",
+      "value": "一-8"
+    },
+    {
+      "cell": "G11",
+      "row": 11,
+      "column": "G",
+      "value": "官道之上，柳宗元与刘禹锡面对面拱手道别。"
+    },
+    {
+      "cell": "J11",
+      "row": 11,
+      "column": "J",
+      "value": "刘禹锡：“子厚，前路遥远，你我各自保重。”\n柳宗元：“梦得，只要身还在，志气便不会消磨。盼来日山水相逢，再共论诗酒。”"
+    },
+    {
+      "cell": "L11",
+      "row": 11,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M11",
+      "row": 11,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N11",
+      "row": 11,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O11",
+      "row": 11,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P11",
+      "row": 11,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R11",
+      "row": 11,
+      "column": "R",
+      "value": "同上"
+    },
+    {
+      "cell": "S11",
+      "row": 11,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T11",
+      "row": 11,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U11",
+      "row": 11,
+      "column": "U",
+      "value": "白日自然光"
+    },
+    {
+      "cell": "V11",
+      "row": 11,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W11",
+      "row": 11,
+      "column": "W",
+      "value": "秋末"
+    },
+    {
+      "cell": "X11",
+      "row": 11,
+      "column": "X",
+      "value": "怅然但不屈"
+    },
+    {
+      "cell": "Y11",
+      "row": 11,
+      "column": "Y",
+      "value": "同上"
+    },
+    {
+      "cell": "AA11",
+      "row": 11,
+      "column": "AA",
+      "value": "同上"
+    },
+    {
+      "cell": "B12",
+      "row": 12,
+      "column": "B",
+      "value": "二"
+    },
+    {
+      "cell": "C12",
+      "row": 12,
+      "column": "C",
+      "value": "贬谪之路：风雪南行，长安渐远"
+    },
+    {
+      "cell": "D12",
+      "row": 12,
+      "column": "D",
+      "value": "1.贬途的艰辛与身心的双重打击\n2.白发老母卢氏执意随行——至亲与柳宗元一同流放天涯\n3.柳宗元的处境：永州司马实为政治流放，远离朝堂\n4.以演绎对话呈现贬途心境，语言有吸引力\n（约35s）"
+    },
+    {
+      "cell": "E12",
+      "row": 12,
+      "column": "E",
+      "value": "二-1"
+    },
+    {
+      "cell": "G12",
+      "row": 12,
+      "column": "G",
+      "value": "风雪漫卷的南方山路远景，柳宗元一行人艰难跋涉南下，驴车在风雪山道缓慢前行。"
+    },
+    {
+      "cell": "H12",
+      "row": 12,
+      "column": "H",
+      "value": "公元805年冬天，柳宗元踏上贬谪南荒的路途。白发老母卢氏不愿母子分离，执意跟随儿子一同远赴永州。"
+    },
+    {
+      "cell": "L12",
+      "row": 12,
+      "column": "L",
+      "value": "柳宗元\n卢氏（柳母）\n老仆"
+    },
+    {
+      "cell": "M12",
+      "row": 12,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N12",
+      "row": 12,
+      "column": "N",
+      "value": "被贬官员\n柳宗元之母\n随行仆人"
+    },
+    {
+      "cell": "O12",
+      "row": 12,
+      "column": "O",
+      "value": "34\n68\n50"
+    },
+    {
+      "cell": "P12",
+      "row": 12,
+      "column": "P",
+      "value": "唐代士人旅途装束（衣领处不参考）\n随行老妇装束\n粗布衣裳"
+    },
+    {
+      "cell": "R12",
+      "row": 12,
+      "column": "R",
+      "value": "柳宗元：疲惫坚毅\n卢氏：苍老隐忍\n老仆：关切"
+    },
+    {
+      "cell": "S12",
+      "row": 12,
+      "column": "S",
+      "value": "柳宗元骑驴，老母坐驴车，老仆随行"
+    },
+    {
+      "cell": "T12",
+      "row": 12,
+      "column": "T",
+      "value": "全景"
+    },
+    {
+      "cell": "U12",
+      "row": 12,
+      "column": "U",
+      "value": "冬日漫射天光"
+    },
+    {
+      "cell": "V12",
+      "row": 12,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W12",
+      "row": 12,
+      "column": "W",
+      "value": "冬季"
+    },
+    {
+      "cell": "X12",
+      "row": 12,
+      "column": "X",
+      "value": "苦寒萧瑟"
+    },
+    {
+      "cell": "AA12",
+      "row": 12,
+      "column": "AA",
+      "value": "风雪远山寒江"
+    },
+    {
+      "cell": "AE12",
+      "row": 12,
+      "column": "AE",
+      "value": "毛驴、驴车、行囊、斗笠"
+    },
+    {
+      "cell": "AG12",
+      "row": 12,
+      "column": "AG",
+      "value": "提灯"
+    },
+    {
+      "cell": "E13",
+      "row": 13,
+      "column": "E",
+      "value": "二-2"
+    },
+    {
+      "cell": "G13",
+      "row": 13,
+      "column": "G",
+      "value": "驴车旁，柳宗元勒住驴，靠近车帘，车内老母掀帘相望。"
+    },
+    {
+      "cell": "J13",
+      "row": 13,
+      "column": "J",
+      "value": "柳宗元（勒住驴，对着车帘，面露愧色）：“娘，孩儿不孝，害得您偌大年纪还要随我颠沛奔波”\n卢氏（车中，苍老从容，语气豁达）：“儿啊，不必忧心，我身子骨硬朗，正好趁此去见见南方的风景。”"
+    },
+    {
+      "cell": "L13",
+      "row": 13,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M13",
+      "row": 13,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N13",
+      "row": 13,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O13",
+      "row": 13,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P13",
+      "row": 13,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R13",
+      "row": 13,
+      "column": "R",
+      "value": "同上"
+    },
+    {
+      "cell": "S13",
+      "row": 13,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T13",
+      "row": 13,
+      "column": "T",
+      "value": "中近景"
+    },
+    {
+      "cell": "U13",
+      "row": 13,
+      "column": "U",
+      "value": "风雪天光"
+    },
+    {
+      "cell": "V13",
+      "row": 13,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W13",
+      "row": 13,
+      "column": "W",
+      "value": "冬季"
+    },
+    {
+      "cell": "X13",
+      "row": 13,
+      "column": "X",
+      "value": "悲戚"
+    },
+    {
+      "cell": "AA13",
+      "row": 13,
+      "column": "AA",
+      "value": "同上"
+    },
+    {
+      "cell": "AE13",
+      "row": 13,
+      "column": "AE",
+      "value": "同上"
+    },
+    {
+      "cell": "E14",
+      "row": 14,
+      "column": "E",
+      "value": "二-3"
+    },
+    {
+      "cell": "G14",
+      "row": 14,
+      "column": "G",
+      "value": "夜晚驿馆内景，炭火微弱。柳宗元与另一位被贬友人围炉对坐。"
+    },
+    {
+      "cell": "H14",
+      "row": 14,
+      "column": "H",
+      "value": "路途之中，贬谪的同僚在驿馆偶遇。失意之人，唯有彼此相互宽慰。"
+    },
+    {
+      "cell": "L14",
+      "row": 14,
+      "column": "L",
+      "value": "柳宗元\n被贬友人"
+    },
+    {
+      "cell": "M14",
+      "row": 14,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N14",
+      "row": 14,
+      "column": "N",
+      "value": "被贬官员\n被贬官员"
+    },
+    {
+      "cell": "O14",
+      "row": 14,
+      "column": "O",
+      "value": "34\n40"
+    },
+    {
+      "cell": "P14",
+      "row": 14,
+      "column": "P",
+      "value": "唐代士人冬装便服"
+    },
+    {
+      "cell": "R14",
+      "row": 14,
+      "column": "R",
+      "value": "柳宗元：沉郁豁达\n友人：落寞"
+    },
+    {
+      "cell": "S14",
+      "row": 14,
+      "column": "S",
+      "value": "二人围炉举杯"
+    },
+    {
+      "cell": "T14",
+      "row": 14,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U14",
+      "row": 14,
+      "column": "U",
+      "value": "炭火微光"
+    },
+    {
+      "cell": "V14",
+      "row": 14,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W14",
+      "row": 14,
+      "column": "W",
+      "value": "冬季"
+    },
+    {
+      "cell": "X14",
+      "row": 14,
+      "column": "X",
+      "value": "落寞"
+    },
+    {
+      "cell": "Y14",
+      "row": 14,
+      "column": "Y",
+      "value": "唐代驿馆内景"
+    },
+    {
+      "cell": "AG14",
+      "row": 14,
+      "column": "AG",
+      "value": "酒盏、炭火、烛台"
+    },
+    {
+      "cell": "E15",
+      "row": 15,
+      "column": "E",
+      "value": "二-4"
+    },
+    {
+      "cell": "G15",
+      "row": 15,
+      "column": "G",
+      "value": "驿馆围炉，二人举杯相对。"
+    },
+    {
+      "cell": "J15",
+      "row": 15,
+      "column": "J",
+      "value": "友人：\"子厚，真没想到你我今天会沦落到这个地步！\"\n柳宗元叹气：\"山河如此，权柄落于他人之手，但胸中文章志气，他们夺不走。\""
+    },
+    {
+      "cell": "L15",
+      "row": 15,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M15",
+      "row": 15,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N15",
+      "row": 15,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O15",
+      "row": 15,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P15",
+      "row": 15,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R15",
+      "row": 15,
+      "column": "R",
+      "value": "同上"
+    },
+    {
+      "cell": "S15",
+      "row": 15,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T15",
+      "row": 15,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U15",
+      "row": 15,
+      "column": "U",
+      "value": "炭火微光"
+    },
+    {
+      "cell": "V15",
+      "row": 15,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W15",
+      "row": 15,
+      "column": "W",
+      "value": "冬季"
+    },
+    {
+      "cell": "X15",
+      "row": 15,
+      "column": "X",
+      "value": "倔强隐忍"
+    },
+    {
+      "cell": "Y15",
+      "row": 15,
+      "column": "Y",
+      "value": "同上"
+    },
+    {
+      "cell": "AG15",
+      "row": 15,
+      "column": "AG",
+      "value": "同上"
+    },
+    {
+      "cell": "E16",
+      "row": 16,
+      "column": "E",
+      "value": "二-5"
+    },
+    {
+      "cell": "G16",
+      "row": 16,
+      "column": "G",
+      "value": "山道尽头远景，风雪渐弱，柳宗元独立山坡，遥遥眺望远方永州城残破轮廓。"
+    },
+    {
+      "cell": "H16",
+      "row": 16,
+      "column": "H",
+      "value": "数月长途跋涉，永州城终于出现在视野之中。这片地瘠人稀的南荒，将成为他长久的居所。"
+    },
+    {
+      "cell": "L16",
+      "row": 16,
+      "column": "L",
+      "value": "柳宗元"
+    },
+    {
+      "cell": "M16",
+      "row": 16,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N16",
+      "row": 16,
+      "column": "N",
+      "value": "永州司马（被贬）"
+    },
+    {
+      "cell": "O16",
+      "row": 16,
+      "column": "O",
+      "value": "34"
+    },
+    {
+      "cell": "P16",
+      "row": 16,
+      "column": "P",
+      "value": "士人旅途装束"
+    },
+    {
+      "cell": "R16",
+      "row": 16,
+      "column": "R",
+      "value": "落寞倔强"
+    },
+    {
+      "cell": "S16",
+      "row": 16,
+      "column": "S",
+      "value": "迎风伫立远眺"
+    },
+    {
+      "cell": "T16",
+      "row": 16,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U16",
+      "row": 16,
+      "column": "U",
+      "value": "冬末白日"
+    },
+    {
+      "cell": "V16",
+      "row": 16,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W16",
+      "row": 16,
+      "column": "W",
+      "value": "冬末"
+    },
+    {
+      "cell": "X16",
+      "row": 16,
+      "column": "X",
+      "value": "茫然萧索"
+    },
+    {
+      "cell": "AA16",
+      "row": 16,
+      "column": "AA",
+      "value": "永州远山、潇水"
+    },
+    {
+      "cell": "E17",
+      "row": 17,
+      "column": "E",
+      "value": "二-6"
+    },
+    {
+      "cell": "G17",
+      "row": 17,
+      "column": "G",
+      "value": "柳宗元面部近景，望向永州城方向，眼神复杂。"
+    },
+    {
+      "cell": "I17",
+      "row": 17,
+      "column": "I",
+      "value": "柳宗元（内心独白）：“往后，我怕是就要长居永州了。苦的是母亲，人到暮年还要跟着我在此地受苦。"
+    },
+    {
+      "cell": "L17",
+      "row": 17,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M17",
+      "row": 17,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N17",
+      "row": 17,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O17",
+      "row": 17,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P17",
+      "row": 17,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R17",
+      "row": 17,
+      "column": "R",
+      "value": "同上"
+    },
+    {
+      "cell": "S17",
+      "row": 17,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T17",
+      "row": 17,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U17",
+      "row": 17,
+      "column": "U",
+      "value": "冬末自然光"
+    },
+    {
+      "cell": "V17",
+      "row": 17,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W17",
+      "row": 17,
+      "column": "W",
+      "value": "冬末"
+    },
+    {
+      "cell": "X17",
+      "row": 17,
+      "column": "X",
+      "value": "沉郁"
+    },
+    {
+      "cell": "Y17",
+      "row": 17,
+      "column": "Y",
+      "value": "永州城门\n（远景就好，可以朴素一点）"
+    },
+    {
+      "cell": "AA17",
+      "row": 17,
+      "column": "AA",
+      "value": "同上"
+    },
+    {
+      "cell": "B18",
+      "row": 18,
+      "column": "B",
+      "value": "三"
+    },
+    {
+      "cell": "C18",
+      "row": 18,
+      "column": "C",
+      "value": "永州岁月：孤灯寒江，一笔写尽傲骨"
+    },
+    {
+      "cell": "D18",
+      "row": 18,
+      "column": "D",
+      "value": "1.永州生活的困顿：寄居龙兴寺、无官署、无友朋\n2.至亲之痛：父亲早逝、妻子早亡，老母卢氏随贬病逝于龙兴寺\n3.催生《江雪》的关键因素与\"决定提笔\"的瞬间\n4.《江雪》全诗与诗意（孤寂、孤傲、不屈）\n5.结尾对作品进行拔高式评价\n（约55s）"
+    },
+    {
+      "cell": "E18",
+      "row": 18,
+      "column": "E",
+      "value": "三-1"
+    },
+    {
+      "cell": "G18",
+      "row": 18,
+      "column": "G",
+      "value": "龙兴寺僧舍夜景，孤灯一盏。柳宗元在病榻边照料气息奄奄的母亲，窗外可见潇湘寒水。"
+    },
+    {
+      "cell": "H18",
+      "row": 18,
+      "column": "H",
+      "value": "抵达永州，柳宗元没有官署可以居住，只能寄居城外龙兴寺。一路颠簸水土不服，随行南下的老母卢氏就此一病不起。"
+    },
+    {
+      "cell": "K18",
+      "row": 18,
+      "column": "K",
+      "value": "永州·龙兴寺"
+    },
+    {
+      "cell": "L18",
+      "row": 18,
+      "column": "L",
+      "value": "柳宗元\n卢氏\n老僧"
+    },
+    {
+      "cell": "M18",
+      "row": 18,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N18",
+      "row": 18,
+      "column": "N",
+      "value": "被贬官员\n柳母\n僧人"
+    },
+    {
+      "cell": "O18",
+      "row": 18,
+      "column": "O",
+      "value": "34\n68\n60"
+    },
+    {
+      "cell": "P18",
+      "row": 18,
+      "column": "P",
+      "value": "士人便服\n病妇寝衣\n僧袍"
+    },
+    {
+      "cell": "R18",
+      "row": 18,
+      "column": "R",
+      "value": "柳宗元：哀恸\n卢氏：病弱\n老僧：慈和"
+    },
+    {
+      "cell": "S18",
+      "row": 18,
+      "column": "S",
+      "value": "柳宗元坐于榻前侍药"
+    },
+    {
+      "cell": "T18",
+      "row": 18,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U18",
+      "row": 18,
+      "column": "U",
+      "value": "孤灯烛火"
+    },
+    {
+      "cell": "V18",
+      "row": 18,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W18",
+      "row": 18,
+      "column": "W",
+      "value": "冬季"
+    },
+    {
+      "cell": "X18",
+      "row": 18,
+      "column": "X",
+      "value": "凄清悲凉"
+    },
+    {
+      "cell": "Y18",
+      "row": 18,
+      "column": "Y",
+      "value": "唐代龙兴寺僧舍内景"
+    },
+    {
+      "cell": "AA18",
+      "row": 18,
+      "column": "AA",
+      "value": "窗外潇湘寒水"
+    },
+    {
+      "cell": "AG18",
+      "row": 18,
+      "column": "AG",
+      "value": "孤灯、烛台、药盏"
+    },
+    {
+      "cell": "AI18",
+      "row": 18,
+      "column": "AI",
+      "value": "书卷"
+    },
+    {
+      "cell": "E19",
+      "row": 19,
+      "column": "E",
+      "value": "三-2"
+    },
+    {
+      "cell": "G19",
+      "row": 19,
+      "column": "G",
+      "value": "病榻前，母亲已经逝去，柳宗元垂首，老僧立于一旁合十劝慰。"
+    },
+    {
+      "cell": "J19",
+      "row": 19,
+      "column": "J",
+      "value": "老僧：\"施主节哀，令堂已往生极乐。\"\n柳宗元（怆然望向窗外）：\"大师，这江上，可有归人？\"\n老僧低叹：\"江上无归人，心中自有路。\""
+    },
+    {
+      "cell": "L19",
+      "row": 19,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M19",
+      "row": 19,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N19",
+      "row": 19,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O19",
+      "row": 19,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P19",
+      "row": 19,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R19",
+      "row": 19,
+      "column": "R",
+      "value": "柳宗元：怆然\n老僧：慈和"
+    },
+    {
+      "cell": "S19",
+      "row": 19,
+      "column": "S",
+      "value": "老僧合十，柳宗元望向窗外"
+    },
+    {
+      "cell": "T19",
+      "row": 19,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U19",
+      "row": 19,
+      "column": "U",
+      "value": "孤灯烛火"
+    },
+    {
+      "cell": "V19",
+      "row": 19,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W19",
+      "row": 19,
+      "column": "W",
+      "value": "冬季"
+    },
+    {
+      "cell": "X19",
+      "row": 19,
+      "column": "X",
+      "value": "悲痛"
+    },
+    {
+      "cell": "Y19",
+      "row": 19,
+      "column": "Y",
+      "value": "同上"
+    },
+    {
+      "cell": "AA19",
+      "row": 19,
+      "column": "AA",
+      "value": "同上"
+    },
+    {
+      "cell": "AG19",
+      "row": 19,
+      "column": "AG",
+      "value": "寺内床榻"
+    },
+    {
+      "cell": "AI19",
+      "row": 19,
+      "column": "AI",
+      "value": "同上"
+    },
+    {
+      "cell": "E20",
+      "row": 20,
+      "column": "E",
+      "value": "三-3"
+    },
+    {
+      "cell": "G20",
+      "row": 20,
+      "column": "G",
+      "value": "镜头切至寺外江畔远景。永州大雪漫天，千山万径，飞鸟绝迹。"
+    },
+    {
+      "cell": "H20",
+      "row": 20,
+      "column": "H",
+      "value": "公元807年永州天降大雪。仕途打击、接连丧亲、沦落天涯，天地之间仿佛只剩下孤身一人。柳宗元伫立江边，望见寒江之上一叶孤舟。"
+    },
+    {
+      "cell": "L20",
+      "row": 20,
+      "column": "L",
+      "value": "柳宗元\n蓑笠翁"
+    },
+    {
+      "cell": "M20",
+      "row": 20,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N20",
+      "row": 20,
+      "column": "N",
+      "value": "被贬官员\n渔翁"
+    },
+    {
+      "cell": "O20",
+      "row": 20,
+      "column": "O",
+      "value": "34\n60"
+    },
+    {
+      "cell": "P20",
+      "row": 20,
+      "column": "P",
+      "value": "士人冬便服\n蓑衣斗笠"
+    },
+    {
+      "cell": "R20",
+      "row": 20,
+      "column": "R",
+      "value": "柳宗元：心神震动\n渔翁：从容孤寂"
+    },
+    {
+      "cell": "S20",
+      "row": 20,
+      "column": "S",
+      "value": "柳宗元立岸边，老翁舟上垂钓"
+    },
+    {
+      "cell": "T20",
+      "row": 20,
+      "column": "T",
+      "value": "全景"
+    },
+    {
+      "cell": "U20",
+      "row": 20,
+      "column": "U",
+      "value": "雪天漫射光"
+    },
+    {
+      "cell": "V20",
+      "row": 20,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W20",
+      "row": 20,
+      "column": "W",
+      "value": "冬季"
+    },
+    {
+      "cell": "X20",
+      "row": 20,
+      "column": "X",
+      "value": "苍茫寂静"
+    },
+    {
+      "cell": "AA20",
+      "row": 20,
+      "column": "AA",
+      "value": "寒江雪景，千山万径（永州潇水）"
+    },
+    {
+      "cell": "AC20",
+      "row": 20,
+      "column": "AC",
+      "value": "飞雪"
+    },
+    {
+      "cell": "AE20",
+      "row": 20,
+      "column": "AE",
+      "value": "孤舟"
+    },
+    {
+      "cell": "AG20",
+      "row": 20,
+      "column": "AG",
+      "value": "孤舟、钓竿、蓑衣、斗笠"
+    },
+    {
+      "cell": "E21",
+      "row": 21,
+      "column": "E",
+      "value": "三-4"
+    },
+    {
+      "cell": "G21",
+      "row": 21,
+      "column": "G",
+      "value": "柳宗元面部特写，望向江面独钓老翁，风雪落在肩头。"
+    },
+    {
+      "cell": "I21",
+      "row": 21,
+      "column": "I",
+      "value": "柳宗元（内心独白）：飞鸟绝迹，人踪不见，天地茫茫。江上独钓的老翁，是他，何尝又不是我自己。"
+    },
+    {
+      "cell": "L21",
+      "row": 21,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M21",
+      "row": 21,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N21",
+      "row": 21,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O21",
+      "row": 21,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P21",
+      "row": 21,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R21",
+      "row": 21,
+      "column": "R",
+      "value": "同上"
+    },
+    {
+      "cell": "S21",
+      "row": 21,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T21",
+      "row": 21,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U21",
+      "row": 21,
+      "column": "U",
+      "value": "雪天漫射光"
+    },
+    {
+      "cell": "V21",
+      "row": 21,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W21",
+      "row": 21,
+      "column": "W",
+      "value": "冬季"
+    },
+    {
+      "cell": "X21",
+      "row": 21,
+      "column": "X",
+      "value": "震颤顿悟"
+    },
+    {
+      "cell": "AA21",
+      "row": 21,
+      "column": "AA",
+      "value": "同上"
+    },
+    {
+      "cell": "AC21",
+      "row": 21,
+      "column": "AC",
+      "value": "同上"
+    },
+    {
+      "cell": "AE21",
+      "row": 21,
+      "column": "AE",
+      "value": "同上"
+    },
+    {
+      "cell": "E22",
+      "row": 22,
+      "column": "E",
+      "value": "三-5"
+    },
+    {
+      "cell": "G22",
+      "row": 22,
+      "column": "G",
+      "value": "切回龙兴寺室内，柳宗元回到书案，铺开纸张，研墨握笔。"
+    },
+    {
+      "cell": "H22",
+      "row": 22,
+      "column": "H",
+      "value": "心中万千悲痛、孤愤、傲骨全部汇聚笔端，二十字短诗，就此落笔成文。"
+    },
+    {
+      "cell": "K22",
+      "row": 22,
+      "column": "K",
+      "value": "江雪 柳宗元"
+    },
+    {
+      "cell": "L22",
+      "row": 22,
+      "column": "L",
+      "value": "柳宗元"
+    },
+    {
+      "cell": "M22",
+      "row": 22,
+      "column": "M",
+      "value": "唐"
+    },
+    {
+      "cell": "N22",
+      "row": 22,
+      "column": "N",
+      "value": "永州司马（被贬）"
+    },
+    {
+      "cell": "O22",
+      "row": 22,
+      "column": "O",
+      "value": "34"
+    },
+    {
+      "cell": "P22",
+      "row": 22,
+      "column": "P",
+      "value": "士人便服"
+    },
+    {
+      "cell": "R22",
+      "row": 22,
+      "column": "R",
+      "value": "神情孤清专注"
+    },
+    {
+      "cell": "S22",
+      "row": 22,
+      "column": "S",
+      "value": "俯身案前挥毫书写"
+    },
+    {
+      "cell": "T22",
+      "row": 22,
+      "column": "T",
+      "value": "中近景"
+    },
+    {
+      "cell": "U22",
+      "row": 22,
+      "column": "U",
+      "value": "室内烛火"
+    },
+    {
+      "cell": "V22",
+      "row": 22,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W22",
+      "row": 22,
+      "column": "W",
+      "value": "冬季"
+    },
+    {
+      "cell": "X22",
+      "row": 22,
+      "column": "X",
+      "value": "沉静"
+    },
+    {
+      "cell": "Y22",
+      "row": 22,
+      "column": "Y",
+      "value": "龙兴寺书案"
+    },
+    {
+      "cell": "AI22",
+      "row": 22,
+      "column": "AI",
+      "value": "毛笔、宣纸、砚、墨"
+    },
+    {
+      "cell": "E23",
+      "row": 23,
+      "column": "E",
+      "value": "三-6"
+    },
+    {
+      "cell": "G23",
+      "row": 23,
+      "column": "G",
+      "value": "柳宗元伏案，低声吟诵，诗句逐行上屏。"
+    },
+    {
+      "cell": "I23",
+      "row": 23,
+      "column": "I",
+      "value": "柳宗元（低声吟诵）：千山鸟飞绝，万径人踪灭。孤舟蓑笠翁，独钓寒江雪。"
+    },
+    {
+      "cell": "K23",
+      "row": 23,
+      "column": "K",
+      "value": "千山鸟飞绝，\n万径人踪灭。\n孤舟蓑笠翁，\n独钓寒江雪。"
+    },
+    {
+      "cell": "L23",
+      "row": 23,
+      "column": "L",
+      "value": "同上"
+    },
+    {
+      "cell": "M23",
+      "row": 23,
+      "column": "M",
+      "value": "同上"
+    },
+    {
+      "cell": "N23",
+      "row": 23,
+      "column": "N",
+      "value": "同上"
+    },
+    {
+      "cell": "O23",
+      "row": 23,
+      "column": "O",
+      "value": "同上"
+    },
+    {
+      "cell": "P23",
+      "row": 23,
+      "column": "P",
+      "value": "同上"
+    },
+    {
+      "cell": "R23",
+      "row": 23,
+      "column": "R",
+      "value": "同上"
+    },
+    {
+      "cell": "S23",
+      "row": 23,
+      "column": "S",
+      "value": "同上"
+    },
+    {
+      "cell": "T23",
+      "row": 23,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U23",
+      "row": 23,
+      "column": "U",
+      "value": "烛火"
+    },
+    {
+      "cell": "V23",
+      "row": 23,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "W23",
+      "row": 23,
+      "column": "W",
+      "value": "冬季"
+    },
+    {
+      "cell": "X23",
+      "row": 23,
+      "column": "X",
+      "value": "孤绝"
+    },
+    {
+      "cell": "Y23",
+      "row": 23,
+      "column": "Y",
+      "value": "同上"
+    },
+    {
+      "cell": "AI23",
+      "row": 23,
+      "column": "AI",
+      "value": "同上"
+    },
+    {
+      "cell": "E24",
+      "row": 24,
+      "column": "E",
+      "value": "三-7"
+    },
+    {
+      "cell": "G24",
+      "row": 24,
+      "column": "G",
+      "value": "蒙太奇：寒江飞雪，蓑笠翁剪影与柳宗元的轮廓慢慢叠化交融，镜头缓缓向外拉成大远景。"
+    },
+    {
+      "cell": "H24",
+      "row": 24,
+      "column": "H",
+      "value": "仅仅二十个字，写尽天地孤绝，更写尽绝境中文人不肯折腰的傲骨。千百年过去，这场江雪，依旧叩击每一个孤独的灵魂。"
+    },
+    {
+      "cell": "K24",
+      "row": 24,
+      "column": "K",
+      "value": "二十字·写尽孤绝与傲骨\n千古绝唱《江雪》"
+    },
+    {
+      "cell": "T24",
+      "row": 24,
+      "column": "T",
+      "value": "大全景"
+    },
+    {
+      "cell": "U24",
+      "row": 24,
+      "column": "U",
+      "value": "雪天自然光"
+    },
+    {
+      "cell": "V24",
+      "row": 24,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W24",
+      "row": 24,
+      "column": "W",
+      "value": "冬季"
+    },
+    {
+      "cell": "X24",
+      "row": 24,
+      "column": "X",
+      "value": "旷远苍凉"
+    },
+    {
+      "cell": "AA24",
+      "row": 24,
+      "column": "AA",
+      "value": "雪江全景"
+    },
+    {
+      "cell": "AC24",
+      "row": 24,
+      "column": "AC",
+      "value": "飞雪"
+    },
+    {
+      "cell": "AE24",
+      "row": 24,
+      "column": "AE",
+      "value": "孤舟"
+    }
+  ]
+}

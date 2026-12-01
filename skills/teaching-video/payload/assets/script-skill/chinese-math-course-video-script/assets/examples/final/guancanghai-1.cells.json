@@ -1,0 +1,3072 @@
+{
+  "source_id": "guancanghai-1",
+  "title": "《观沧海》视频脚本",
+  "sheet_name": "【视频1】曹操北征乌桓经过",
+  "revision": 1523,
+  "retrieved_on": "2026-11-03",
+  "status": "user_confirmed_final",
+  "status_basis": "用户于2026-11-03确认定稿",
+  "verification": "text_snapshot_not_fact_checked",
+  "ranges": [
+    "A1:AP227"
+  ],
+  "merged_cells": [
+    {
+      "range": "A1:A3"
+    },
+    {
+      "range": "A4:A31"
+    },
+    {
+      "range": "B1:B3"
+    },
+    {
+      "range": "B32:B43"
+    },
+    {
+      "range": "B21:B31"
+    },
+    {
+      "range": "B4:B14"
+    },
+    {
+      "range": "B15:B20"
+    },
+    {
+      "range": "B44:B49"
+    },
+    {
+      "range": "C1:C3"
+    },
+    {
+      "range": "C32:C43"
+    },
+    {
+      "range": "C21:C31"
+    },
+    {
+      "range": "C4:C14"
+    },
+    {
+      "range": "C15:C20"
+    },
+    {
+      "range": "C44:C49"
+    },
+    {
+      "range": "D1:D3"
+    },
+    {
+      "range": "D32:D43"
+    },
+    {
+      "range": "D21:D31"
+    },
+    {
+      "range": "D4:D14"
+    },
+    {
+      "range": "D15:D20"
+    },
+    {
+      "range": "D44:D49"
+    },
+    {
+      "range": "E1:E3"
+    },
+    {
+      "range": "E9:E10"
+    },
+    {
+      "range": "F1:F3"
+    },
+    {
+      "range": "F9:F10"
+    },
+    {
+      "range": "G1:K1"
+    },
+    {
+      "range": "G2:G3"
+    },
+    {
+      "range": "G9:G10"
+    },
+    {
+      "range": "H2:H3"
+    },
+    {
+      "range": "H9:H10"
+    },
+    {
+      "range": "I2:I3"
+    },
+    {
+      "range": "J2:J3"
+    },
+    {
+      "range": "K2:K3"
+    },
+    {
+      "range": "L1:S1"
+    },
+    {
+      "range": "L2:L3"
+    },
+    {
+      "range": "M2:M3"
+    },
+    {
+      "range": "N2:N3"
+    },
+    {
+      "range": "O2:O3"
+    },
+    {
+      "range": "P2:Q2"
+    },
+    {
+      "range": "P9:P10"
+    },
+    {
+      "range": "R2:R3"
+    },
+    {
+      "range": "S2:S3"
+    },
+    {
+      "range": "T1:AD1"
+    },
+    {
+      "range": "T2:T3"
+    },
+    {
+      "range": "U2:U3"
+    },
+    {
+      "range": "V2:V3"
+    },
+    {
+      "range": "W2:W3"
+    },
+    {
+      "range": "X2:X3"
+    },
+    {
+      "range": "Y2:Z2"
+    },
+    {
+      "range": "AA2:AB2"
+    },
+    {
+      "range": "AC2:AD2"
+    },
+    {
+      "range": "AE1:AP1"
+    },
+    {
+      "range": "AE2:AF2"
+    },
+    {
+      "range": "AG2:AH2"
+    },
+    {
+      "range": "AI2:AJ2"
+    },
+    {
+      "range": "AK2:AL2"
+    },
+    {
+      "range": "AM2:AN2"
+    },
+    {
+      "range": "AO2:AP2"
+    }
+  ],
+  "hidden_rows": [],
+  "hidden_columns": [],
+  "scope": "全部非空单元格显示值；保留原字与空白，不填充合并格。排除图片、附件、样式、评论及访问标识。",
+  "nonempty_cell_count": 480,
+  "cells": [
+    {
+      "cell": "A1",
+      "row": 1,
+      "column": "A",
+      "value": "视频名称"
+    },
+    {
+      "cell": "B1",
+      "row": 1,
+      "column": "B",
+      "value": "视频片段序号"
+    },
+    {
+      "cell": "C1",
+      "row": 1,
+      "column": "C",
+      "value": "该片段内容描述"
+    },
+    {
+      "cell": "D1",
+      "row": 1,
+      "column": "D",
+      "value": "该片段教学重点\n（作为教学设计者，要求视频的画面和台词中一定要呈现出来的内容。后续制作的时候会第一优先级遵循）"
+    },
+    {
+      "cell": "E1",
+      "row": 1,
+      "column": "E",
+      "value": "分镜序号"
+    },
+    {
+      "cell": "F1",
+      "row": 1,
+      "column": "F",
+      "value": "分镜图\n（脚本作者、文博专家都不用管，视频编导会根据后面的内容来出图供审核）"
+    },
+    {
+      "cell": "G1",
+      "row": 1,
+      "column": "G",
+      "value": "分镜音画对应\n（注意不要太长的台词内容对应太短促的画面，否则视频没法做。\n一般台词五个字对应视频时长一秒钟，宁可画面丰富些，也别台词太多。）"
+    },
+    {
+      "cell": "L1",
+      "row": 1,
+      "column": "L",
+      "value": "人物需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）\n（若有多人，每个人的信息在表格内单起一行。）"
+    },
+    {
+      "cell": "T1",
+      "row": 1,
+      "column": "T",
+      "value": "场景需求\n（如果跟上个分镜相同，可以直接写“同上”）"
+    },
+    {
+      "cell": "AE1",
+      "row": 1,
+      "column": "AE",
+      "value": "道具需求\n（如果跟上/下个分镜相同，可以直接写“同上/下”）"
+    },
+    {
+      "cell": "G2",
+      "row": 2,
+      "column": "G",
+      "value": "分镜画面内容"
+    },
+    {
+      "cell": "H2",
+      "row": 2,
+      "column": "H",
+      "value": "分镜匹配旁白"
+    },
+    {
+      "cell": "I2",
+      "row": 2,
+      "column": "I",
+      "value": "分镜匹配独白"
+    },
+    {
+      "cell": "J2",
+      "row": 2,
+      "column": "J",
+      "value": "分镜匹配对话"
+    },
+    {
+      "cell": "K2",
+      "row": 2,
+      "column": "K",
+      "value": "分镜匹配贴片文案\n（人物字号、地名、诗句上屏等）"
+    },
+    {
+      "cell": "L2",
+      "row": 2,
+      "column": "L",
+      "value": "姓名、字号\n（第一次出现时黄底）"
+    },
+    {
+      "cell": "M2",
+      "row": 2,
+      "column": "M",
+      "value": "所处朝代"
+    },
+    {
+      "cell": "N2",
+      "row": 2,
+      "column": "N",
+      "value": "身份"
+    },
+    {
+      "cell": "O2",
+      "row": 2,
+      "column": "O",
+      "value": "年龄"
+    },
+    {
+      "cell": "P2",
+      "row": 2,
+      "column": "P",
+      "value": "衣着\n（服饰制式、色彩、配饰细节）"
+    },
+    {
+      "cell": "R2",
+      "row": 2,
+      "column": "R",
+      "value": "神态"
+    },
+    {
+      "cell": "S2",
+      "row": 2,
+      "column": "S",
+      "value": "体态"
+    },
+    {
+      "cell": "T2",
+      "row": 2,
+      "column": "T",
+      "value": "景别"
+    },
+    {
+      "cell": "U2",
+      "row": 2,
+      "column": "U",
+      "value": "光线"
+    },
+    {
+      "cell": "V2",
+      "row": 2,
+      "column": "V",
+      "value": "室内室外"
+    },
+    {
+      "cell": "W2",
+      "row": 2,
+      "column": "W",
+      "value": "季节"
+    },
+    {
+      "cell": "X2",
+      "row": 2,
+      "column": "X",
+      "value": "氛围"
+    },
+    {
+      "cell": "Y2",
+      "row": 2,
+      "column": "Y",
+      "value": "建筑\n（若有，室内描述内景需求，室外描述外景需求，最好标明制式）"
+    },
+    {
+      "cell": "AA2",
+      "row": 2,
+      "column": "AA",
+      "value": "山水\n（若有，最好标明参考地）"
+    },
+    {
+      "cell": "AC2",
+      "row": 2,
+      "column": "AC",
+      "value": "动植物\n（若有，最好声明物种）"
+    },
+    {
+      "cell": "AE2",
+      "row": 2,
+      "column": "AE",
+      "value": "交通工具"
+    },
+    {
+      "cell": "AG2",
+      "row": 2,
+      "column": "AG",
+      "value": "生活用品"
+    },
+    {
+      "cell": "AI2",
+      "row": 2,
+      "column": "AI",
+      "value": "文具"
+    },
+    {
+      "cell": "AK2",
+      "row": 2,
+      "column": "AK",
+      "value": "工农商生产工具"
+    },
+    {
+      "cell": "AM2",
+      "row": 2,
+      "column": "AM",
+      "value": "文玩摆件"
+    },
+    {
+      "cell": "AO2",
+      "row": 2,
+      "column": "AO",
+      "value": "其他"
+    },
+    {
+      "cell": "P3",
+      "row": 3,
+      "column": "P",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Q3",
+      "row": 3,
+      "column": "Q",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "Y3",
+      "row": 3,
+      "column": "Y",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "Z3",
+      "row": 3,
+      "column": "Z",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AA3",
+      "row": 3,
+      "column": "AA",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AB3",
+      "row": 3,
+      "column": "AB",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AC3",
+      "row": 3,
+      "column": "AC",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AD3",
+      "row": 3,
+      "column": "AD",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AE3",
+      "row": 3,
+      "column": "AE",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AF3",
+      "row": 3,
+      "column": "AF",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AG3",
+      "row": 3,
+      "column": "AG",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AH3",
+      "row": 3,
+      "column": "AH",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AI3",
+      "row": 3,
+      "column": "AI",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AJ3",
+      "row": 3,
+      "column": "AJ",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AK3",
+      "row": 3,
+      "column": "AK",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AL3",
+      "row": 3,
+      "column": "AL",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AM3",
+      "row": 3,
+      "column": "AM",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AN3",
+      "row": 3,
+      "column": "AN",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "AO3",
+      "row": 3,
+      "column": "AO",
+      "value": "需求\n（脚本作者）"
+    },
+    {
+      "cell": "AP3",
+      "row": 3,
+      "column": "AP",
+      "value": "资产\n（文博专家）"
+    },
+    {
+      "cell": "A4",
+      "row": 4,
+      "column": "A",
+      "value": "曹操北征乌桓经过"
+    },
+    {
+      "cell": "B4",
+      "row": 4,
+      "column": "B",
+      "value": "一"
+    },
+    {
+      "cell": "C4",
+      "row": 4,
+      "column": "C",
+      "value": "曹操背景与当时形势"
+    },
+    {
+      "cell": "D4",
+      "row": 4,
+      "column": "D",
+      "value": "1.曹操看当前战局图（思考北征乌桓）\n2.曹操发迹关键节点（平定黄巾之乱、挟天子以令诸侯、官渡之战最重要）\n（目前约35s）"
+    },
+    {
+      "cell": "E4",
+      "row": 4,
+      "column": "E",
+      "value": "一-1"
+    },
+    {
+      "cell": "G4",
+      "row": 4,
+      "column": "G",
+      "value": "曹操穿汉朝官服坐于书案前，面前是一幅展开的东汉末年疆域图，用暗红色标注曹操控制的北方区域，再北的乌桓势力突出几个关隘点，地图上用其他颜色标注蜀汉、东吴势力范围。曹操凝视地图，皱眉思考。"
+    },
+    {
+      "cell": "H4",
+      "row": 4,
+      "column": "H",
+      "value": "公元207年，曹操53岁，任司空，行车骑将军，已总揽汉朝军政十余年。"
+    },
+    {
+      "cell": "K4",
+      "row": 4,
+      "column": "K",
+      "value": "公元207年（东汉建安十二年）\n曹操\n司空（三公之一，总揽朝政）\n行车骑将军事（掌兵权）"
+    },
+    {
+      "cell": "L4",
+      "row": 4,
+      "column": "L",
+      "value": "曹操"
+    },
+    {
+      "cell": "M4",
+      "row": 4,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N4",
+      "row": 4,
+      "column": "N",
+      "value": "司空"
+    },
+    {
+      "cell": "O4",
+      "row": 4,
+      "column": "O",
+      "value": "53"
+    },
+    {
+      "cell": "P4",
+      "row": 4,
+      "column": "P",
+      "value": "曹操作为司空和“代理大将军”的官服（注：左文右武）"
+    },
+    {
+      "cell": "R4",
+      "row": 4,
+      "column": "R",
+      "value": "严肃"
+    },
+    {
+      "cell": "T4",
+      "row": 4,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U4",
+      "row": 4,
+      "column": "U",
+      "value": "傍晚"
+    },
+    {
+      "cell": "V4",
+      "row": 4,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "X4",
+      "row": 4,
+      "column": "X",
+      "value": "压抑"
+    },
+    {
+      "cell": "AO4",
+      "row": 4,
+      "column": "AO",
+      "value": "公元207年，东汉疆域图，标注曹操、蜀汉、东吴、乌桓势力位置及桓势力的几个关隘点"
+    },
+    {
+      "cell": "E5",
+      "row": 5,
+      "column": "E",
+      "value": "一-2"
+    },
+    {
+      "cell": "G5",
+      "row": 5,
+      "column": "G",
+      "value": "淡出表示回顾过去。黄巾军起义的战场画面（农民军旗帜、烽火），曹操着甲胄、骑战马的武将形象（“骑都尉”身份），战场作战特写。"
+    },
+    {
+      "cell": "H5",
+      "row": 5,
+      "column": "H",
+      "value": "曹操20岁时举孝廉进入仕途。30岁拜骑都尉，因镇压黄巾军起义有功，迁济南国相，开始统领一方军政。"
+    },
+    {
+      "cell": "K5",
+      "row": 5,
+      "column": "K",
+      "value": "公元184年，黄巾起义爆发"
+    },
+    {
+      "cell": "L5",
+      "row": 5,
+      "column": "L",
+      "value": "曹操\n黄巾军"
+    },
+    {
+      "cell": "M5",
+      "row": 5,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N5",
+      "row": 5,
+      "column": "N",
+      "value": "骑都尉\n普通士兵"
+    },
+    {
+      "cell": "O5",
+      "row": 5,
+      "column": "O",
+      "value": "30"
+    },
+    {
+      "cell": "P5",
+      "row": 5,
+      "column": "P",
+      "value": "东汉武将装束\n东汉普通士兵"
+    },
+    {
+      "cell": "R5",
+      "row": 5,
+      "column": "R",
+      "value": "昂扬"
+    },
+    {
+      "cell": "T5",
+      "row": 5,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U5",
+      "row": 5,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V5",
+      "row": 5,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "AC5",
+      "row": 5,
+      "column": "AC",
+      "value": "战马"
+    },
+    {
+      "cell": "E6",
+      "row": 6,
+      "column": "E",
+      "value": "一-3"
+    },
+    {
+      "cell": "G6",
+      "row": 6,
+      "column": "G",
+      "value": "关东联军大营，连营百里、军旗林立，各路诸侯兵马列阵集结。"
+    },
+    {
+      "cell": "H6",
+      "row": 6,
+      "column": "H",
+      "value": "随后的8年里，他参与讨伐董卓，"
+    },
+    {
+      "cell": "K6",
+      "row": 6,
+      "column": "K",
+      "value": "公元189年，董卓之乱\n公元190年，关东州郡起兵讨董卓"
+    },
+    {
+      "cell": "L6",
+      "row": 6,
+      "column": "L",
+      "value": "曹操"
+    },
+    {
+      "cell": "M6",
+      "row": 6,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "O6",
+      "row": 6,
+      "column": "O",
+      "value": "35-36"
+    },
+    {
+      "cell": "T6",
+      "row": 6,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U6",
+      "row": 6,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V6",
+      "row": 6,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "X6",
+      "row": 6,
+      "column": "X",
+      "value": "肃杀"
+    },
+    {
+      "cell": "Y6",
+      "row": 6,
+      "column": "Y",
+      "value": "军营（注：右图为清朝军营，故仅参考军营布局及军帐造型，士兵穿着不参考）"
+    },
+    {
+      "cell": "AO6",
+      "row": 6,
+      "column": "AO",
+      "value": "军旗"
+    },
+    {
+      "cell": "E7",
+      "row": 7,
+      "column": "E",
+      "value": "一-4"
+    },
+    {
+      "cell": "G7",
+      "row": 7,
+      "column": "G",
+      "value": "曹操位列诸侯阵列，策马立于军前，目视前方，虚影出现董卓乱政、洛阳动荡，张口吟《薤露行》片段。"
+    },
+    {
+      "cell": "J7",
+      "row": 7,
+      "column": "J",
+      "value": "曹操：贼臣持国柄，杀主灭宇京。（愤慨）"
+    },
+    {
+      "cell": "K7",
+      "row": 7,
+      "column": "K",
+      "value": "贼臣持国柄，杀主灭宇京。——曹操《薤xiè露行》"
+    },
+    {
+      "cell": "L7",
+      "row": 7,
+      "column": "L",
+      "value": "曹操"
+    },
+    {
+      "cell": "M7",
+      "row": 7,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N7",
+      "row": 7,
+      "column": "N",
+      "value": "奋武将军（联军表荐）"
+    },
+    {
+      "cell": "O7",
+      "row": 7,
+      "column": "O",
+      "value": "36"
+    },
+    {
+      "cell": "R7",
+      "row": 7,
+      "column": "R",
+      "value": "愤慨"
+    },
+    {
+      "cell": "W7",
+      "row": 7,
+      "column": "W",
+      "value": "仲春"
+    },
+    {
+      "cell": "E8",
+      "row": 8,
+      "column": "E",
+      "value": "一-5"
+    },
+    {
+      "cell": "G8",
+      "row": 8,
+      "column": "G",
+      "value": "百万青州黄巾南下攻入兖州破城、曹操率军苦战、曹操派兵夜袭、劫夺粮草补给等场景依次闪过"
+    },
+    {
+      "cell": "H8",
+      "row": 8,
+      "column": "H",
+      "value": "又平定青州百万黄巾叛乱，"
+    },
+    {
+      "cell": "K8",
+      "row": 8,
+      "column": "K",
+      "value": "公元192年，百万青州黄巾南下攻入兖州"
+    },
+    {
+      "cell": "L8",
+      "row": 8,
+      "column": "L",
+      "value": "曹操"
+    },
+    {
+      "cell": "M8",
+      "row": 8,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N8",
+      "row": 8,
+      "column": "N",
+      "value": "兖州牧（新任）"
+    },
+    {
+      "cell": "O8",
+      "row": 8,
+      "column": "O",
+      "value": "38"
+    },
+    {
+      "cell": "T8",
+      "row": 8,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U8",
+      "row": 8,
+      "column": "U",
+      "value": "深夜"
+    },
+    {
+      "cell": "V8",
+      "row": 8,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "AO8",
+      "row": 8,
+      "column": "AO",
+      "value": "粮草补给（运输状态）"
+    },
+    {
+      "cell": "E9",
+      "row": 9,
+      "column": "E",
+      "value": "一-6"
+    },
+    {
+      "cell": "G9",
+      "row": 9,
+      "column": "G",
+      "value": "曹操筛选精壮士卒整编军队，军士操练列阵、军容严整，铁骑整齐列队、气势磅礴。"
+    },
+    {
+      "cell": "H9",
+      "row": 9,
+      "column": "H",
+      "value": "收其精锐组建“青州兵”，实力与声望大涨。"
+    },
+    {
+      "cell": "K9",
+      "row": 9,
+      "column": "K",
+      "value": "青州兵"
+    },
+    {
+      "cell": "L9",
+      "row": 9,
+      "column": "L",
+      "value": "曹操"
+    },
+    {
+      "cell": "M9",
+      "row": 9,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N9",
+      "row": 9,
+      "column": "N",
+      "value": "兖州牧"
+    },
+    {
+      "cell": "O9",
+      "row": 9,
+      "column": "O",
+      "value": "38"
+    },
+    {
+      "cell": "P9",
+      "row": 9,
+      "column": "P",
+      "value": "青州兵服饰兵器"
+    },
+    {
+      "cell": "T9",
+      "row": 9,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U9",
+      "row": 9,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V9",
+      "row": 9,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "E11",
+      "row": 11,
+      "column": "E",
+      "value": "一-7"
+    },
+    {
+      "cell": "G11",
+      "row": 11,
+      "column": "G",
+      "value": "汉献帝车驾入许昌的场景（天子仪仗、群臣相迎，可参考最右列《迎帝都许》壁画）。汉献帝端坐于车驾之内，面容憔悴但强撑体面，缓缓抬起右手，对曹操做拱手致谢之礼，手微抖暴露内心的忐忑不安。曹操跪于车前，双手抱拳高举过头，行标准跪拜大礼，看上去十分忠厚谦恭，但嘴角低垂，透出有种志在必得的掌控感。"
+    },
+    {
+      "cell": "H11",
+      "row": 11,
+      "column": "H",
+      "value": "公元196年，42岁的曹操迎汉献帝迁都许昌，开始挟天子以令诸侯。"
+    },
+    {
+      "cell": "K11",
+      "row": 11,
+      "column": "K",
+      "value": "曹操从此开始“挟天子以令诸侯”"
+    },
+    {
+      "cell": "L11",
+      "row": 11,
+      "column": "L",
+      "value": "汉献帝刘协\n曹操"
+    },
+    {
+      "cell": "M11",
+      "row": 11,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N11",
+      "row": 11,
+      "column": "N",
+      "value": "没有实权的皇帝\n握有实权的将领"
+    },
+    {
+      "cell": "O11",
+      "row": 11,
+      "column": "O",
+      "value": "15\n42"
+    },
+    {
+      "cell": "P11",
+      "row": 11,
+      "column": "P",
+      "value": "汉献帝帝王服饰\n曹操将军服饰"
+    },
+    {
+      "cell": "R11",
+      "row": 11,
+      "column": "R",
+      "value": "汉献帝：面容憔悴\n曹操：嘴角低垂，透出有种志在必得的掌控感"
+    },
+    {
+      "cell": "S11",
+      "row": 11,
+      "column": "S",
+      "value": "汉献帝：端坐于车驾之内\n曹操：跪于车前，双手抱拳高举过头，行标准跪拜大礼"
+    },
+    {
+      "cell": "T11",
+      "row": 11,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U11",
+      "row": 11,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V11",
+      "row": 11,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "AE11",
+      "row": 11,
+      "column": "AE",
+      "value": "天子车驾（汉献帝）"
+    },
+    {
+      "cell": "AG11",
+      "row": 11,
+      "column": "AG",
+      "value": "礼仪姿势：汉献帝对曹操做拱手致谢之礼？"
+    },
+    {
+      "cell": "E13",
+      "row": 13,
+      "column": "E",
+      "value": "一-8"
+    },
+    {
+      "cell": "G13",
+      "row": 13,
+      "column": "G",
+      "value": "火光冲天的乌巢（曹操夜袭烧粮）；袁军溃败、旗帜倒地；曹操立马于战场上的剪影。"
+    },
+    {
+      "cell": "H13",
+      "row": 13,
+      "column": "H",
+      "value": "46岁官渡一战，曹操以少胜多击败袁绍大军——"
+    },
+    {
+      "cell": "K13",
+      "row": 13,
+      "column": "K",
+      "value": "公元200年，官渡之战"
+    },
+    {
+      "cell": "L13",
+      "row": 13,
+      "column": "L",
+      "value": "曹操"
+    },
+    {
+      "cell": "M13",
+      "row": 13,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N13",
+      "row": 13,
+      "column": "N",
+      "value": "行车骑将军"
+    },
+    {
+      "cell": "O13",
+      "row": 13,
+      "column": "O",
+      "value": "46"
+    },
+    {
+      "cell": "P13",
+      "row": 13,
+      "column": "P",
+      "value": "骑战马的曹操"
+    },
+    {
+      "cell": "T13",
+      "row": 13,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U13",
+      "row": 13,
+      "column": "U",
+      "value": "深夜"
+    },
+    {
+      "cell": "V13",
+      "row": 13,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "E14",
+      "row": 14,
+      "column": "E",
+      "value": "一-9"
+    },
+    {
+      "cell": "G14",
+      "row": 14,
+      "column": "G",
+      "value": "画面渐变为东汉末年北方疆域图（曹操开场看的那幅地图）——暗红色标注曹操已控制的区域（占北方大部），东北角辽西一带用闪烁的红点或战马标注“乌桓”，暗示威胁仍在。"
+    },
+    {
+      "cell": "H14",
+      "row": 14,
+      "column": "H",
+      "value": "至此，北方大半已被其收入囊中，但更北的威胁并未彻底消除。"
+    },
+    {
+      "cell": "L14",
+      "row": 14,
+      "column": "L",
+      "value": "曹操"
+    },
+    {
+      "cell": "M14",
+      "row": 14,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N14",
+      "row": 14,
+      "column": "N",
+      "value": "司空"
+    },
+    {
+      "cell": "O14",
+      "row": 14,
+      "column": "O",
+      "value": "53"
+    },
+    {
+      "cell": "P14",
+      "row": 14,
+      "column": "P",
+      "value": "曹操作为司空和“代理大将军”的常服"
+    },
+    {
+      "cell": "R14",
+      "row": 14,
+      "column": "R",
+      "value": "严肃"
+    },
+    {
+      "cell": "T14",
+      "row": 14,
+      "column": "T",
+      "value": "特写"
+    },
+    {
+      "cell": "U14",
+      "row": 14,
+      "column": "U",
+      "value": "傍晚"
+    },
+    {
+      "cell": "V14",
+      "row": 14,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "AO14",
+      "row": 14,
+      "column": "AO",
+      "value": "东汉末年北方疆域图，此时曹操已经控制的区域发生变化。"
+    },
+    {
+      "cell": "B15",
+      "row": 15,
+      "column": "B",
+      "value": "二"
+    },
+    {
+      "cell": "C15",
+      "row": 15,
+      "column": "C",
+      "value": "力排众议准备出征"
+    },
+    {
+      "cell": "D15",
+      "row": 15,
+      "column": "D",
+      "value": "1.曹操的军事判断力\n2.郭嘉的作用\n（约45s）"
+    },
+    {
+      "cell": "E15",
+      "row": 15,
+      "column": "E",
+      "value": "二-1"
+    },
+    {
+      "cell": "G15",
+      "row": 15,
+      "column": "G",
+      "value": "从曹操地图上标注乌桓的点放大成为乌桓大帐场景（转场衔接）。大帐内，蹋顿（魁梧、皮帽、胡须）接见袁尚、袁熙，双方握手结盟，地图上箭头从乌桓指向中原。"
+    },
+    {
+      "cell": "H15",
+      "row": 15,
+      "column": "H",
+      "value": "袁绍的两个儿子袁尚、袁熙逃到了乌桓，与乌桓首领蹋顿勾结，随时可能卷土重来。"
+    },
+    {
+      "cell": "K15",
+      "row": 15,
+      "column": "K",
+      "value": "公元207年，乌桓大帐"
+    },
+    {
+      "cell": "L15",
+      "row": 15,
+      "column": "L",
+      "value": "袁尚\n袁熙\n蹋顿"
+    },
+    {
+      "cell": "M15",
+      "row": 15,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N15",
+      "row": 15,
+      "column": "N",
+      "value": "袁绍第三子\n袁绍次子\n辽西乌桓首领"
+    },
+    {
+      "cell": "O15",
+      "row": 15,
+      "column": "O",
+      "value": "约27\n约31\n约40"
+    },
+    {
+      "cell": "P15",
+      "row": 15,
+      "column": "P",
+      "value": "汉人服饰\n乌桓首领服饰"
+    },
+    {
+      "cell": "T15",
+      "row": 15,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U15",
+      "row": 15,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V15",
+      "row": 15,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "Y15",
+      "row": 15,
+      "column": "Y",
+      "value": "乌桓大帐外景、内景都需要。（注：仅参考大帐造型，士兵穿着。兵器及军旗均不参考）"
+    },
+    {
+      "cell": "E16",
+      "row": 16,
+      "column": "E",
+      "value": "二-2"
+    },
+    {
+      "cell": "G16",
+      "row": 16,
+      "column": "G",
+      "value": "军帐议事场景：曹操在军帐中猛地站起，手指北方，神色果决。"
+    },
+    {
+      "cell": "H16",
+      "row": 16,
+      "column": "H",
+      "value": "曹操做了一个让所有人都觉得疯狂的决定——"
+    },
+    {
+      "cell": "L16",
+      "row": 16,
+      "column": "L",
+      "value": "曹操"
+    },
+    {
+      "cell": "M16",
+      "row": 16,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N16",
+      "row": 16,
+      "column": "N",
+      "value": "司空"
+    },
+    {
+      "cell": "O16",
+      "row": 16,
+      "column": "O",
+      "value": "53"
+    },
+    {
+      "cell": "P16",
+      "row": 16,
+      "column": "P",
+      "value": "将军服饰"
+    },
+    {
+      "cell": "T16",
+      "row": 16,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U16",
+      "row": 16,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V16",
+      "row": 16,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "Y16",
+      "row": 16,
+      "column": "Y",
+      "value": "曹操军帐内景（注：仅参考大帐造型，不参考画面中的人物）"
+    },
+    {
+      "cell": "AG16",
+      "row": 16,
+      "column": "AG",
+      "value": "军帐内桌、榻"
+    },
+    {
+      "cell": "E17",
+      "row": 17,
+      "column": "E",
+      "value": "二-3"
+    },
+    {
+      "cell": "G17",
+      "row": 17,
+      "column": "G",
+      "value": "军帐议事场景：曹操高坐主位，神色坚定地宣布决定。两侧将领们交头接耳、面露难色。"
+    },
+    {
+      "cell": "J17",
+      "row": 17,
+      "column": "J",
+      "value": "曹操：“吾意已决，亲征乌桓！ ”"
+    },
+    {
+      "cell": "R17",
+      "row": 17,
+      "column": "R",
+      "value": "坚定"
+    },
+    {
+      "cell": "T17",
+      "row": 17,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U17",
+      "row": 17,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V17",
+      "row": 17,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "X17",
+      "row": 17,
+      "column": "X",
+      "value": "紧张"
+    },
+    {
+      "cell": "E18",
+      "row": 18,
+      "column": "E",
+      "value": "二-4"
+    },
+    {
+      "cell": "G18",
+      "row": 18,
+      "column": "G",
+      "value": "两位代表拱手进谏，其他人附和。多数将领们反对，或摇头，或低头不应，或神色焦虑。"
+    },
+    {
+      "cell": "J18",
+      "row": 18,
+      "column": "J",
+      "value": "将领甲：“乌桓路远地险，大军深入，难有胜算！”\n将领乙：“刘备已投刘表，若趁机偷袭许都，后果不堪设想！”\n（其他人窸窸窣窣反对声）"
+    },
+    {
+      "cell": "L18",
+      "row": 18,
+      "column": "L",
+      "value": "将领甲\n将领乙"
+    },
+    {
+      "cell": "M18",
+      "row": 18,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N18",
+      "row": 18,
+      "column": "N",
+      "value": "军队将领"
+    },
+    {
+      "cell": "O18",
+      "row": 18,
+      "column": "O",
+      "value": "约30"
+    },
+    {
+      "cell": "P18",
+      "row": 18,
+      "column": "P",
+      "value": "军队将领服饰"
+    },
+    {
+      "cell": "R18",
+      "row": 18,
+      "column": "R",
+      "value": "焦虑"
+    },
+    {
+      "cell": "T18",
+      "row": 18,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U18",
+      "row": 18,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V18",
+      "row": 18,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "E19",
+      "row": 19,
+      "column": "E",
+      "value": "二-5"
+    },
+    {
+      "cell": "G19",
+      "row": 19,
+      "column": "G",
+      "value": "曹操沉默，目光转向右侧——年轻的郭嘉（面色苍白，病容）缓缓站起。镜头缓缓推向角落——郭嘉（面色苍白、身形消瘦、病容）缓缓从众人身后站起，咳嗽一声。献计北征，曹操采纳。"
+    },
+    {
+      "cell": "J19",
+      "row": 19,
+      "column": "J",
+      "value": "郭嘉：“公虽威震天下，胡恃其远，必不设备。因其无备，卒然击之，可破灭也。 ”\n曹操：“就依奉孝之言！ ”"
+    },
+    {
+      "cell": "K19",
+      "row": 19,
+      "column": "K",
+      "value": "郭嘉，谋士"
+    },
+    {
+      "cell": "L19",
+      "row": 19,
+      "column": "L",
+      "value": "郭嘉"
+    },
+    {
+      "cell": "M19",
+      "row": 19,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N19",
+      "row": 19,
+      "column": "N",
+      "value": "曹军祭酒"
+    },
+    {
+      "cell": "O19",
+      "row": 19,
+      "column": "O",
+      "value": "约37"
+    },
+    {
+      "cell": "P19",
+      "row": 19,
+      "column": "P",
+      "value": "曹军祭酒服饰"
+    },
+    {
+      "cell": "R19",
+      "row": 19,
+      "column": "R",
+      "value": "病容"
+    },
+    {
+      "cell": "S19",
+      "row": 19,
+      "column": "S",
+      "value": "瘦弱"
+    },
+    {
+      "cell": "T19",
+      "row": 19,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U19",
+      "row": 19,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V19",
+      "row": 19,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "E20",
+      "row": 20,
+      "column": "E",
+      "value": "二-6"
+    },
+    {
+      "cell": "G20",
+      "row": 20,
+      "column": "G",
+      "value": "曹军旗帜在风中猎猎作响，骑兵列队出发。"
+    },
+    {
+      "cell": "H20",
+      "row": 20,
+      "column": "H",
+      "value": "曹操最终采纳了郭嘉的建议——轻装突袭，千里奔袭。"
+    },
+    {
+      "cell": "K20",
+      "row": 20,
+      "column": "K",
+      "value": "公元207年五月·出征"
+    },
+    {
+      "cell": "T20",
+      "row": 20,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U20",
+      "row": 20,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V20",
+      "row": 20,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "B21",
+      "row": 21,
+      "column": "B",
+      "value": "三"
+    },
+    {
+      "cell": "C21",
+      "row": 21,
+      "column": "C",
+      "value": "出师不利凿山开路"
+    },
+    {
+      "cell": "D21",
+      "row": 21,
+      "column": "D",
+      "value": "1.田畴献计\n2.曹操的魄力\n（约80s）"
+    },
+    {
+      "cell": "E21",
+      "row": 21,
+      "column": "E",
+      "value": "三-1"
+    },
+    {
+      "cell": "G21",
+      "row": 21,
+      "column": "G",
+      "value": "军队行军场景——旗帜在雨中湿透垂下，车轮陷在泥泞中。"
+    },
+    {
+      "cell": "H21",
+      "row": 21,
+      "column": "H",
+      "value": "但曹操的出征并不顺利。出征当月，曹操率军到达无终。然而七月连日大雨，傍海大道被洪水淹没，大军寸步难行。"
+    },
+    {
+      "cell": "T21",
+      "row": 21,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U21",
+      "row": 21,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V21",
+      "row": 21,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "AE21",
+      "row": 21,
+      "column": "AE",
+      "value": "军队行军途中的车（要有车轮图）"
+    },
+    {
+      "cell": "E22",
+      "row": 22,
+      "column": "E",
+      "value": "三-2"
+    },
+    {
+      "cell": "G22",
+      "row": 22,
+      "column": "G",
+      "value": "再转向俯拍大军困在雨中的全景——帐篷连绵，雨水如注，画面色调灰暗压抑，配雨声和雷声。士兵们坐在雨中，面色疲惫、眼神空洞；粮草车上的粮袋逐渐见底。"
+    },
+    {
+      "cell": "H22",
+      "row": 22,
+      "column": "H",
+      "value": "数万人困在雨中，粮草将尽，士气低落。"
+    },
+    {
+      "cell": "T22",
+      "row": 22,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U22",
+      "row": 22,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V22",
+      "row": 22,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "AE22",
+      "row": 22,
+      "column": "AE",
+      "value": "粮草车"
+    },
+    {
+      "cell": "AO22",
+      "row": 22,
+      "column": "AO",
+      "value": "粮草袋"
+    },
+    {
+      "cell": "E23",
+      "row": 23,
+      "column": "E",
+      "value": "三-3"
+    },
+    {
+      "cell": "G23",
+      "row": 23,
+      "column": "G",
+      "value": "曹操独立帐中，背对镜头，手按桌案，沉默良久。烛光摇曳，映出他紧锁的眉头。"
+    },
+    {
+      "cell": "I23",
+      "row": 23,
+      "column": "I",
+      "value": "曹操：难道真的要无功而返？"
+    },
+    {
+      "cell": "T23",
+      "row": 23,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U23",
+      "row": 23,
+      "column": "U",
+      "value": "傍晚"
+    },
+    {
+      "cell": "V23",
+      "row": 23,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "AG23",
+      "row": 23,
+      "column": "AG",
+      "value": "烛台"
+    },
+    {
+      "cell": "E24",
+      "row": 24,
+      "column": "E",
+      "value": "三-4"
+    },
+    {
+      "cell": "G24",
+      "row": 24,
+      "column": "G",
+      "value": "军帐中，田畴走入帐内，向曹操拱手行礼后献上计策。"
+    },
+    {
+      "cell": "H24",
+      "row": 24,
+      "column": "H",
+      "value": "此时，随军谋士田畴站了出来。（对话前）"
+    },
+    {
+      "cell": "J24",
+      "row": 24,
+      "column": "J",
+      "value": "田畴：“傍海大道已为雨水所阻。还有一路——出卢龙塞，穿燕山，直捣柳城。虽荒废近两百年，但有小路可走。愿为主公引路。”\n曹操：“好！ ”（毫不犹豫）"
+    },
+    {
+      "cell": "K24",
+      "row": 24,
+      "column": "K",
+      "value": "田畴，谋士"
+    },
+    {
+      "cell": "L24",
+      "row": 24,
+      "column": "L",
+      "value": "田畴"
+    },
+    {
+      "cell": "M24",
+      "row": 24,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N24",
+      "row": 24,
+      "column": "N",
+      "value": "谋士"
+    },
+    {
+      "cell": "O24",
+      "row": 24,
+      "column": "O",
+      "value": "约37"
+    },
+    {
+      "cell": "T24",
+      "row": 24,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U24",
+      "row": 24,
+      "column": "U",
+      "value": "傍晚"
+    },
+    {
+      "cell": "V24",
+      "row": 24,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "E25",
+      "row": 25,
+      "column": "E",
+      "value": "三-5"
+    },
+    {
+      "cell": "G25",
+      "row": 25,
+      "column": "G",
+      "value": "田畴凑近曹操低声耳语，做“撤军”手势。曹操目光一亮，微笑点头。"
+    },
+    {
+      "cell": "H25",
+      "row": 25,
+      "column": "H",
+      "value": "田畴还献上一计——佯装撤军，麻痹敌人。曹操欣然采纳。"
+    },
+    {
+      "cell": "T25",
+      "row": 25,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U25",
+      "row": 25,
+      "column": "U",
+      "value": "傍晚"
+    },
+    {
+      "cell": "V25",
+      "row": 25,
+      "column": "V",
+      "value": "室内"
+    },
+    {
+      "cell": "E26",
+      "row": 26,
+      "column": "E",
+      "value": "三-6"
+    },
+    {
+      "cell": "G26",
+      "row": 26,
+      "column": "G",
+      "value": "士兵们在路边竖起一块大木牌，曹操亲自提笔书写。木牌特写——显示隶书“方今暑夏 道路不通 且俟秋冬 乃复进军”字样。"
+    },
+    {
+      "cell": "H26",
+      "row": 26,
+      "column": "H",
+      "value": "他在路边立了一块大木牌，上面写着道路不通、秋冬再行军的信息。"
+    },
+    {
+      "cell": "K26",
+      "row": 26,
+      "column": "K",
+      "value": "（木牌上文字）方今暑夏 道路不通 且俟秋冬 乃复进军"
+    },
+    {
+      "cell": "T26",
+      "row": 26,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U26",
+      "row": 26,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V26",
+      "row": 26,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "AM26",
+      "row": 26,
+      "column": "AM",
+      "value": "东汉时期隶书字体参考"
+    },
+    {
+      "cell": "AO26",
+      "row": 26,
+      "column": "AO",
+      "value": "“署大木表于水侧路傍曰：‘方今夏暑，道路不通，且俟秋冬，乃复进军’”中“大木”样式、字体"
+    },
+    {
+      "cell": "E27",
+      "row": 27,
+      "column": "E",
+      "value": "三-7"
+    },
+    {
+      "cell": "G27",
+      "row": 27,
+      "column": "G",
+      "value": "乌桓探子看到木牌，转身飞马回报；乌桓大帐内，蹋顿放松地大笑，守卫随之撤减。"
+    },
+    {
+      "cell": "H27",
+      "row": 27,
+      "column": "H",
+      "value": "乌桓的探子看到后，果然以为曹军已经撤退，放松了戒备。"
+    },
+    {
+      "cell": "T27",
+      "row": 27,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U27",
+      "row": 27,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V27",
+      "row": 27,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "E28",
+      "row": 28,
+      "column": "E",
+      "value": "三-8"
+    },
+    {
+      "cell": "G28",
+      "row": 28,
+      "column": "G",
+      "value": "曹操令田畴为向导，引军出卢龙塞。大军调转方向，向卢龙塞进发——旗帜重新扬起，士兵们步伐坚定。"
+    },
+    {
+      "cell": "H28",
+      "row": 28,
+      "column": "H",
+      "value": "而此时的曹军，正在与时间赛跑。"
+    },
+    {
+      "cell": "T28",
+      "row": 28,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U28",
+      "row": 28,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V28",
+      "row": 28,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "E29",
+      "row": 29,
+      "column": "E",
+      "value": "三-9"
+    },
+    {
+      "cell": "G29",
+      "row": 29,
+      "column": "G",
+      "value": "大军行进过程中，斥候策马而至，翻身跪报道路狭窄无法前进，曹操略一思索，号令“堑山堙谷”，扬鞭指前。"
+    },
+    {
+      "cell": "J29",
+      "row": 29,
+      "column": "J",
+      "value": "斥候兵：丞相，前方道路狭小，车马无法通过！\n曹操：传令全军——凿山开路，填谷平壑！"
+    },
+    {
+      "cell": "K29",
+      "row": 29,
+      "column": "K",
+      "value": "斥候"
+    },
+    {
+      "cell": "L29",
+      "row": 29,
+      "column": "L",
+      "value": "斥候兵"
+    },
+    {
+      "cell": "M29",
+      "row": 29,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N29",
+      "row": 29,
+      "column": "N",
+      "value": "侦察兵"
+    },
+    {
+      "cell": "O29",
+      "row": 29,
+      "column": "O",
+      "value": "约30"
+    },
+    {
+      "cell": "T29",
+      "row": 29,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U29",
+      "row": 29,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V29",
+      "row": 29,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "E30",
+      "row": 30,
+      "column": "E",
+      "value": "三-10"
+    },
+    {
+      "cell": "G30",
+      "row": 30,
+      "column": "G",
+      "value": "士兵们在荒山中挥锄凿山、填平山谷——“堑山堙谷”的动画示意（山石崩裂、道路在绝壁间延伸）。\n特写：士兵干裂的嘴唇、磨破的手掌、疲惫但坚毅的眼神。曹操下马步行，与士兵一同翻山越岭。"
+    },
+    {
+      "cell": "H30",
+      "row": 30,
+      "column": "H",
+      "value": "军队硬生生在荒山野岭中开出一条路来，"
+    },
+    {
+      "cell": "K30",
+      "row": 30,
+      "column": "K",
+      "value": "堑山堙谷五百余里。——《魏书·武帝纪》"
+    },
+    {
+      "cell": "T30",
+      "row": 30,
+      "column": "T",
+      "value": "特写"
+    },
+    {
+      "cell": "U30",
+      "row": 30,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V30",
+      "row": 30,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "E31",
+      "row": 31,
+      "column": "E",
+      "value": "三-10"
+    },
+    {
+      "cell": "G31",
+      "row": 31,
+      "column": "G",
+      "value": "地图动画——代表曹军的红色箭头沿着“卢龙塞→白檀→平冈→柳城”的路线推进。"
+    },
+    {
+      "cell": "H31",
+      "row": 31,
+      "column": "H",
+      "value": "经卢龙塞、历平冈，直扑乌桓腹地柳城。"
+    },
+    {
+      "cell": "U31",
+      "row": 31,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "AO31",
+      "row": 31,
+      "column": "AO",
+      "value": "地图，展现曹军沿着“卢龙塞→白檀→平冈→柳城”推进的路线和节点。"
+    },
+    {
+      "cell": "B32",
+      "row": 32,
+      "column": "B",
+      "value": "四"
+    },
+    {
+      "cell": "C32",
+      "row": 32,
+      "column": "C",
+      "value": "攻其不备凯旋登山"
+    },
+    {
+      "cell": "D32",
+      "row": 32,
+      "column": "D",
+      "value": "1.曹操登高观察\n2.张辽冲锋\n（约60s）"
+    },
+    {
+      "cell": "E32",
+      "row": 32,
+      "column": "E",
+      "value": "四-1"
+    },
+    {
+      "cell": "G32",
+      "row": 32,
+      "column": "G",
+      "value": "接上一片段地图，动画标示——红色箭头抵达“白狼山”标注点，闪几下，距“柳城”仅咫尺之遥。"
+    },
+    {
+      "cell": "H32",
+      "row": 32,
+      "column": "H",
+      "value": "八月，曹军抵达白狼山，距柳城已不到二百里。"
+    },
+    {
+      "cell": "U32",
+      "row": 32,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "E33",
+      "row": 33,
+      "column": "E",
+      "value": "四-2"
+    },
+    {
+      "cell": "G33",
+      "row": 33,
+      "column": "G",
+      "value": "曹军翻过山脊，眼前的平原上乌桓骑兵漫山遍野——旌旗蔽日、战马嘶鸣。镜头从曹操的视角俯冲而下，展现敌军人数的压倒性优势。"
+    },
+    {
+      "cell": "H33",
+      "row": 33,
+      "column": "H",
+      "value": "乌桓单于蹋顿与袁尚、袁熙急忙率数万骑兵迎战。"
+    },
+    {
+      "cell": "L33",
+      "row": 33,
+      "column": "L",
+      "value": "乌桓骑兵"
+    },
+    {
+      "cell": "M33",
+      "row": 33,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N33",
+      "row": 33,
+      "column": "N",
+      "value": "普通骑兵"
+    },
+    {
+      "cell": "P33",
+      "row": 33,
+      "column": "P",
+      "value": "公元207年乌桓骑兵服饰、装备"
+    },
+    {
+      "cell": "T33",
+      "row": 33,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U33",
+      "row": 33,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V33",
+      "row": 33,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "E34",
+      "row": 34,
+      "column": "E",
+      "value": "四-3"
+    },
+    {
+      "cell": "G34",
+      "row": 34,
+      "column": "G",
+      "value": "快速扫过曹军将士的面孔——紧张、犹豫、握紧兵器的手微微发抖。"
+    },
+    {
+      "cell": "H34",
+      "row": 34,
+      "column": "H",
+      "value": "面对压倒性的人数优势，曹军前线将士们惶恐不安。"
+    },
+    {
+      "cell": "T34",
+      "row": 34,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U34",
+      "row": 34,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V34",
+      "row": 34,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "E35",
+      "row": 35,
+      "column": "E",
+      "value": "四-4"
+    },
+    {
+      "cell": "G35",
+      "row": 35,
+      "column": "G",
+      "value": "曹操策马登上高处，手搭凉棚远眺敌阵——镜头模拟曹操的视角：乌桓军旗帜歪斜、队形散乱、骑兵三三两两不成队列。曹操嘴角微扬。"
+    },
+    {
+      "cell": "H35",
+      "row": 35,
+      "column": "H",
+      "value": "而曹操并未惊慌，他登高远望，很快发现了乌桓军阵的破绽。"
+    },
+    {
+      "cell": "T35",
+      "row": 35,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U35",
+      "row": 35,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V35",
+      "row": 35,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "AO35",
+      "row": 35,
+      "column": "AO",
+      "value": "凉棚（曹操策马登上高处，手搭凉棚远眺敌阵）"
+    },
+    {
+      "cell": "E36",
+      "row": 36,
+      "column": "E",
+      "value": "四-5"
+    },
+    {
+      "cell": "G36",
+      "row": 36,
+      "column": "G",
+      "value": "曹操目光如炬，缓缓拔出腰间佩剑。"
+    },
+    {
+      "cell": "J36",
+      "row": 36,
+      "column": "J",
+      "value": "曹操（目光如电，沉声）：“其军仓促集结，兵阵散乱——须速速出击，攻其不备！ ”"
+    },
+    {
+      "cell": "T36",
+      "row": 36,
+      "column": "T",
+      "value": "特写"
+    },
+    {
+      "cell": "U36",
+      "row": 36,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V36",
+      "row": 36,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "AO36",
+      "row": 36,
+      "column": "AO",
+      "value": "东汉，曹操佩剑（注：图左为剑，图右为剑鞘及剑具）"
+    },
+    {
+      "cell": "E37",
+      "row": 37,
+      "column": "E",
+      "value": "四-6"
+    },
+    {
+      "cell": "G37",
+      "row": 37,
+      "column": "G",
+      "value": "曹操将手中帅旗郑重交予张辽——特写：帅旗在风中猎猎展开。张辽接旗，翻身上马，目光决绝，随后高举帅旗，率骑兵从山坡上俯冲而下——镜头跟随冲锋的骑兵，尘土飞扬、马蹄声如雷。"
+    },
+    {
+      "cell": "J37",
+      "row": 37,
+      "column": "J",
+      "value": "曹操：“击之！ ”\n张辽（举旗高呼）：“随我来——冲！ ”"
+    },
+    {
+      "cell": "K37",
+      "row": 37,
+      "column": "K",
+      "value": "张辽"
+    },
+    {
+      "cell": "L37",
+      "row": 37,
+      "column": "L",
+      "value": "张辽"
+    },
+    {
+      "cell": "M37",
+      "row": 37,
+      "column": "M",
+      "value": "东汉"
+    },
+    {
+      "cell": "N37",
+      "row": 37,
+      "column": "N",
+      "value": "荡寇将军"
+    },
+    {
+      "cell": "O37",
+      "row": 37,
+      "column": "O",
+      "value": "约38"
+    },
+    {
+      "cell": "P37",
+      "row": 37,
+      "column": "P",
+      "value": "曹军帅旗样式"
+    },
+    {
+      "cell": "T37",
+      "row": 37,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U37",
+      "row": 37,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V37",
+      "row": 37,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "AO37",
+      "row": 37,
+      "column": "AO",
+      "value": "曹操手中的帅旗"
+    },
+    {
+      "cell": "E38",
+      "row": 38,
+      "column": "E",
+      "value": "四-7"
+    },
+    {
+      "cell": "G38",
+      "row": 38,
+      "column": "G",
+      "value": "曹军骑兵如利刃般插入乌桓阵中——乌桓军旗纷纷倒下、士兵四散奔逃。"
+    },
+    {
+      "cell": "H38",
+      "row": 38,
+      "column": "H",
+      "value": "张辽率先锋骑兵直冲敌阵，乌桓军猝不及防，瞬间崩溃。"
+    },
+    {
+      "cell": "T38",
+      "row": 38,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U38",
+      "row": 38,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V38",
+      "row": 38,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "E39",
+      "row": 39,
+      "column": "E",
+      "value": "四-8"
+    },
+    {
+      "cell": "G39",
+      "row": 39,
+      "column": "G",
+      "value": "特写——张辽在乱军之中与蹋顿交手，长刀将其斩于马下。"
+    },
+    {
+      "cell": "H39",
+      "row": 39,
+      "column": "H",
+      "value": "蹋顿被当场斩杀，"
+    },
+    {
+      "cell": "T39",
+      "row": 39,
+      "column": "T",
+      "value": "特写"
+    },
+    {
+      "cell": "U39",
+      "row": 39,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V39",
+      "row": 39,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "AO39",
+      "row": 39,
+      "column": "AO",
+      "value": "曹操阵营将领所持长刀"
+    },
+    {
+      "cell": "E40",
+      "row": 40,
+      "column": "E",
+      "value": "四-9"
+    },
+    {
+      "cell": "G40",
+      "row": 40,
+      "column": "G",
+      "value": "全景——乌桓士兵纷纷弃械跪地投降，漫山遍野都是降兵。"
+    },
+    {
+      "cell": "H40",
+      "row": 40,
+      "column": "H",
+      "value": "胡、汉降者二十余万。"
+    },
+    {
+      "cell": "T40",
+      "row": 40,
+      "column": "T",
+      "value": "广角"
+    },
+    {
+      "cell": "U40",
+      "row": 40,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V40",
+      "row": 40,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "AO40",
+      "row": 40,
+      "column": "AO",
+      "value": "乌桓士兵用的兵器"
+    },
+    {
+      "cell": "E41",
+      "row": 41,
+      "column": "E",
+      "value": "四-10"
+    },
+    {
+      "cell": "G41",
+      "row": 41,
+      "column": "G",
+      "value": "曹军旌旗飘扬、队列整齐地行进在回师路上。（画面色调从战场的暗红转为秋日的暖金）"
+    },
+    {
+      "cell": "H41",
+      "row": 41,
+      "column": "H",
+      "value": "公元207年秋，曹操率军凯旋。"
+    },
+    {
+      "cell": "T41",
+      "row": 41,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U41",
+      "row": 41,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V41",
+      "row": 41,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "E42",
+      "row": 42,
+      "column": "E",
+      "value": "四-11"
+    },
+    {
+      "cell": "G42",
+      "row": 42,
+      "column": "G",
+      "value": "曹操独立于碣石山巅，面朝大海——全景镜头缓缓拉远：山、海、天在远方融为一体。"
+    },
+    {
+      "cell": "H42",
+      "row": 42,
+      "column": "H",
+      "value": "途中，他登上了丽城西南的碣石山。"
+    },
+    {
+      "cell": "T42",
+      "row": 42,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U42",
+      "row": 42,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V42",
+      "row": 42,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "E43",
+      "row": 43,
+      "column": "E",
+      "value": "四-12"
+    },
+    {
+      "cell": "G43",
+      "row": 43,
+      "column": "G",
+      "value": "秋风拂过曹操的衣袍和须发，他的目光望向远方海天之际。"
+    },
+    {
+      "cell": "H43",
+      "row": 43,
+      "column": "H",
+      "value": "萧瑟秋风中，53岁的曹操，望着吞吐日月的大海，写下了千古名篇—— 《观沧海》 。"
+    },
+    {
+      "cell": "T43",
+      "row": 43,
+      "column": "T",
+      "value": "特写"
+    },
+    {
+      "cell": "U43",
+      "row": 43,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V43",
+      "row": 43,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "B44",
+      "row": 44,
+      "column": "B",
+      "value": "五"
+    },
+    {
+      "cell": "C44",
+      "row": 44,
+      "column": "C",
+      "value": "《观沧海》朗诵+背景、字幕动画"
+    },
+    {
+      "cell": "D44",
+      "row": 44,
+      "column": "D",
+      "value": "朗读的二二节奏\n（约20s）"
+    },
+    {
+      "cell": "E44",
+      "row": 44,
+      "column": "E",
+      "value": "五-1"
+    },
+    {
+      "cell": "G44",
+      "row": 44,
+      "column": "G",
+      "value": "全诗字幕逐行浮现（手写隶书），配合雄浑苍凉的画外音吟诵。背景画面建议长镜头，随诗句移动焦点。\n曹操踏上三面临海的碣石山，抬头视线往向大海。"
+    },
+    {
+      "cell": "J44",
+      "row": 44,
+      "column": "J",
+      "value": "曹操：东临碣石，以观沧海。"
+    },
+    {
+      "cell": "K44",
+      "row": 44,
+      "column": "K",
+      "value": "东临碣石，以观沧海。"
+    },
+    {
+      "cell": "R44",
+      "row": 44,
+      "column": "R",
+      "value": "带有统帅威严"
+    },
+    {
+      "cell": "T44",
+      "row": 44,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U44",
+      "row": 44,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V44",
+      "row": 44,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W44",
+      "row": 44,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "X44",
+      "row": 44,
+      "column": "X",
+      "value": "苍茫"
+    },
+    {
+      "cell": "AA44",
+      "row": 44,
+      "column": "AA",
+      "value": "河北昌黎西北的碣石山，207年时屹立在海中的“碣石”本体"
+    },
+    {
+      "cell": "AC44",
+      "row": 44,
+      "column": "AC",
+      "value": "碣石山上的树木、草"
+    },
+    {
+      "cell": "E45",
+      "row": 45,
+      "column": "E",
+      "value": "五-2"
+    },
+    {
+      "cell": "G45",
+      "row": 45,
+      "column": "G",
+      "value": "沿着曹操视线，切到水波拍打山石、脚下的“碣石”，旁边的“碣石山”高耸在海中的画面。"
+    },
+    {
+      "cell": "J45",
+      "row": 45,
+      "column": "J",
+      "value": "曹操：水何澹澹，山岛竦峙。"
+    },
+    {
+      "cell": "K45",
+      "row": 45,
+      "column": "K",
+      "value": "水何澹澹，山岛竦峙。"
+    },
+    {
+      "cell": "R45",
+      "row": 45,
+      "column": "R",
+      "value": "豪迈"
+    },
+    {
+      "cell": "T45",
+      "row": 45,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U45",
+      "row": 45,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V45",
+      "row": 45,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W45",
+      "row": 45,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "E46",
+      "row": 46,
+      "column": "E",
+      "value": "五-3"
+    },
+    {
+      "cell": "G46",
+      "row": 46,
+      "column": "G",
+      "value": "曹操在碣石上走走两步，看到碣石山上草木茂盛。"
+    },
+    {
+      "cell": "J46",
+      "row": 46,
+      "column": "J",
+      "value": "曹操：树木丛生，百草丰茂。"
+    },
+    {
+      "cell": "K46",
+      "row": 46,
+      "column": "K",
+      "value": "水何澹澹，山岛竦峙。树木丛生，百草丰茂。"
+    },
+    {
+      "cell": "T46",
+      "row": 46,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U46",
+      "row": 46,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V46",
+      "row": 46,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W46",
+      "row": 46,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "E47",
+      "row": 47,
+      "column": "E",
+      "value": "五-4"
+    },
+    {
+      "cell": "G47",
+      "row": 47,
+      "column": "G",
+      "value": "草木随风而动，曹操袍服被吹起，又往东走两步，视线转到海上波涛。"
+    },
+    {
+      "cell": "J47",
+      "row": 47,
+      "column": "J",
+      "value": "曹操：秋风萧瑟，洪波涌起。"
+    },
+    {
+      "cell": "K47",
+      "row": 47,
+      "column": "K",
+      "value": "水何澹澹，山岛竦峙。树木丛生，百草丰茂。秋风萧瑟，洪波涌起。"
+    },
+    {
+      "cell": "T47",
+      "row": 47,
+      "column": "T",
+      "value": "中景"
+    },
+    {
+      "cell": "U47",
+      "row": 47,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V47",
+      "row": 47,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W47",
+      "row": 47,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "E48",
+      "row": 48,
+      "column": "E",
+      "value": "五-5"
+    },
+    {
+      "cell": "G48",
+      "row": 48,
+      "column": "G",
+      "value": "曹操遥望海天交界处，交界处有白日、云霞。"
+    },
+    {
+      "cell": "J48",
+      "row": 48,
+      "column": "J",
+      "value": "曹操：日月之行，若出其中；星汉灿烂，若出其里。 "
+    },
+    {
+      "cell": "K48",
+      "row": 48,
+      "column": "K",
+      "value": "日月之行，若出其中；星汉灿烂，若出其里。 "
+    },
+    {
+      "cell": "R48",
+      "row": 48,
+      "column": "R",
+      "value": "带点惊叹"
+    },
+    {
+      "cell": "T48",
+      "row": 48,
+      "column": "T",
+      "value": "远景"
+    },
+    {
+      "cell": "U48",
+      "row": 48,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V48",
+      "row": 48,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W48",
+      "row": 48,
+      "column": "W",
+      "value": "深秋"
+    },
+    {
+      "cell": "E49",
+      "row": 49,
+      "column": "E",
+      "value": "五-6"
+    },
+    {
+      "cell": "G49",
+      "row": 49,
+      "column": "G",
+      "value": "曹操左手抚佩剑，右手抬起，略微抬头吟出最后的合曲句。"
+    },
+    {
+      "cell": "J49",
+      "row": 49,
+      "column": "J",
+      "value": "曹操：幸甚至哉，歌以咏志。"
+    },
+    {
+      "cell": "K49",
+      "row": 49,
+      "column": "K",
+      "value": "幸甚至哉，歌以咏志。"
+    },
+    {
+      "cell": "R49",
+      "row": 49,
+      "column": "R",
+      "value": "感慨"
+    },
+    {
+      "cell": "T49",
+      "row": 49,
+      "column": "T",
+      "value": "近景"
+    },
+    {
+      "cell": "U49",
+      "row": 49,
+      "column": "U",
+      "value": "白天"
+    },
+    {
+      "cell": "V49",
+      "row": 49,
+      "column": "V",
+      "value": "室外"
+    },
+    {
+      "cell": "W49",
+      "row": 49,
+      "column": "W",
+      "value": "深秋"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "method": "staged_self_review",
+  "rounds": 1,
+  "contract_checked": true,
+  "ai_content_reviewed": true,
+  "downstream_tested": false,
+  "render_reviewed": false,
+  "checks": [
+    {
+      "id": "fixture-gate",
+      "location": "$",
+      "result": "pass",
+      "evidence": "v1.2结构测试的模拟审核标志，不是实际AI内容评估"
+    },
+    {
+      "id": "video-1_capacity_pacing",
+      "location": "videos[0]",
+      "result": "pass",
+      "evidence": "合成测试：容量要点、片段预算与镜头总时长一致；非真实内容审核证明"
+    }
+  ],
+  "issues": []
+}
